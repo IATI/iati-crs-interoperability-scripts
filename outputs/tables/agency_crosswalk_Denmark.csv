@@ -1,0 +1,35 @@
+country,decision,matched_layer,match_score,crs_agency,iati_reporter_name,iati_publisher,crs_projects,iati_activities
+Denmark,matched,L1,1.0,Ministry of Foreign Affairs,"Ministry of Foreign Affairs, Denmark",danida,10090.0,20817.0
+Denmark,crs_only,,,Investment Fund For Developing Countries,,,540.0,
+Denmark,crs_only,,,Other ministries,,,0.0,
+Denmark,crs_only,,,"Ministry for Immigration, Integration and Housing",,,0.0,
+Denmark,crs_only,,,Miscellaneous,,,0.0,
+Denmark,iati_only,,,,CISU Civil Society in Development,cisu,,3261.0
+Denmark,iati_only,,,,DanChurchAid,dca,,1032.0
+Denmark,iati_only,,,,CKU,cku,,385.0
+Denmark,iati_only,,,,DUF - Danish Youth Council,duf,,344.0
+Denmark,iati_only,,,,Danish Refugee Council,drc,,320.0
+Denmark,iati_only,,,,Disabled People’s Organisations Denmark,dpod,,293.0
+Denmark,iati_only,,,,Caritas Denmark,caritas_denmark,,122.0
+Denmark,iati_only,,,,Red Barnet,redbarnet,,71.0
+Denmark,iati_only,,,,Oxfam Denmark,ibis_denmark,,67.0
+Denmark,iati_only,,,,Danish Red Cross,danishrc,,48.0
+Denmark,iati_only,,,,Trianglen,trianglen,,44.0
+Denmark,iati_only,,,,Mission East,missioneast,,43.0
+Denmark,iati_only,,,,ActionAid Denmark (Mellemfolkeligt Samvirke),aadk,,32.0
+Denmark,iati_only,,,,World Wide Fund for Nature Denmark,wwfdk,,29.0
+Denmark,iati_only,,,,Danish Family Planning Association,dfpa,,27.0
+Denmark,iati_only,,,,Danish Trade Union Development Agency,loftf,,27.0
+Denmark,iati_only,,,,ADRA Danmark,adra-dk,,25.0
+Denmark,iati_only,,,,Danmission,danmission,,24.0
+Denmark,iati_only,,,,Forests of the World,fowdk,,19.0
+Denmark,iati_only,,,,Plan International Denmark,plb,,19.0
+Denmark,iati_only,,,,CARE Danmark,12921047,,18.0
+Denmark,iati_only,,,,3F,3fi,,15.0
+Denmark,iati_only,,,,Confederation of Danish Industry,di,,14.0
+Denmark,iati_only,,,,International Media Support,ims,,6.0
+Denmark,iati_only,,,,COWI,cowi,,3.0
+Denmark,iati_only,,,,Globalt Fokus,globaltfokus,,2.0
+Denmark,iati_only,,,,ICARS,icars,,2.0
+Denmark,iati_only,,,,SOS Børnebyerne,sosdk,,2.0
+Denmark,iati_only,,,,NIRAS,niras,,1.0

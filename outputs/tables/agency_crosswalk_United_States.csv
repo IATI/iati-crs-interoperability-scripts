@@ -1,0 +1,176 @@
+country,decision,matched_layer,match_score,crs_agency,iati_reporter_name,iati_publisher,crs_projects,iati_activities
+United States,matched,L3,0.95,State Department,Department of State,state,131026.0,75998.0
+United States,matched,L3,0.95,Agency for International Development,U.S. Agency for International Development,usaid,186873.0,56163.0
+United States,matched,L3,0.95,Department of Defense,Department of Defense,dod,219.0,15823.0
+United States,matched,L3,0.95,Department of the Interior,Department of the Interior,doi,4213.0,7428.0
+United States,matched,L3,0.95,Inter-American Development Foundation,Inter-American Foundation,iaf,3981.0,5533.0
+United States,matched,L3,0.95,Millennium Challenge Corporation,Millennium Challenge Corporation,millenniumchallenge,3218.0,4384.0
+United States,matched,L3,0.95,African Development Foundation,African Development Foundation,usadf,3401.0,4050.0
+United States,matched,L3,0.95,Department of the Treasury,Department of the Treasury,treasury,2732.0,3431.0
+United States,matched,L3,0.95,Trade and Development Agency,Trade and Development Agency,ustda,1522.0,3226.0
+United States,matched,L3,0.95,Department of Health and Human Services,Department of Health and Human Services,hhs,13955.0,3070.0
+United States,matched,L3,0.95,Department of Agriculture,Department of Agriculture,usda,2624.0,2853.0
+United States,matched,L3,0.95,Peace Corps,Peace Corps,peace,8455.0,2242.0
+United States,matched,L3,0.95,Department of Energy,Department of Energy,doe,624.0,962.0
+United States,matched,L3,0.95,Department of Justice,Department of Justice,doj,153.0,713.0
+United States,matched,L3,0.95,Environmental Protection Agency,Environmental Protection Agency,epa,84.0,545.0
+United States,matched,L3,0.95,Department of Homeland Security,Department of Homeland Security,dhs,37.0,509.0
+United States,matched,L3,0.95,Department of Transportation,Department of Transportation,dot,319.0,499.0
+United States,matched,L3,0.95,Department of Labor,Department of Labor,dol,619.0,338.0
+United States,matched,L3,0.95,Department of Commerce,Department of Commerce,doc,118.0,292.0
+United States,matched,L3,0.95,International Development Finance Corporation,U.S. International Development Finance Corporation,dfc,3503.0,72.0
+United States,matched,L4,1.0,Federal Trade Commission,Federal Trade Commission,ftc,32.0,130.0
+United States,crs_only,,,Miscellaneous,,,1151.0,
+United States,crs_only,,,Overseas Private Investment Corporation,,,436.0,
+United States,iati_only,,,,AidData,aiddata,,22739.0
+United States,iati_only,,,,Gates Foundation,bmgf,,10401.0
+United States,iati_only,,,,UNOCHA - Central Emergency Response Fund (CERF),cerf,,9991.0
+United States,iati_only,,,,World Bank Trust Funds,wbtf,,6533.0
+United States,iati_only,,,,Global Environment Facility,gef,,3429.0
+United States,iati_only,,,,The William and Flora Hewlett Foundation,hewlett-foundation,,3040.0
+United States,iati_only,,,,foundation_center,foundation_center,,1387.0
+United States,iati_only,,,,Innovations For Poverty Action,ipa_,,1132.0
+United States,iati_only,,,,Oxfam America,oxfamus,,379.0
+United States,iati_only,,,,Luminate Foundation,luminate,,271.0
+United States,iati_only,,,,The Asia Foundation,taf,,198.0
+United States,iati_only,,,,Pact,pact,,195.0
+United States,iati_only,,,,International Rescue Committee Inc.,irc_inc,,164.0
+United States,iati_only,,,,GSMA Foundation,gsma_foundation,,158.0
+United States,iati_only,,,,World Vision International,wvi,,71.0
+United States,iati_only,,,,African Center for Economic Transformation,acet,,56.0
+United States,iati_only,,,,InterAction,interaction,,40.0
+United States,iati_only,,,,Boston University,bu-carbx-admin,,39.0
+United States,iati_only,,,,Just Associates (JASS),jass,,34.0
+United States,iati_only,,,,af,af,,30.0
+United States,iati_only,,,,Association for Progressive Communication,apc,,27.0
+United States,iati_only,,,,w4p,w4p,,26.0
+United States,iati_only,,,,International Center for Not-for-Profit Law,icnl_org,,23.0
+United States,iati_only,,,,International Center for Transitional Justice,ictj,,23.0
+United States,iati_only,,,,Clinton Health Access Initiative,chai,,22.0
+United States,iati_only,,,,CATHOLIC RELIEF SERVICES,crs,,20.0
+United States,iati_only,,,,"ORRAAs mission is to build the resilience of 250 million climate vulnerable coastal people by 2030, by deploying at least USD$500 million of investment into coastal and ocean resilience through the development of at least 50 novel finance and insurance products.",orraa_inc,,19.0
+United States,iati_only,,,,Global Integrity,gi,,18.0
+United States,iati_only,,,,TrustAfrica,trustafrica,,17.0
+United States,iati_only,,,,International Fertilizer Development Center,ifdc-us,,16.0
+United States,iati_only,,,,Population Services International,psi,,16.0
+United States,iati_only,,,,Association for Women's Rights in Development (AWID),awid,,16.0
+United States,iati_only,,,,Iraq Foundation,iraq_foundation,,15.0
+United States,iati_only,,,,"The Population Council, Inc.",populationcouncil,,14.0
+United States,iati_only,,,,International Research and Exchange Board,irex,,14.0
+United States,iati_only,,,,Climate Policy Initiative Inc,cpi,,13.0
+United States,iati_only,,,,Ipas,ipas,,13.0
+United States,iati_only,,,,Results for Development,r4d,,13.0
+United States,iati_only,,,,World Resources Institute,wri,,12.0
+United States,iati_only,,,,Collaborative Labeling and Appliance Standards Program,clasp,,11.0
+United States,iati_only,,,,Global Fund to End Modern Slavery,gfems,,10.0
+United States,iati_only,,,,Acumen,acumen,,10.0
+United States,iati_only,,,,IFES,ifes,,10.0
+United States,iati_only,,,,Shift Project Ltd.,shiftproject,,9.0
+United States,iati_only,,,,Urgent Action Fund for Women&#039;s Human Rights,uaf,,9.0
+United States,iati_only,,,,Center for Civilians in Conflict,civic_admin,,9.0
+United States,iati_only,,,,United Nations Foundation,unf,,8.0
+United States,iati_only,,,,"Rainforest Alliance, Inc.",rainforest-alliance,,7.0
+United States,iati_only,,,,TechnoServe,tns,,7.0
+United States,iati_only,,,,3ie,3ie,,7.0
+United States,iati_only,,,,FHI 360,fhi360,,7.0
+United States,iati_only,,,,AIDSPAN,aidspan,,7.0
+United States,iati_only,,,,Huairou Commission,hc2022,,6.0
+United States,iati_only,,,,Abt Associates Inc,abt,,6.0
+United States,iati_only,,,,World Economic Forum,worldeconomicforum,,6.0
+United States,iati_only,,,,Women's Refugee Commission,w_r_c,,6.0
+United States,iati_only,,,,Global Forum on MSM & HIV (MSMGF),msmgf,,6.0
+United States,iati_only,,,,National Democratic Institute for International Affairs,ndi,,6.0
+United States,iati_only,,,,Equimundo: Center for Masculinities and Social Justice,pmo-us,,5.0
+United States,iati_only,,,,BSR,bsr_admin,,5.0
+United States,iati_only,,,,PATH,_path_,,5.0
+United States,iati_only,,,,Abdul Latif Jameel Poverty Action Lab,jpal,,4.0
+United States,iati_only,,,,International Development Enterprises,ide,,4.0
+United States,iati_only,,,,Global Development Incubator,gdi,,4.0
+United States,iati_only,,,,cda,cda,,4.0
+United States,iati_only,,,,Near East Foundation,nef_usa,,4.0
+United States,iati_only,,,,"Harvard Global Research and Support Services, Inc.",harvard_global,,4.0
+United States,iati_only,,,,GiveDirectly,givedirectly,,4.0
+United States,iati_only,,,,Digital Impact Alliance at Capital For Good,dial,,4.0
+United States,iati_only,,,,Pathfinder International,pathfinder1,,3.0
+United States,iati_only,,,,Orbis International,orbis_international,,3.0
+United States,iati_only,,,,SDSN Association,sdsna,,3.0
+United States,iati_only,,,,Accountability Lab,alab,,3.0
+United States,iati_only,,,,United Nations Office for the Coordination of Humanitarian Affairs (Specially-Designated Contributions),unocha-sdc,,3.0
+United States,iati_only,,,,Chemonics International Inc,chemonics,,3.0
+United States,iati_only,,,,Wildlife Conservation Society,wcs,,3.0
+United States,iati_only,,,,Friends of Publish What You Fund,friendsofpwyf,,3.0
+United States,iati_only,,,,Guttmacher Institute,guttmacher,,3.0
+United States,iati_only,,,,IDinsight,idinsight,,3.0
+United States,iati_only,,,,International Food Policy Research Institute,ifpri,,2.0
+United States,iati_only,,,,Village Enterprise,villageenterprise,,2.0
+United States,iati_only,,,,Rocky Mountain Institute,rmi,,2.0
+United States,iati_only,,,,Rainforest Action Network,ran,,2.0
+United States,iati_only,,,,The George Washington University,gwu_gwi,,2.0
+United States,iati_only,,,,Population Media Center,pmc,,2.0
+United States,iati_only,,,,African Population and Health Research Center,aphrc,,2.0
+United States,iati_only,,,,Global Alliance for TB Drug Development,tb-a,,2.0
+United States,iati_only,,,,Proximity 2 Humanity,p2h,,2.0
+United States,iati_only,,,,Conflict Dynamics International,cdi,,2.0
+United States,iati_only,,,,Neopenda,neopenda,,2.0
+United States,iati_only,,,,Global Impact Investing Network,giin,,2.0
+United States,iati_only,,,,Mercy-USA for Aid and Development,mercy-usa,,2.0
+United States,iati_only,,,,IMA World Health,us-imawh,,2.0
+United States,iati_only,,,,EngenderHealth,ehorg,,2.0
+United States,iati_only,,,,ACTION AGAINST HUNGER USA,aahusa,,2.0
+United States,iati_only,,,,Instiglio,instiglio,,2.0
+United States,iati_only,,,,"Discovery Learning Alliance, Inc.",dla,,2.0
+United States,iati_only,,,,IDEO.org,ideo_org,,2.0
+United States,iati_only,,,,VisionFund International,vfi,,1.0
+United States,iati_only,,,,World Education Inc.,wei,,1.0
+United States,iati_only,,,,Forest Trends,forest-trends,,1.0
+United States,iati_only,,,,Asylum Access,asylum_access,,1.0
+United States,iati_only,,,,Special Hope Network,shn,,1.0
+United States,iati_only,,,,Syria Justice and Accountability Centre,sjac,,1.0
+United States,iati_only,,,,World Relief Corp. of National Association of Evangelicals,worldrelief,,1.0
+United States,iati_only,,,,Georgetown University,georgetown,,1.0
+United States,iati_only,,,,Social Accountability International,social_accountability_international,,1.0
+United States,iati_only,,,,Tanager,tan,,1.0
+United States,iati_only,,,,Women's Environment & Development Organization,wedo,,1.0
+United States,iati_only,,,,tccec,tccec,,1.0
+United States,iati_only,,,,Field Ready,field_ready,,1.0
+United States,iati_only,,,,The Freedom Fund (US),tffus,,1.0
+United States,iati_only,,,,the nature conservancy,the_nature_conservancy,,1.0
+United States,iati_only,,,,"Aceli Africa, Inc.",aceliafrica,,1.0
+United States,iati_only,,,,GoodWeave International,goodweave_intl,,1.0
+United States,iati_only,,,,Global Fund for Women,globalfundforwomen,,1.0
+United States,iati_only,,,,Rights and Resources Initiative,rri,,1.0
+United States,iati_only,,,,Alliance for a Green Revolution in Africa,agra,,1.0
+United States,iati_only,,,,Johns Hopkins University,gi-jhu,,1.0
+United States,iati_only,,,,Aeras,aeras,,1.0
+United States,iati_only,,,,"Alliance for Global Water Adaptation, Inc",agwa,,1.0
+United States,iati_only,,,,ClimateArk project,c_i_f,,1.0
+United States,iati_only,,,,"Rockefeller Philanthropy Advisors, Inc.",rpa,,1.0
+United States,iati_only,,,,Brigham and Women's Hospital,bwh,,1.0
+United States,iati_only,,,,Independent Diplomat,independent_diplomat,,1.0
+United States,iati_only,,,,Disability Rights Fund,drf,,1.0
+United States,iati_only,,,,IntraHealth International,intrahealth,,1.0
+United States,iati_only,,,,Disability Rights Advocacy Fund,draf,,1.0
+United States,iati_only,,,,DKT International,dkti,,1.0
+United States,iati_only,,,,"Education Development Center, Inc.",edc,,1.0
+United States,iati_only,,,,Dalberg Catalyst,dalbergcatalyst,,1.0
+United States,iati_only,,,,International Youth Alliance for Family Planning,iyafp,,1.0
+United States,iati_only,,,,ChildFund International,childfund,,1.0
+United States,iati_only,,,,WSP USA Solutions Inc.,lbg,,1.0
+United States,iati_only,,,,Columbia University Mailman School of Public Health,mailman_school_of_public_health,,1.0
+United States,iati_only,,,,Mercy Corps Global,mcg,,1.0
+United States,iati_only,,,,Media Development Investment Fund,mdif,,1.0
+United States,iati_only,,,,Mozilla Foundation,mozilla-foundation,,1.0
+United States,iati_only,,,,Educate!,educate,,1.0
+United States,iati_only,,,,"Namati, Inc",namati_inc,,1.0
+United States,iati_only,,,,Education Commission,educomm,,1.0
+United States,iati_only,,,,International AIDS Vaccine Initiative,iavi,,1.0
+United States,iati_only,,,,New York University,nyu,,1.0
+United States,iati_only,,,,ImpactAssets Inc.,ia,,1.0
+United States,iati_only,,,,Eurasia Foundation,ef-2025,,1.0
+United States,iati_only,,,,The Carter Center,carter-center,,1.0
+United States,iati_only,,,,Heartland Alliance International,ha-i,,1.0
+United States,iati_only,,,,Peace Brigades International,pbi_io,,1.0
+United States,iati_only,,,,Public International Law and Policy Group,pilpg,,1.0
+United States,iati_only,,,,International Financial Reporting Standards Foundation,ifrsfoundation,,1.0
+United States,iati_only,,,,"C40 Cities Climate Leadership Group, Inc",c40cities,,1.0
+United States,iati_only,,,,Youth Development Labs Inc,ylabs,,1.0

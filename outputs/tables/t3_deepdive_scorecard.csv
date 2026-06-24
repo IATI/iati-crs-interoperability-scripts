@@ -1,0 +1,5 @@
+donor,iati_activities,matched_activities,matched_pct_of_iati,matched_pct_of_crs,crs_latest_year,iati_latest_year,iati_2025plus_share,forward_budget_share,schedule_share,document_share_all,geocoded_share_all,matched_document_share,matched_geo_share,matched_results_share,iati_desc_median_chars
+Denmark,27112,12054,0.445,0.733,2024,2026,0.058,0.653,0.723,0.005,0.002,0.0,0.0,0.168,138
+Germany,43434,17628,0.406,0.369,2024,2026,0.066,0.879,0.976,0.503,0.713,0.692,0.774,0.0,271
+Netherlands,43244,10705,0.248,0.818,2024,2026,0.05,0.906,0.802,0.497,0.269,1.0,0.179,0.0,248
+United States,249201,0,0.0,0.0,2024,2026,0.005,0.098,0.988,0.079,0.108,,,,127

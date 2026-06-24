@@ -1,0 +1,54 @@
+country,decision,matched_layer,match_score,crs_agency,iati_reporter_name,iati_publisher,crs_projects,iati_activities
+Germany,matched,L1,1.0,Federal Foreign Office,Germany - Federal Foreign Office,fo_germany,15746.0,7295.0
+Germany,matched,L3,0.95,Federal Ministry for Economic Cooperation and Development,Federal Ministry for Economic Cooperation and Development (BMZ),bmz,60957.0,34308.0
+Germany,matched,L3,0.95,Federal Ministry for Economic Affairs and Climate Action,IKI Secretariat,bmu_iki,1697.0,1179.0
+Germany,crs_only,,,Federal Ministry of Education and Research,,,9714.0,
+Germany,crs_only,,,KfW Bankengruppe (KfW banking group),,,5129.0,
+Germany,crs_only,,,Deutsche Investitions- und Entwicklungsgesellschaft mbH (German Investment and Development Company),,,4681.0,
+Germany,crs_only,,,"Federal Ministry for the Enviroment, Nature Conservation, Nuclear Safety and Consumer Protection",,,1867.0,
+Germany,crs_only,,,Federal Ministry of Food and Agriculture,,,903.0,
+Germany,crs_only,,,Free State of Bavaria,,,873.0,
+Germany,crs_only,,,Land North Rhine-Westphalia,,,777.0,
+Germany,crs_only,,,Federal States and Local Governments,,,769.0,
+Germany,crs_only,,,Federal Ministry of Finance,,,466.0,
+Germany,crs_only,,,Land Baden-Württemberg,,,458.0,
+Germany,crs_only,,,Land Hesse,,,345.0,
+Germany,crs_only,,,Free Hanseatic City of Bremen,,,301.0,
+Germany,crs_only,,,Federal Ministry of the Interior and Community,,,291.0,
+Germany,crs_only,,,Federal Ministry of Health,,,287.0,
+Germany,crs_only,,,Land Lower-Saxony,,,227.0,
+Germany,crs_only,,,German Bundestag,,,214.0,
+Germany,crs_only,,,Land Saarland,,,201.0,
+Germany,crs_only,,,Land Berlin,,,158.0,
+Germany,crs_only,,,Land Schleswig-Holstein,,,130.0,
+Germany,crs_only,,,Land Rhineland-Palatinate,,,126.0,
+Germany,crs_only,,,Free State of Saxony,,,124.0,
+Germany,crs_only,,,Free and Hanseatic City of Hamburg,,,95.0,
+Germany,crs_only,,,Federal Ministry of Defence,,,89.0,
+Germany,crs_only,,,Federal Government Commissioner for Culture and the Media,,,80.0,
+Germany,crs_only,,,Land Saxony-Anhalt,,,78.0,
+Germany,crs_only,,,Land Brandenburg,,,71.0,
+Germany,crs_only,,,Free State of Thuringia,,,59.0,
+Germany,crs_only,,,Federal Ministry for Digital and Transport,,,24.0,
+Germany,crs_only,,,Land Mecklenburg-Western Pomerania,,,17.0,
+Germany,crs_only,,,Federal Ministry of Labour and Social Affairs,,,16.0,
+Germany,crs_only,,,"Federal Ministry for Family Affairs, Senior Citizens, Women and Youth",,,9.0,
+Germany,crs_only,,,Miscellaneous,,,6.0,
+Germany,crs_only,,,Federal Ministry of Justice,,,3.0,
+Germany,crs_only,,,Euler Hermes Aktiengesellschaft,,,0.0,
+Germany,iati_only,,,,Welthungerhilfe,whh,,237.0
+Germany,iati_only,,,,World Vision Germany,wv_de,,165.0
+Germany,iati_only,,,,Forschungsinstitut zur Zukunft der Arbeit GmbH (IZA),iza,,81.0
+Germany,iati_only,,,,Germany GIZ Non BMZ,giz,,66.0
+Germany,iati_only,,,,IFOAM - Organics International,ifoam,,57.0
+Germany,iati_only,,,,Legacy Landscapes Fund,legacy_landscapes_fund,,15.0
+Germany,iati_only,,,,Water Integrity Network Association,win,,12.0
+Germany,iati_only,,,,Mnemonic gUG,syrian_archive,,6.0
+Germany,iati_only,,,,Democracy Reporting International gGmbH,dri,,4.0
+Germany,iati_only,,,,Solar Cooling Engineering GmbH,sce-gmbh,,2.0
+Germany,iati_only,,,,Wayamo Foundation,wayamo,,2.0
+Germany,iati_only,,,,Center for Applied Research in Partnership with the Orient e.V.,carpo,,1.0
+Germany,iati_only,,,,Fairtrade Labelling Organizations International,fairtrade_international,,1.0
+Germany,iati_only,,,,Fosera Solarsystems GmbH & Co. KGaA,fosaa,,1.0
+Germany,iati_only,,,,International Civil Society Centre,icsc,,1.0
+Germany,iati_only,,,,Particip GmbH,particip,,1.0

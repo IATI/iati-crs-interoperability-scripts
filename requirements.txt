@@ -1,0 +1,18 @@
+# Python packages needed to run these notebooks.
+# Install them all at once with:  pip install -r requirements.txt
+
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+pyarrow>=10.0          # reads and writes the .parquet data files
+
+# Needed only for the data preparation notebook (building data/processed from raw)
+scikit-learn>=1.1      # the matching pipeline that links IATI to CRS
+tqdm>=4.60             # progress bars while parsing the IATI XML
+openpyxl>=3.0          # reads the DevFi_Classification.xlsx lookup
+rapidfuzz>=2.0         # agency name matching (a slower built in fallback is used if missing)
+
+# To open and run the notebooks
+jupyterlab>=3.5
+notebook>=6.5
+ipykernel>=6.0

@@ -1,0 +1,217 @@
+country,decision,matched_layer,match_score,crs_agency,iati_reporter_name,iati_publisher,crs_projects,iati_activities
+Netherlands,matched,L3,0.95,Ministry of Foreign Affairs of the Netherlands,Ministry of Foreign Affairs of the Netherlands,minbuza_nl,9309.0,11290.0
+Netherlands,matched,L3,0.95,Dutch Good Growth Fund – Financing Local SMEs,Stichting Fondsbeheer DGGF Lokaal MKB,dggf_financing_local_smes,118.0,159.0
+Netherlands,matched,L3,0.95,NCM Credit Management Worldwide,Atradius Dutch State Business,adsb,317.0,131.0
+Netherlands,crs_only,,,Dutch Good Growth Fund – Investing Dutch entrepreneurs,,,77.0,
+Netherlands,crs_only,,,MASSIF,,,36.0,
+Netherlands,crs_only,,,Building Prospects,,,31.0,
+Netherlands,crs_only,,,Access to Energy Fund,,,20.0,
+Netherlands,crs_only,,,Dutch Fund for Climate and Development,,,9.0,
+Netherlands,crs_only,,,Miscellaneous,,,9.0,
+Netherlands,iati_only,,,,Oxfam Novib,onl,,7954.0
+Netherlands,iati_only,,,,Nuffic,nuffic20171017,,7326.0
+Netherlands,iati_only,,,,Netherlands Enterprise Agency,rvo,,6265.0
+Netherlands,iati_only,,,,The Netherlands Red Cross,nlrc,,1577.0
+Netherlands,iati_only,,,,Nederlandse Financierings-Maatschappij voor Ontwikkelingslanden N.V. (FMO),fmo,,1273.0
+Netherlands,iati_only,,,,Stichting Agriterra,agriterra,,835.0
+Netherlands,iati_only,,,,Cordaid,cordaid,,682.0
+Netherlands,iati_only,,,,Terre des Hommes Netherlands,tdh_nl,,464.0
+Netherlands,iati_only,,,,Invest International B.V.,investinternational,,429.0
+Netherlands,iati_only,,,,War Child Holland,warchildholland,,416.0
+Netherlands,iati_only,,,,Plan International Netherlands,plannlno,,291.0
+Netherlands,iati_only,,,,Solidaridad,solidaridad,,289.0
+Netherlands,iati_only,,,,Foundation ICCO,icco-cooperation,,272.0
+Netherlands,iati_only,,,,NIMD,nimd-hq,,172.0
+Netherlands,iati_only,,,,Stichting Vluchteling,st_vluchteling,,165.0
+Netherlands,iati_only,,,,Save the Children Netherlands,scnl,,151.0
+Netherlands,iati_only,,,,Care Nederland,carenederland,,133.0
+Netherlands,iati_only,,,,ZOA,zoa,,129.0
+Netherlands,iati_only,,,,International Bureau of Fiscal Documentation (IBFD),ibfd,,128.0
+Netherlands,iati_only,,,,SPARK,spark,,124.0
+Netherlands,iati_only,,,,RAIN foundation,rainfoundation,,113.0
+Netherlands,iati_only,,,,PUM Netherlands,pumnl,,96.0
+Netherlands,iati_only,,,,"IDH, the Sustainable Trade Initiative",idh,,88.0
+Netherlands,iati_only,,,,DECP,decp,,87.0
+Netherlands,iati_only,,,,Amref Flying Doctors,amrefnl,,86.0
+Netherlands,iati_only,,,,SNV Netherlands Development Organisation,snv,,78.0
+Netherlands,iati_only,,,,World Vision Netherlands,wvnld,,74.0
+Netherlands,iati_only,,,,Tearfund Nederland,tear,,68.0
+Netherlands,iati_only,,,,Mondiaal FNV,mondiaalfnv,,59.0
+Netherlands,iati_only,,,,Rutgers,rutgers,,58.0
+Netherlands,iati_only,,,,VEI,vei_nl,,51.0
+Netherlands,iati_only,,,,Mama Cash,mamac,,51.0
+Netherlands,iati_only,,,,IUCN Netherlands Committee,iucn_nl,,48.0
+Netherlands,iati_only,,,,Tropenbos International,tbi,,46.0
+Netherlands,iati_only,,,,VNG International,vngi,,45.0
+Netherlands,iati_only,,,,Dorcas Aid International,dai,,44.0
+Netherlands,iati_only,,,,Defence for Children International Netherlands - ECPAT Netherlands,dciecpatnl,,43.0
+Netherlands,iati_only,,,,Netherlands Commission for Environmental Assessment,ncea,,42.0
+Netherlands,iati_only,,,,Stichting Simavi,simavi,,40.0
+Netherlands,iati_only,,,,Global Rights Compliance Foundation,grc2018,,37.0
+Netherlands,iati_only,,,,Hivos,stichting_hivos,,34.0
+Netherlands,iati_only,,,,Prince Claus Fund,pcf,,32.0
+Netherlands,iati_only,,,,SOS Children's Villages The Netherlands,sosnl,,31.0
+Netherlands,iati_only,,,,Fair Wear Foundation,fwf,,30.0
+Netherlands,iati_only,,,,CNV Internationaal,nl-kvk-54436222-27541,,28.0
+Netherlands,iati_only,,,,Deltares,deltares,,28.0
+Netherlands,iati_only,,,,PAX,pax,,28.0
+Netherlands,iati_only,,,,Aidsfonds - Soa Aids Nederland,nl-kvk-41207989,,27.0
+Netherlands,iati_only,,,,Milieudefensie,foenl,,27.0
+Netherlands,iati_only,,,,Netherlands Space Office,nso,,26.0
+Netherlands,iati_only,,,,Akvo Foundation,akvo,,25.0
+Netherlands,iati_only,,,,Stichting Fern,stichtingfern,,25.0
+Netherlands,iati_only,,,,Coöperatief Climate Fund Managers U.A.,cfm,,23.0
+Netherlands,iati_only,,,,Free Press Unlimited,free_press_unlimited,,22.0
+Netherlands,iati_only,,,,Royal Tropical Institute,kit,,22.0
+Netherlands,iati_only,,,,Free a Girl,freeagirl,,21.0
+Netherlands,iati_only,,,,Hague Institute for the Innovation of Law,hiil_mfa,,21.0
+Netherlands,iati_only,,,,Unie van Waterschappen,uvw,,19.0
+Netherlands,iati_only,,,,UNICEF Netherlands National Committee,unicefnl,,19.0
+Netherlands,iati_only,,,,COC Nederland,cocnl_publisher,,19.0
+Netherlands,iati_only,,,,WO=MEN,wo-men,,18.0
+Netherlands,iati_only,,,,Mensen met een Missie,mm1,,18.0
+Netherlands,iati_only,,,,Red Cross Red Crescent Climate Centre,climate_centre,,18.0
+Netherlands,iati_only,,,,Access to Nutrition Foundation,atnf,,17.0
+Netherlands,iati_only,,,,AGRI3 Fund,agri3_fund,,17.0
+Netherlands,iati_only,,,,CHOICE for Youth and Sexuality,cfyas,,17.0
+Netherlands,iati_only,,,,MVO Nederland,mvo_nederland,,17.0
+Netherlands,iati_only,,,,Stichting Woord en Daad,w-d,,17.0
+Netherlands,iati_only,,,,War Child Alliance Foundation,wcaf,,17.0
+Netherlands,iati_only,,,,humana_houben,humana_houben,,16.0
+Netherlands,iati_only,,,,WWF Netherlands,wnf,,16.0
+Netherlands,iati_only,,,,Access to Seeds Foundation,atsf,,16.0
+Netherlands,iati_only,,,,World Waternet,worldwaternet,,15.0
+Netherlands,iati_only,,,,Heifer Netherlands,heifernederland,,15.0
+Netherlands,iati_only,,,,Global Network of People Living with HIV (GNP+),gnpplus,,15.0
+Netherlands,iati_only,,,,IPA,ipa,,15.0
+Netherlands,iati_only,,,,Women Engage for a Common Future,wecf,,15.0
+Netherlands,iati_only,,,,Both ENDS,bothends,,15.0
+Netherlands,iati_only,,,,Wageningen University & Research - Stichting Wageningen Research,wageningen_ur,,15.0
+Netherlands,iati_only,,,,Partos,partos_nl,,14.0
+Netherlands,iati_only,,,,GPPAC,gppac,,13.0
+Netherlands,iati_only,,,,Red Umberlla Fund,ruf,,13.0
+Netherlands,iati_only,,,,Larive International,larive,,12.0
+Netherlands,iati_only,,,,Mainline Foundation,mainline,,11.0
+Netherlands,iati_only,,,,World Benchmarking Alliance,wba,,11.0
+Netherlands,iati_only,,,,ECDPM,ecdpm,,11.0
+Netherlands,iati_only,,,,PRACTICA Foundation,practica,,10.0
+Netherlands,iati_only,,,,AWEPA,awepa,,10.0
+Netherlands,iati_only,,,,European Journalism Centre,ejc,,10.0
+Netherlands,iati_only,,,,Stichting Onderzoek Multinationale Ondernemingen,somo,,10.0
+Netherlands,iati_only,,,,"Amnesty International, The Netherlands",amnesty,,10.0
+Netherlands,iati_only,,,,Sociaal-Economische Raad,ser,,9.0
+Netherlands,iati_only,,,,Stichting Red een Kind,redeenkind,,9.0
+Netherlands,iati_only,,,,UTZ - joined forces with Rainforest Alliance,utz,,9.0
+Netherlands,iati_only,,,,Health Action International,hai,,9.0
+Netherlands,iati_only,,,,WASH Alliance International,wai,,9.0
+Netherlands,iati_only,,,,Mercy Corps Netherlands,mcn,,8.0
+Netherlands,iati_only,,,,Win-Win Strategies,wws,,8.0
+Netherlands,iati_only,,,,dance4life,dance4life,,8.0
+Netherlands,iati_only,,,,VSO Netherlands,vso_nl,,7.0
+Netherlands,iati_only,,,,Liliane Fonds,slf,,7.0
+Netherlands,iati_only,,,,The Hague Academy for Local Governance,tha,,7.0
+Netherlands,iati_only,,,,Access to Medicine Foundation,atmf,,7.0
+Netherlands,iati_only,,,,Dokters van de Wereld NL,mdmnl,,7.0
+Netherlands,iati_only,,,,Clingendael Institute,clingendael,,7.0
+Netherlands,iati_only,,,,Rabo Partnerships B.V.,rabo_partnerships,,7.0
+Netherlands,iati_only,,,,"Amsterdam Centre for World Food Studies, VU University",acwfs_vu,,7.0
+Netherlands,iati_only,,,,The Global Center on Adaptation,gca,,7.0
+Netherlands,iati_only,,,,The Hunger Project,thp_org,,6.0
+Netherlands,iati_only,,,,CAPABUILD,capabui,,6.0
+Netherlands,iati_only,,,,Stichting RNW Media,rnw_org,,6.0
+Netherlands,iati_only,,,,Healthy Entrepreneurs Foundation,hefoundation,,6.0
+Netherlands,iati_only,,,,Stichting SHO - Giro555,giro555,,6.0
+Netherlands,iati_only,,,,HealthNet TPO,healthnet,,6.0
+Netherlands,iati_only,,,,Fairfood International,fairfood,,6.0
+Netherlands,iati_only,,,,International NGO Safety Organisation,inso,,6.0
+Netherlands,iati_only,,,,AFEW International,afewinternational,,6.0
+Netherlands,iati_only,,,,Max Foundation,max-foundation,,6.0
+Netherlands,iati_only,,,,WOTRO Science for Global Development,nwo,,5.0
+Netherlands,iati_only,,,,Transnational Institute,tni,,5.0
+Netherlands,iati_only,,,,Netherlands Advisory Board on Impact Investing,thenab,,5.0
+Netherlands,iati_only,,,,Gender Equality Network,gen,,5.0
+Netherlands,iati_only,,,,MDF Global,mdf,,5.0
+Netherlands,iati_only,,,,Kadaster International,kad,,5.0
+Netherlands,iati_only,,,,Stichting ActionAid,aanl,,5.0
+Netherlands,iati_only,,,,TEAR fund Nederland,zim,,5.0
+Netherlands,iati_only,,,,IRC International Water and Sanitation Centre,irc,,5.0
+Netherlands,iati_only,,,,Clean Clothes Campaign,ccc,,4.0
+Netherlands,iati_only,,,,IHE Delft Institute for Water Education,ihedelft,,4.0
+Netherlands,iati_only,,,,SeeYou Foundation,syf,,4.0
+Netherlands,iati_only,,,,Advance Consulting,ac1999,,4.0
+Netherlands,iati_only,,,,"Gorée Institute, Centre for Democracy, Development and Culture in Africa",gorin,,4.0
+Netherlands,iati_only,,,,Stichting Health Insurance Fund,hif,,4.0
+Netherlands,iati_only,,,,Wemos,wemos,,4.0
+Netherlands,iati_only,,,,Kerk in Actie,kerk_in_actie,,4.0
+Netherlands,iati_only,,,,RUAF Foundation,ruaf,,4.0
+Netherlands,iati_only,,,,Stichting Leprazending Nederland - The Leprosy Mission Netherlands,leprazending-tlm-nl,,4.0
+Netherlands,iati_only,,,,WASTE advisers on urban environment and development,waste,,4.0
+Netherlands,iati_only,,,,Stichting Beheer Subsidiegelden DRA,stichting-subsidiegelden-dra,,4.0
+Netherlands,iati_only,,,,Stichting United Work,united_work,,4.0
+Netherlands,iati_only,,,,Universiteit Leiden,universiteit_leiden,,4.0
+Netherlands,iati_only,,,,Friends of the Earth International,foei,,4.0
+Netherlands,iati_only,,,,AIDENVIRONMENT,aidenvironment,,3.0
+Netherlands,iati_only,,,,TRAIDE Foundation,traide_foundation,,3.0
+Netherlands,iati_only,,,,Aqua for All,aqua4all,,3.0
+Netherlands,iati_only,,,,Yayasan Bani Abdurrahman Wahid,ybawahid,,3.0
+Netherlands,iati_only,,,,Upinion Netherlands,upinion,,3.0
+Netherlands,iati_only,,,,Radio La Benevolencija,rlb,,3.0
+Netherlands,iati_only,,,,Justice & Peace Netherlands,jp-nl,,3.0
+Netherlands,iati_only,,,,"NpM, Platform for Inclusive Finance",npm,,3.0
+Netherlands,iati_only,,,,Netherlands Food Partnership,nfp,,3.0
+Netherlands,iati_only,,,,Our Loop Stitchting,loop,,3.0
+Netherlands,iati_only,,,,SCOPEinsight B.V.,scopeinsight,,3.0
+Netherlands,iati_only,,,,Impunity Watch,iw_admin,,3.0
+Netherlands,iati_only,,,,Global Off-Grid Lighting Association,gogla,,2.0
+Netherlands,iati_only,,,,Stichting Mayday Rescue Foundation,maydayrescue,,2.0
+Netherlands,iati_only,,,,Water Finance Facility,wff,,2.0
+Netherlands,iati_only,,,,Resilience BV,resilience,,2.0
+Netherlands,iati_only,,,,NLR,nlr,,2.0
+Netherlands,iati_only,,,,BoP Innovation Center,bopinc,,2.0
+Netherlands,iati_only,,,,AUXFIN International B.V.,auxfinintl,,2.0
+Netherlands,iati_only,,,,Stichting Habitat for Humanity Nederland,hfhnl,,2.0
+Netherlands,iati_only,,,,Women Peacemakers Program,wpp,,1.0
+Netherlands,iati_only,,,,Index Initiative Foundation,iif,,1.0
+Netherlands,iati_only,,,,FairChain Foundation,fc-f,,1.0
+Netherlands,iati_only,,,,World Federalist Movement - Institute for Global Policy,wfm-igp,,1.0
+Netherlands,iati_only,,,,IDH Investment Management B.V.,idh_im,,1.0
+Netherlands,iati_only,,,,Stichting Wings for Aid Foundation,wfaf,,1.0
+Netherlands,iati_only,,,,Koninklijk Nederlands Meteorologisch Instituut,knmi,,1.0
+Netherlands,iati_only,,,,Royal Netherlands Football Association,knvb,,1.0
+Netherlands,iati_only,,,,Legal Action Worldwide,law,,1.0
+Netherlands,iati_only,,,,Maastricht School of Management,msm-ipd,,1.0
+Netherlands,iati_only,,,,Frontclear,frontclear_ftap,,1.0
+Netherlands,iati_only,,,,"The Institute for Community Based Sociotherapy (ICBS) is a non-profit organization, established in 2019 in the Netherlands, and officially registered to work as a global expertise network, uniting professionals from different parts of the world with a passion for community-based sociotherapy. Community-based sociotherapy has been implemented in different (post-conflict) regions in Sub-Sahara Africa since 2005. Practitioners who were involved in the different countries recognized the need to team up and find ways to come up with harmonized quality standards for the CBS methodology and exchange knowledge, which led to the establishment of ICBS.",ic-bs_24,,1.0
+Netherlands,iati_only,,,,Support Trust for Africa Development,stad,,1.0
+Netherlands,iati_only,,,,Equileap,equileap,,1.0
+Netherlands,iati_only,,,,Wemos Foundation,fawe-rs,,1.0
+Netherlands,iati_only,,,,Rabo Foundation,rabofoundation,,1.0
+Netherlands,iati_only,,,,Acacia Water,aw,,1.0
+Netherlands,iati_only,,,,"Stichting Cardano Development is a Dutch foundation with a charitable status as an “institution for general benefit” (Algemeen Nut Beogende Instelling, ANBI). By charter, an ANBI may not have any ultimate beneficiary owners. Profits in the group add to retained earnings only.
+ 
+Stichting Cardano Development owns 100% of Cardano Development B.V., which acts as the group’s holding and central financing vehicle. All operational entities of the group are held directly or indirectly by Cardano Development B.V.
+
+Each subsidiary of Cardano Development operates with dedicated mandates that are separately funded by capital partners, and thus require a high level of autonomy from the rest of the group. Each has its own dedicated management team and supervisory function.
+
+Foundation supervisory board and management board members do not receive any remuneration for the performance of their activities. They can be granted a compensation for the costs they reasonably incur in the performance of their duties (including a non-excessive attendance fee).
+
+The ANBI Objective
+
+Our objectives while operating on a not-for-profit basis is to promote and effect the democratization of financial markets, with a focus on frontier economies, in a socially responsible and financially sustainable way. For this purpose, it holds in its own name, to acquire and hold shares in the capital of Cardano Development B.V. and to exercise the voting rights and other rights pertaining to those shares and to raise funding for the acquisition of shares in the capital of Cardano development B.V.",stichting_cd,,1.0
+Netherlands,iati_only,,,,Sympany+,simone_sympany,,1.0
+Netherlands,iati_only,,,,Center for International Legal Cooperation,cilc,,1.0
+Netherlands,iati_only,,,,ARQ National Psychotrauma Centre,arq_intl,,1.0
+Netherlands,iati_only,,,,Clim-Eat,clim-eat,,1.0
+Netherlands,iati_only,,,,Right to Play Netherlands Foundation,rtp,,1.0
+Netherlands,iati_only,,,,Transition International,ti_nl,,1.0
+Netherlands,iati_only,,,,Stichting Rijksakademie van beeldende kunst,rabk,,1.0
+Netherlands,iati_only,,,,STC International,stc-international,,1.0
+Netherlands,iati_only,,,,Twynstra Gudde Holding B.V.,twynstragudde,,1.0
+Netherlands,iati_only,,,,Data4Development,d4d,,1.0
+Netherlands,iati_only,,,,Palladium Europe,palladium_eur,,1.0
+Netherlands,iati_only,,,,Programming Their Future,p-t-f-,,1.0
+Netherlands,iati_only,,,,Ecorys,ecorysnl,,1.0
+Netherlands,iati_only,,,,University Twente,utwente,,1.0
+Netherlands,iati_only,,,,Netherlands Water Partnership,nwp,,1.0
+Netherlands,iati_only,,,,University of Amsterdam,uva_org,,1.0
+Netherlands,iati_only,,,,ActionAid International,aai,,1.0

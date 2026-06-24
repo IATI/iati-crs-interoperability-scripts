@@ -1,0 +1,1728 @@
+country,crs_agency,crs_code,crs_projects,iati_org,iati_ref,iati_activities,layer,score,confidence,decision
+Australia,Australian Government,5.0,25092.0,Australia Aid,AU-5,1472.0,alias,100.0,high,matched
+Australia,Australian Government,5.0,25092.0,Australian Aid,AU-5,13632.0,alias,100.0,high,matched
+Australia,Attorney-General,2.0,1.0,,,,,,,crs_only
+Australia,,,,Land Equity International,AU-ABN-097054165,1.0,,,,iati_only
+Australia,,,,Community Economies Institute,AU-ABN-13629885918,1.0,,,,iati_only
+Australia,,,,Transparency International Australia,AU-ABN-23068075525,1.0,,,,iati_only
+Australia,,,,Deakin University,AU-ABN-56721584203,1.0,,,,iati_only
+Australia,,,,Conciliation Resources Australia,AU-ABN-94642321640,3.0,,,,iati_only
+Australia,,,,Oxfam Australia,AU-ACNC-18055208636,163.0,,,,iati_only
+Australia,,,,International Women's Development Agency,AU-ACNC-19242959685,6.0,,,,iati_only
+Austria,Federal Ministry of Finance,1.0,400.0,,,,,,,crs_only
+Austria,Various ministries,2.0,486.0,,,,,,,crs_only
+Austria,Federal Government of Austria,3.0,219.0,,,,,,,crs_only
+Austria,Federal Ministry for European and International Affairs,5.0,610.0,,,,,,,crs_only
+Austria,"Provincial governments, local communities",6.0,2351.0,,,,,,,crs_only
+Austria,Federal Chancellery,7.0,75.0,,,,,,,crs_only
+Austria,Austrian Development Agency,8.0,1970.0,,,,,,,crs_only
+Austria,"FM of Education, Science and Research",9.0,1943.0,,,,,,,crs_only
+Austria,"Federal Ministry of Agriculture, Regions and Tourism",10.0,75.0,,,,,,,crs_only
+Austria,FM of Defense,11.0,104.0,,,,,,,crs_only
+Austria,Ministry of Interior,12.0,296.0,,,,,,,crs_only
+Austria,Austrian Development Bank,13.0,356.0,,,,,,,crs_only
+Austria,"Federal Ministry of Climate Action, Environment, Energy, Mobility, Innovation and Technology",17.0,182.0,,,,,,,crs_only
+Austria,Other Public Bodies,98.0,13.0,,,,,,,crs_only
+Austria,,,4.0,,,,,,,crs_only
+Austria,,,,Ground Truth Solutions,AT-UID-U74408937,4.0,,,,iati_only
+Austria,,,,Light for the World International,AT-ZVR-315688676,6.0,,,,iati_only
+Austria,,,,HOPE&amp;#039;87 - Hundreds of Original Projects for Employment,AT-ZVR-482616437,1.0,,,,iati_only
+Austria,,,,International Centre for Migration Policy Development,XM-OCHA-585,10.0,,,,iati_only
+Belgium,Directorate General for Co-operation and Development,10.0,6142.0,Directorate-general Development Cooperation and Humanitarian Aid,XM-DAC-2-10,601.0,code,100.0,high,matched
+Belgium,Official Federal Service of Foreign Affaires (excl. DGCD),20.0,285.0,,,,,,,crs_only
+Belgium,Belgian Investment Company for Developing Countries,22.0,3332.0,,,,,,,crs_only
+Belgium,Official Federal Service of Finance,30.0,9.0,,,,,,,crs_only
+Belgium,Ducroire National Office,31.0,0.0,,,,,,,crs_only
+Belgium,Other Official Federal Services,39.0,88.0,,,,,,,crs_only
+Belgium,provinces/municipalities,60.0,741.0,,,,,,,crs_only
+Belgium,Flanders Official Regional Ministries,70.0,1157.0,,,,,,,crs_only
+Belgium,Walloon Official Regional Ministries,80.0,251.0,,,,,,,crs_only
+Belgium,Brussels Official Regional Ministries,91.0,172.0,,,,,,,crs_only
+Belgium,,,5.0,,,,,,,crs_only
+Belgium,,,,Belgian agency for international cooperation (Enabel),BE-BCE_KBO-0264814354,1331.0,,,,iati_only
+Belgium,,,,Belgian development agency (Enabel),BE-BCE_KBO-0264814354,1.0,,,,iati_only
+Belgium,,,,"NGO Fondation Damien, Association de Lutte contre la Lèpre - FONDAM",BE-BCE_KBO-0406694670,8.0,,,,iati_only
+Belgium,,,,NGO Unicef - Belgium,BE-BCE_KBO-0407562029,2.0,,,,iati_only
+Belgium,,,,UNICEF BELGIUM National Committee,BE-BCE_KBO-0407562029,5.0,,,,iati_only
+Belgium,,,,Djapo,BE-BCE_KBO-0408022778,5.0,,,,iati_only
+Belgium,,,,Auto-Développement Afrique,BE-BCE_KBO-0408095925,3.0,,,,iati_only
+Belgium,,,,Congodorpen vzw,BE-BCE_KBO-0408256667,5.0,,,,iati_only
+Belgium,,,,NGO Congo-villages (ex. CDI - Bwamanda ),BE-BCE_KBO-0408256667,3.0,,,,iati_only
+Belgium,,,,SOS Villages d'Enfants Belgique / SOS Kinderdorpen België,BE-BCE_KBO-0408628435,8.0,,,,iati_only
+Belgium,,,,NGO Oxfam - Solidarité,BE-BCE_KBO-0408643875,9.0,,,,iati_only
+Belgium,,,,Oxfam Solidarité-Solidariteit,BE-BCE_KBO-0408643875,14.0,,,,iati_only
+Belgium,,,,NGO WWF Belgium,BE-BCE_KBO-0408656248,6.0,,,,iati_only
+Belgium,,,,WWF-Belgium,BE-BCE_KBO-0408656248,6.0,,,,iati_only
+Belgium,,,,Iles de Paix,BE-BCE_KBO-0408908151,8.0,,,,iati_only
+Belgium,,,,NGO Iles de Paix,BE-BCE_KBO-0408908151,8.0,,,,iati_only
+Belgium,,,,Enfance Tiers Monde / Kinderen Derde Wereld,BE-BCE_KBO-0409451054,6.0,,,,iati_only
+Belgium,,,,NGO  Enfance Tiers-Monde - ETM/KDW,BE-BCE_KBO-0409451054,3.0,,,,iati_only
+Belgium,,,,FORMATION DE CADRES AFRICAINS KADERVORMING VOOR AFRIKANEN,BE-BCE_KBO-0409597544,5.0,,,,iati_only
+Belgium,,,,ITM Institute of Tropical Medicine ANTWERPEN - ANVERS,BE-BCE_KBO-0410057701,16.0,,,,iati_only
+Belgium,,,,Instituut voor Tropische Geneeskunde,BE-BCE_KBO-0410057701,18.0,,,,iati_only
+Belgium,,,,Caritas International (Belgium),BE-BCE_KBO-0410644946,9.0,,,,iati_only
+Belgium,,,,NGO Caritas Belgique Secours international,BE-BCE_KBO-0410644946,8.0,,,,iati_only
+Belgium,,,,NGO Service civil international - SCI,BE-BCE_KBO-0410661673,2.0,,,,iati_only
+Belgium,,,,Service Civil International branche belge,BE-BCE_KBO-0410661673,4.0,,,,iati_only
+Belgium,,,,NGO Solidagro (ex Bevrijde Wereld - BW/Terre Nouvelle - TN),BE-BCE_KBO-0410757386,7.0,,,,iati_only
+Belgium,,,,Solidagro,BE-BCE_KBO-0410757386,11.0,,,,iati_only
+Belgium,,,,NGO Via Don Bosco (ex DMOS/COMIDE),BE-BCE_KBO-0413119733,14.0,,,,iati_only
+Belgium,,,,VIA Don Bosco,BE-BCE_KBO-0413119733,14.0,,,,iati_only
+Belgium,,,,NGO WSM  WereldSolidariteit/Sol.Mondiale - WSMco,BE-BCE_KBO-0413986102,6.0,,,,iati_only
+Belgium,,,,WSM,BE-BCE_KBO-0413986102,9.0,,,,iati_only
+Belgium,,,,NGO Oxfam Wereldwinkels,BE-BCE_KBO-0415365777,3.0,,,,iati_only
+Belgium,,,,Oxfam Wereldwinkels,BE-BCE_KBO-0415365777,3.0,,,,iati_only
+Belgium,,,,Miel Maya Honing asbl,BE-BCE_KBO-0415426155,8.0,,,,iati_only
+Belgium,,,,NGO Miel Maya Honing,BE-BCE_KBO-0415426155,4.0,,,,iati_only
+Belgium,,,,ITECO Centre de formation pour le développement,BE-BCE_KBO-0415499795,4.0,,,,iati_only
+Belgium,,,,"NGO ITECO Coopération Technique Internationale, Centre de Formation pour le Développement",BE-BCE_KBO-0415499795,2.0,,,,iati_only
+Belgium,,,,NGO ULB Coopération,BE-BCE_KBO-0415627875,9.0,,,,iati_only
+Belgium,,,,ULB-Coopération,BE-BCE_KBO-0415627875,11.0,,,,iati_only
+Belgium,,,,APEFE - Association pour la Promotion de l'Education et de la Formation à l'Etranger - APEFE,BE-BCE_KBO-0415880570,15.0,,,,iati_only
+Belgium,,,,Association pour la Promotion de l'Education et de la Formation à l'Etranger,BE-BCE_KBO-0415880570,18.0,,,,iati_only
+Belgium,,,,NGO OXFAM - Magasins du Monde,BE-BCE_KBO-0416486821,4.0,,,,iati_only
+Belgium,,,,Oxfam-Magasins du monde,BE-BCE_KBO-0416486821,5.0,,,,iati_only
+Belgium,,,,KIYO,BE-BCE_KBO-0416867297,11.0,,,,iati_only
+Belgium,,,,NGO  Kiyo (ex. VIC-Kinderrechten),BE-BCE_KBO-0416867297,6.0,,,,iati_only
+Belgium,,,,Forum Universitaire pour la Coopération Internationale au Développement,BE-BCE_KBO-0416934803,6.0,,,,iati_only
+Belgium,,,,NGO FUCID Fondation Universitaire pour la Coopération Internationale au Développement  FUCID,BE-BCE_KBO-0416934803,3.0,,,,iati_only
+Belgium,,,,Join For Water (Protos),BE-BCE_KBO-0417299047,13.0,,,,iati_only
+Belgium,,,,NGO Join For Water (ex-Protos),BE-BCE_KBO-0417299047,11.0,,,,iati_only
+Belgium,,,,Coopération Education Culture,BE-BCE_KBO-0417549465,4.0,,,,iati_only
+Belgium,,,,NGO Coopération par l'Education et la Culture  CEC,BE-BCE_KBO-0417549465,3.0,,,,iati_only
+Belgium,,,,Entraide et Fraternité,BE-BCE_KBO-0418015461,15.0,,,,iati_only
+Belgium,,,,NGO Entraide et Fraternité/Miteinander teilen - EF,BE-BCE_KBO-0418015461,9.0,,,,iati_only
+Belgium,,,,Broederlijk Delen,BE-BCE_KBO-0418088113,17.0,,,,iati_only
+Belgium,,,,NGO Broederlijk Delen - BD,BE-BCE_KBO-0418088113,15.0,,,,iati_only
+Belgium,,,,NGO Viva_Salud,BE-BCE_KBO-0418282311,5.0,,,,iati_only
+Belgium,,,,Viva Salud,BE-BCE_KBO-0418282311,9.0,,,,iati_only
+Belgium,,,,COMMISSION JUSTICE ET PAIX ASBL (cjp),BE-BCE_KBO-0418399305,3.0,,,,iati_only
+Belgium,,,,NGO Commission Justice et Paix - CJP,BE-BCE_KBO-0418399305,2.0,,,,iati_only
+Belgium,,,,Flemish Interuniversity Council for University Development Cooperation (VLIR-UOS),BE-BCE_KBO-0418766123,26.0,,,,iati_only
+Belgium,,,,VLIR-UOS - Vlaamse Interuniversitaire Raad - Flemish Interuniversity Council,BE-BCE_KBO-0418766123,275.0,,,,iati_only
+Belgium,,,,Rotary Clubs For Development,BE-BCE_KBO-0419189557,9.0,,,,iati_only
+Belgium,,,,Tearfund,BE-BCE_KBO-0419872616,4.0,,,,iati_only
+Belgium,,,,NGO RIKOLTO (ex-VECO),BE-BCE_KBO-0420656336,22.0,,,,iati_only
+Belgium,,,,Rikolto België VZW,BE-BCE_KBO-0420656336,3.0,,,,iati_only
+Belgium,,,,NGO Universitair Centrum voor Ontwikkelingssamenwerking UCOS,BE-BCE_KBO-0420790948,3.0,,,,iati_only
+Belgium,,,,Universitair Centrum voor Ontwikkelingssamenwerking,BE-BCE_KBO-0420790948,6.0,,,,iati_only
+Belgium,,,,Centre National de Coopération au Développement,BE-BCE_KBO-0421207751,10.0,,,,iati_only
+Belgium,,,,NGO CNCD Centre National de Coopération au Développement,BE-BCE_KBO-0421207751,5.0,,,,iati_only
+Belgium,,,,Koepel van Internationale Solidariteit - 11.11.11 VZW,BE-BCE_KBO-0421210424,1.0,,,,iati_only
+Belgium,,,,Koepel van de Internationale Solidariteit 11.11.11 VZW,BE-BCE_KBO-0421210424,1.0,,,,iati_only
+Belgium,,,,NGO Coupole 11.11.11 ex NCOS - 11/NCOS,BE-BCE_KBO-0421210424,13.0,,,,iati_only
+Belgium,,,,NGO Internat. Peace Info Service / Internationale Vredesinformatiedienst - 1967610,BE-BCE_KBO-0421408778,4.0,,,,iati_only
+Belgium,,,,Louvain Coopération,BE-BCE_KBO-0422717486,20.0,,,,iati_only
+Belgium,,,,Autre Terre asbl,BE-BCE_KBO-0423588904,7.0,,,,iati_only
+Belgium,,,,NGO Autre Terre (ex-TTMI),BE-BCE_KBO-0423588904,7.0,,,,iati_only
+Belgium,,,,VVOB - Vlaamse Vereniging voor Ontwikkelingssamenwerking en technische Bijstand,BE-BCE_KBO-0423616717,10.0,,,,iati_only
+Belgium,,,,VVOB Education for Development,BE-BCE_KBO-0423616717,17.0,,,,iati_only
+Belgium,,,,"Association for Cultural, Technical & Educational Cooperation",BE-BCE_KBO-0424198222,15.0,,,,iati_only
+Belgium,,,,"NGO Association for Cultural, Technical and Educational Cooperation",BE-BCE_KBO-0424198222,11.0,,,,iati_only
+Belgium,,,,NGO SOS Hunger,BE-BCE_KBO-0425410524,10.0,,,,iati_only
+Belgium,,,,SOS FAIM,BE-BCE_KBO-0425410524,11.0,,,,iati_only
+Belgium,,,,NGO PLAN BELGIUM,BE-BCE_KBO-0425420917,9.0,,,,iati_only
+Belgium,,,,Plan International Belgium,BE-BCE_KBO-0425420917,14.0,,,,iati_only
+Belgium,,,,NGO TRIAS,BE-BCE_KBO-0427736148,15.0,,,,iati_only
+Belgium,,,,Trias,BE-BCE_KBO-0427736148,15.0,,,,iati_only
+Belgium,,,,Le Monde selon les femmes asbl,BE-BCE_KBO-0430826290,9.0,,,,iati_only
+Belgium,,,,NGO Le Monde selon les femmes,BE-BCE_KBO-0430826290,7.0,,,,iati_only
+Belgium,,,,NGO Sensorial Handicap Cooperation (Irsa),BE-BCE_KBO-0431955945,3.0,,,,iati_only
+Belgium,,,,Sensorial Handicap Cooperation,BE-BCE_KBO-0431955945,4.0,,,,iati_only
+Belgium,,,,Handicap International Belgique,BE-BCE_KBO-0432235661,23.0,,,,iati_only
+Belgium,,,,NGO Handicap International Belgium,BE-BCE_KBO-0432235661,8.0,,,,iati_only
+Belgium,,,,Eclosio asbl,BE-BCE_KBO-0432503697,11.0,,,,iati_only
+Belgium,,,,NGO Eclosio (Ex-ADG and ex-Universud-Liège),BE-BCE_KBO-0432503697,9.0,,,,iati_only
+Belgium,,,,FONDS VOOR ONTWIKKELINGSSAMENWERKING - SOCIALISTISCHE SOLIDARITEIT VZW,BE-BCE_KBO-0432552989,15.0,,,,iati_only
+Belgium,,,,NGO FOS Socialistische Solidariteit : Fonds voor Ontwikkelingssamenwerking - FOSco,BE-BCE_KBO-0432552989,5.0,,,,iati_only
+Belgium,,,,FIAN Belgium,BE-BCE_KBO-0432622077,5.0,,,,iati_only
+Belgium,,,,NGO FIAN Belgium (FoodFirst Information and Action Network),BE-BCE_KBO-0432622077,2.0,,,,iati_only
+Belgium,,,,NGO Solidarité Socialiste - SolSoc - FCD,BE-BCE_KBO-0432624255,6.0,,,,iati_only
+Belgium,,,,Solsoc,BE-BCE_KBO-0432624255,13.0,,,,iati_only
+Belgium,,,,Défi Belgique Afrique,BE-BCE_KBO-0433439550,4.0,,,,iati_only
+Belgium,,,,NGO Défi Belgique Afrique,BE-BCE_KBO-0433439550,4.0,,,,iati_only
+Belgium,,,,CODEART ASBL,BE-BCE_KBO-0434417468,3.0,,,,iati_only
+Belgium,,,,Memisa Belgique asbl,BE-BCE_KBO-0435563751,9.0,,,,iati_only
+Belgium,,,,NGO Memisa België  (Medische Missie samenwerking) - MEMISA,BE-BCE_KBO-0435563751,8.0,,,,iati_only
+Belgium,,,,Fairtrade Belgium vzw,BE-BCE_KBO-0441988715,4.0,,,,iati_only
+Belgium,,,,NGO Fairtrade Belgium,BE-BCE_KBO-0441988715,2.0,,,,iati_only
+Belgium,,,,VETERINAIRES SANS FRONTIERES / DIERENARTSEN ZONDER GRENZEN - BELGIUM,BE-BCE_KBO-0442168263,10.0,,,,iati_only
+Belgium,,,,Echos Communication,BE-BCE_KBO-0443262185,7.0,,,,iati_only
+Belgium,,,,NGO Echos Communication,BE-BCE_KBO-0443262185,4.0,,,,iati_only
+Belgium,,,,Institute for International Workers' Education,BE-BCE_KBO-0445412518,5.0,,,,iati_only
+Belgium,,,,SYNDIC ACV-CSCi,BE-BCE_KBO-0445412518,4.0,,,,iati_only
+Belgium,,,,NGO Quinoa (ex-Chantiers-Jeunes),BE-BCE_KBO-0445741823,2.0,,,,iati_only
+Belgium,,,,Quinoa,BE-BCE_KBO-0445741823,5.0,,,,iati_only
+Belgium,,,,Comité pour l'abolition des dettes illégitimes,BE-BCE_KBO-0446340550,4.0,,,,iati_only
+Belgium,,,,Avocats Sans Frontières,BE-BCE_KBO-0447404580,20.0,,,,iati_only
+Belgium,,,,NGO Avocats sans frontières,BE-BCE_KBO-0447404580,8.0,,,,iati_only
+Belgium,,,,Médecins Sans Vacances,BE-BCE_KBO-0448723978,6.0,,,,iati_only
+Belgium,,,,NGO Médecins Sans Vacances (ex Coop. Médicale Internationale),BE-BCE_KBO-0448723978,5.0,,,,iati_only
+Belgium,,,,Collectif Stratégies Alimentaires,BE-BCE_KBO-0448755949,7.0,,,,iati_only
+Belgium,,,,NGO CSA Collectif Stratégies Alimentaires,BE-BCE_KBO-0448755949,5.0,,,,iati_only
+Belgium,,,,"NGO-federatie, Vlaamse Federatie van NGO's voor ontwikkelingssamenwerking",BE-BCE_KBO-0449400604,4.0,,,,iati_only
+Belgium,,,,ngo-federatie (Flemish federation of Belgian ngo's of development cooperation),BE-BCE_KBO-0449400604,6.0,,,,iati_only
+Belgium,,,,Union des Villes et Communes de Wallonie,BE-BCE_KBO-0451461655,6.0,,,,iati_only
+Belgium,,,,Union des Villes et Communes de Wallonie - UVCW,BE-BCE_KBO-0451461655,4.0,,,,iati_only
+Belgium,,,,Association de la Ville et des Communes de la Région BXL-Capitale,BE-BCE_KBO-0451516390,4.0,,,,iati_only
+Belgium,,,,BRULOCALIS,BE-BCE_KBO-0451516390,6.0,,,,iati_only
+Belgium,,,,VVSG - Association of Flemish Cities and Municipalities,BE-BCE_KBO-0451857573,15.0,,,,iati_only
+Belgium,,,,Vereniging van Vlaamse Steden en Gemeenten - VVSG,BE-BCE_KBO-0451857573,7.0,,,,iati_only
+Belgium,,,,INSTITUT DE FORMATION SYNDICALE INTERNATIONALE asbl,BE-BCE_KBO-0453072647,15.0,,,,iati_only
+Belgium,,,,SYNDIC IFSI-ISVI,BE-BCE_KBO-0453072647,7.0,,,,iati_only
+Belgium,,,,Search for Common Ground,BE-BCE_KBO-0453475391,1.0,,,,iati_only
+Belgium,,,,NGO Search for Common Ground,BE-BCE_KBO-0453975341,3.0,,,,iati_only
+Belgium,,,,Search for Common Ground,BE-BCE_KBO-0453975341,30.0,,,,iati_only
+Belgium,,,,RCN Justice & Democratie,BE-BCE_KBO-0454555163,12.0,,,,iati_only
+Belgium,,,,Medecins du Monde Belgique - Dokters van de Wereld Belgïe,BE-BCE_KBO-0460162753,2.0,,,,iati_only
+Belgium,,,,Médecins du Monde Belgique,BE-BCE_KBO-0460162753,9.0,,,,iati_only
+Belgium,,,,NGO Médecins du Monde - DW/MMonde,BE-BCE_KBO-0460162753,10.0,,,,iati_only
+Belgium,,,,LIGHT FOR THE WORLD BELGIUM,BE-BCE_KBO-0460240749,5.0,,,,iati_only
+Belgium,,,,NGO Light for the World,BE-BCE_KBO-0460240749,3.0,,,,iati_only
+Belgium,,,,Centre Tricontinental,BE-BCE_KBO-0461076236,5.0,,,,iati_only
+Belgium,,,,NGO Centre tricontinental,BE-BCE_KBO-0461076236,4.0,,,,iati_only
+Belgium,,,,Belgian Red Cross-Flanders,BE-BCE_KBO-0461634084,17.0,,,,iati_only
+Belgium,,,,NGO Rode Kruis-Vlaanderen Internationaal,BE-BCE_KBO-0461634084,8.0,,,,iati_only
+Belgium,,,,NGO Frères des Hommes,BE-BCE_KBO-0461977940,4.0,,,,iati_only
+Belgium,,,,Croix-Rouge de Belgique Communauté francophone - Activités internationales ASBL,BE-BCE_KBO-0462132150,12.0,,,,iati_only
+Belgium,,,,"NGO Croix-Rouge de Belgique, Communauté francophone - Activités internationales",BE-BCE_KBO-0462132150,8.0,,,,iati_only
+Belgium,,,,ACODEV,BE-BCE_KBO-0462279234,7.0,,,,iati_only
+Belgium,,,,NGO Fédération francophone & germanophone des assoc. de coopération au Développement - ACODEV,BE-BCE_KBO-0462279234,4.0,,,,iati_only
+Belgium,,,,Chaîne de l'Espoir Belgique / Keten van Hoop België / Chain of Hope Belgium,BE-BCE_KBO-0463455904,4.0,,,,iati_only
+Belgium,,,,NGO Chaîne de l'Espoir (Keten van Hoop),BE-BCE_KBO-0463455904,5.0,,,,iati_only
+Belgium,,,,BENELUX AFRO CENTER,BE-BCE_KBO-0463729878,5.0,,,,iati_only
+Belgium,,,,NGO APOPO (Anti-persoonsmijnen Ontmijnende ProductOntwikkeling),BE-BCE_KBO-0464019195,5.0,,,,iati_only
+Belgium,,,,Laïcité et Humanisme en Afrique centrale,BE-BCE_KBO-0464147473,3.0,,,,iati_only
+Belgium,,,,NGO Laïcité et Humanisme en Afrique Centrale (LHAC),BE-BCE_KBO-0464147473,2.0,,,,iati_only
+Belgium,,,,GEOMOUN,BE-BCE_KBO-0472089102,5.0,,,,iati_only
+Belgium,,,,NGO GEOMOUN,BE-BCE_KBO-0472089102,4.0,,,,iati_only
+Belgium,,,,AFRICALIA,BE-BCE_KBO-0474198059,19.0,,,,iati_only
+Belgium,,,,Dynamo International asbl,BE-BCE_KBO-0474912493,3.0,,,,iati_only
+Belgium,,,,Beweging voor Internationale Solidariteit - Mouvement pour la Solidarité Internationale (BIS-MSI),BE-BCE_KBO-0478060441,3.0,,,,iati_only
+Belgium,,,,SYNDIC BIS-MIS,BE-BCE_KBO-0478060441,2.0,,,,iati_only
+Belgium,,,,BOS+ tropen,BE-BCE_KBO-0479222461,15.0,,,,iati_only
+Belgium,,,,NGO BOS+ (ex Groenhart//BOS+tropen),BE-BCE_KBO-0479222461,7.0,,,,iati_only
+Belgium,,,,NGO Studio Globo - Studio G,BE-BCE_KBO-0479866027,2.0,,,,iati_only
+Belgium,,,,Studio Globo,BE-BCE_KBO-0479866027,3.0,,,,iati_only
+Belgium,,,,NGO War-Affected people's Association International,BE-BCE_KBO-0537407021,2.0,,,,iati_only
+Belgium,,,,ARES - Académie de Recherche et d’Enseignement supérieur,BE-BCE_KBO-0546740696,137.0,,,,iati_only
+Belgium,,,,Académie de recherche et d'enseignement supérieur - ARES,BE-BCE_KBO-0546740696,22.0,,,,iati_only
+Belgium,,,,European Institute of Peace,BE-BCE_KBO-0550758080,8.0,,,,iati_only
+Belgium,,,,Rikolto International SON,BE-BCE_KBO-0662878501,13.0,,,,iati_only
+Belgium,,,,Seefar Foundation,BE-BCE_KBO-0665.649.335,1.0,,,,iati_only
+Belgium,,,,APPRO - Europe,BE-GTCF-630789842,2.0,,,,iati_only
+Belgium,,,,International Crisis Group,US-EIN-52-5170039,4.0,,,,iati_only
+Belgium,,,,Federation of Belgian Institutional Actors,XI-IATI-FIABEL,4.0,,,,iati_only
+Belgium,,,,Fiabel,XI-IATI-FIABEL,6.0,,,,iati_only
+Canada,International Development Research Centre,2.0,9871.0,International Development Research Centre,XM-DAC-301-2,5112.0,code,100.0,high,matched
+Canada,Global Affairs Canada,3.0,26884.0,"Foreign Affairs, Trade and Development Canada (DFATD)",CA-3,5531.0,alias,100.0,high,matched
+Canada,Canadian International Development Agency,1.0,5.0,,,,,,,crs_only
+Canada,Department of Finance Canada,4.0,13.0,,,,,,,crs_only
+Canada,Department of National Defence,7.0,20.0,,,,,,,crs_only
+Canada,Royal Canadian Mounted Police of Canada,8.0,59.0,,,,,,,crs_only
+Canada,Provincial Governments and municipalities,9.0,1372.0,,,,,,,crs_only
+Canada,"Immigration, Refugees and Citizenship Canada",10.0,154.0,,,,,,,crs_only
+Canada,Environment and Climate Change Canada,11.0,227.0,,,,,,,crs_only
+Canada,FinDev Canada,22.0,219.0,,,,,,,crs_only
+Canada,Export Development Canada,31.0,532.0,,,,,,,crs_only
+Canada,Miscellaneous,99.0,963.0,,,,,,,crs_only
+Canada,,,4.0,,,,,,,crs_only
+Canada,,,,Equality Fund,CA-CC-020387-4,130.0,,,,iati_only
+Canada,,,,Transparently Lebanese,CA-CC-1347404-6,1.0,,,,iati_only
+Canada,,,,Commonwealth of Learning,CA-CRA_ACR,1.0,,,,iati_only
+Canada,,,,Cowater International Inc,CA-CRA_ACR-101182509,10.0,,,,iati_only
+Canada,,,,CowaterSogema International Inc,CA-CRA_ACR-101182509,3.0,,,,iati_only
+Canada,,,,Action Canada for Sexual Health and Rights,CA-CRA_ACR-10784-8319-RR0001,2.0,,,,iati_only
+Canada,,,,Centre for International Studies and Cooperation,CA-CRA_ACR-118846575,1.0,,,,iati_only
+Canada,,,,Oxfam-Quebec,CA-CRA_ACR-119075091,1.0,,,,iati_only
+Canada,,,,The International Institute for Sustainable Development,CA-CRA_ACR-127202349,3.0,,,,iati_only
+Canada,,,,OpenNorth,CA-CRA_ACR-805837713,1.0,,,,iati_only
+Canada,,,,Grand Challenges Canada,CA-CRA_ACR-811793611,4.0,,,,iati_only
+Canada,,,,Rainbow Railroad,CA-CRA_ACR-827142530RR0001,20.0,,,,iati_only
+Canada,,,,Action Against Hunger Canada,CA-CRA_ACR-833634678RR0001,1.0,,,,iati_only
+Canada,,,,Nutrition International,CA-CRA_ACR-869974816,1.0,,,,iati_only
+Canada,,,,War Child Canada,CA-CRA_ACR-872374426,1.0,,,,iati_only
+Canada,,,,World University Service of Canada,CA-CRA_ARC-119304848,2.0,,,,iati_only
+Canada,,,,Alinea International Ltd,CA_AB-ABT-203435797,4.0,,,,iati_only
+Canada,,,,Alinea International Ltd.,CA_AB-ABT-203435797,3.0,,,,iati_only
+Canada,,,,CANADEM,CA_ON-ONT-1597880,15.0,,,,iati_only
+Canada,,,,Gender at Work,CA_ON-ONT-1783682,7.0,,,,iati_only
+Czechia,Czech Development Agency,1.0,578.0,,,,,,,crs_only
+Czechia,Ministry of Foreign Affairs,2.0,1821.0,,,,,,,crs_only
+Czechia,Ministry of Finance,3.0,35.0,,,,,,,crs_only
+Czechia,"Ministry of Education, Youth, Sports",4.0,243.0,,,,,,,crs_only
+Czechia,Ministry of Interior,5.0,347.0,,,,,,,crs_only
+Czechia,Ministry of Health,8.0,16.0,,,,,,,crs_only
+Czechia,Ministry of Industry and Trade,9.0,67.0,,,,,,,crs_only
+Czechia,Ministry of Labour and Social Affairs,12.0,3.0,,,,,,,crs_only
+Czechia,Universities,13.0,32.0,,,,,,,crs_only
+Czechia,Regional Governments and Municipalities,14.0,27.0,,,,,,,crs_only
+Czechia,Ministry of Environment,15.0,18.0,,,,,,,crs_only
+Czechia,State Office for Nuclear Saftey,16.0,1.0,,,,,,,crs_only
+Czechia,Ministry of Agriculture,19.0,4.0,,,,,,,crs_only
+Czechia,Czech National Development Bank,21.0,5.0,,,,,,,crs_only
+Czechia,Ministry of Culture,22.0,6.0,,,,,,,crs_only
+Czechia,Miscellaneous,99.0,287.0,,,,,,,crs_only
+Czechia,,,3.0,,,,,,,crs_only
+Czechia,,,,People in Need,CZ-ICO-25755277,33.0,,,,iati_only
+Denmark,Ministry of Foreign Affairs,1.0,5671.0,"Ministry of Foreign Affairs, Denmark",XM-DAC-3-1,20817.0,code,100.0,high,matched
+Denmark,Investment Fund For Developing Countries,3.0,325.0,,,,,,,crs_only
+Denmark,Other ministries,4.0,46.0,,,,,,,crs_only
+Denmark,"Ministry for Immigration, Integration and Housing",5.0,157.0,,,,,,,crs_only
+Denmark,Miscellaneous,99.0,6.0,,,,,,,crs_only
+Denmark,,,4.0,,,,,,,crs_only
+Denmark,,,,CKU,DK-CVR-12006004,378.0,,,,iati_only
+Denmark,,,,Center for Church-Based Development (CKU),DK-CVR-12006004,7.0,,,,iati_only
+Denmark,,,,CARE Danmark,DK-CVR-12921047,18.0,,,,iati_only
+Denmark,,,,DUF - Danish Youth Council,DK-CVR-13078513,343.0,,,,iati_only
+Denmark,,,,DUF - The Danish Youth Council,DK-CVR-13078513,1.0,,,,iati_only
+Denmark,,,,Mission East,DK-CVR-14723692,43.0,,,,iati_only
+Denmark,,,,Disabled People’s Organisations Denmark,DK-CVR-14766383,293.0,,,,iati_only
+Denmark,,,,Confederation of Danish Industry,DK-CVR-16077593,14.0,,,,iati_only
+Denmark,,,,ActionAid Denmark (Mellemfolkeligt Samvirke),DK-CVR-18243717,32.0,,,,iati_only
+Denmark,,,,CISU Civil Society in Development,DK-CVR-19348407,3261.0,,,,iati_only
+Denmark,,,,ADRA Danmark,DK-CVR-20074035,23.0,,,,iati_only
+Denmark,,,,ADRA Denmark,DK-CVR-20074035,2.0,,,,iati_only
+Denmark,,,,Plan International Denmark,DK-CVR-20356731,19.0,,,,iati_only
+Denmark,,,,Danish Trade Union Development Agency,DK-CVR-20453672,27.0,,,,iati_only
+Denmark,,,,Danish Refugee Council,DK-CVR-20699310,320.0,,,,iati_only
+Denmark,,,,Danish Red Cross,DK-CVR-20700211,48.0,,,,iati_only
+Denmark,,,,Danmission,DK-CVR-25191501,24.0,,,,iati_only
+Denmark,,,,SOS Børnebyerne,DK-CVR-25825012,2.0,,,,iati_only
+Denmark,,,,International Media Support,DK-CVR-26487013,6.0,,,,iati_only
+Denmark,,,,Caritas Denmark,DK-CVR-29439915,122.0,,,,iati_only
+Denmark,,,,3F,DK-CVR-31378028,15.0,,,,iati_only
+Denmark,,,,Trianglen,DK-CVR-33985339,44.0,,,,iati_only
+Denmark,,,,Globalt Fokus,DK-CVR-35429867,2.0,,,,iati_only
+Denmark,,,,DanChurchAid,DK-CVR-36980214,1032.0,,,,iati_only
+Denmark,,,,World Wide Fund for Nature Denmark,DK-CVR-40781218,29.0,,,,iati_only
+Denmark,,,,ICARS,DK-CVR-42047007,1.0,,,,iati_only
+Denmark,,,,International Centre for Antimicrobial Resistance Solutions,DK-CVR-42047007,1.0,,,,iati_only
+Denmark,,,,COWI,DK-CVR-44623528,2.0,,,,iati_only
+Denmark,,,,COWI A/S,DK-CVR-44623528,1.0,,,,iati_only
+Denmark,,,,Danish Family Planning Association,DK-CVR-58185728,27.0,,,,iati_only
+Denmark,,,,Red Barnet,DK-CVR-63407216,70.0,,,,iati_only
+Denmark,,,,Save the Children DK,DK-CVR-63407216,1.0,,,,iati_only
+Denmark,,,,Forests of the World,DK-CVR-78920610,19.0,,,,iati_only
+Denmark,,,,Oxfam Denmark,DK-CVR-88136411,41.0,,,,iati_only
+Denmark,,,,Oxfam IBIS,DK-CVR-88136411,26.0,,,,iati_only
+Denmark,,,,NIRAS,DK-CVR-DK-CVR-37295728,1.0,,,,iati_only
+EU Institutions,European Investment Bank,3.0,2214.0,European Investment Bank,XM-DAC-918-3,1395.0,code,100.0,high,matched
+EU Institutions,European Commission,1.0,44532.0,,,,,,,crs_only
+EU Institutions,European Development Fund,2.0,8425.0,,,,,,,crs_only
+EU Institutions,Macro-Financial Assistance,5.0,54.0,,,,,,,crs_only
+EU Institutions,Miscellaneous,99.0,3.0,,,,,,,crs_only
+EU Institutions,,,4.0,,,,,,,crs_only
+Finland,Ministry of Foreign Affairs,3.0,3832.0,Ministry for Foreign Affairs of Finland,FI-3,23301.0,fuzzy,100.0,high,matched
+Finland,Finnish Government,1.0,149.0,,,,,,,crs_only
+Finland,FinnFund,2.0,360.0,,,,,,,crs_only
+Finland,,,5.0,,,,,,,crs_only
+Finland,,,,Nordic Environment Finance Corporation (NEFCO),FI-PRO-00990390-0,1.0,,,,iati_only
+Finland,,,,Finn Church Aid (Kirkon Ulkomaanapu sr),FI-PRO-0998454-4,2.0,,,,iati_only
+Finland,,,,Caritas Finland,FI-PRO-139407,1.0,,,,iati_only
+Finland,,,,Plan International Finland,FI-PRO-1498487-2,25.0,,,,iati_only
+Finland,,,,European Forest Institute,FI-PRO-1993025-9,3.0,,,,iati_only
+Finland,,,,Riverrecycle Oy,FI-PRO-3087706-5,1.0,,,,iati_only
+France,French Development Agency,3.0,7229.0,AFD,FR-3,4707.0,alias,100.0,high,matched
+France,Ministry of Foreign Affairs,6.0,30478.0,MAEDI,FR-6,161.0,alias,100.0,high,matched
+France,MINEFI/NATEXIS,2.0,1749.0,,,,,,,crs_only
+France,COOP DECENTRAL/MAE,8.0,12819.0,,,,,,,crs_only
+France,"Ministry of Economy, Finance and Industry",10.0,280.0,,,,,,,crs_only
+France,Ministry of Interior,12.0,577.0,,,,,,,crs_only
+France,Ministry of Agriculture,13.0,348.0,,,,,,,crs_only
+France,Ministry of Defence,14.0,119.0,,,,,,,crs_only
+France,Interdepartmental,15.0,1252.0,,,,,,,crs_only
+France,Other Ministries,16.0,34.0,,,,,,,crs_only
+France,"Ministry of Education, Higher education and Research",17.0,3367.0,,,,,,,crs_only
+France,MIN/EQUIPEMENT,30.0,1275.0,,,,,,,crs_only
+France,MIN/SANTE,36.0,14.0,,,,,,,crs_only
+France,Proparco,44.0,1497.0,,,,,,,crs_only
+France,STOA,45.0,37.0,,,,,,,crs_only
+France,CIRAD,46.0,150.0,,,,,,,crs_only
+France,IRD,47.0,3420.0,,,,,,,crs_only
+France,Miscellaneous,99.0,7936.0,,,,,,,crs_only
+France,,,4.0,,,,,,,crs_only
+France,,,,Médecins du Monde France,FR-INSEE-32101874900127,2.0,,,,iati_only
+France,,,,Solidarites International,FR-INSEE-389515180,4.0,,,,iati_only
+France,,,,Syrian Center for Media and Freedom of Expression,FR-INSEE-83764263600018,4.0,,,,iati_only
+France,,,,piermarc,FR-INSEE-93282389100019,1.0,,,,iati_only
+France,,,,Action Contre la Faim France,FR-RCS-31899089200065,19.0,,,,iati_only
+France,,,,ACTED,FR-RCS-402886816,2.0,,,,iati_only
+France,,,,Triangle Génération Humanitaire,FR-RCS-40885667200030,1.0,,,,iati_only
+France,,,,Relief International France,FR-RCS-42956525200054,1.0,,,,iati_only
+France,,,,Bibliothèques Sans Frontières,FR-RCS-49962201700014,2.0,,,,iati_only
+France,,,,Handicap International Federation,FR-RCS-519655997,23.0,,,,iati_only
+France,,,,Première Urgence Internationale,FR-RCS-53119997400027,2.0,,,,iati_only
+France,,,,Centre International de Développement et de Recherche,FR-RCS-78049888700022,1.0,,,,iati_only
+France,,,,The Alliance for International Medical Action (ALIMA),FR-RCS-83162039800030,1.0,,,,iati_only
+France,,,,Le Fonds International pour les Medias dInteret Public (IFPIM),FR-RCS-92460256800025,1.0,,,,iati_only
+France,,,,ACTED,FR-SIRET-4028868160030,1.0,,,,iati_only
+France,,,,Secours Catholique-Caritas France,FR-SIRET-77566669600015,635.0,,,,iati_only
+Germany,Federal Foreign Office,7.0,15096.0,Germany - Federal Foreign Office,XM-DAC-5-7,7295.0,code,100.0,high,matched
+Germany,Federal Ministry for Economic Affairs and Climate Action,62.0,725.0,IKI Secretariat,XI-IATI-IKI,1179.0,alias,100.0,high,matched
+Germany,Federal Ministry for Economic Cooperation and Development,1.0,36923.0,Federal Ministry for Economic Cooperation and Development (BMZ),DE-1,34308.0,fuzzy,100.0,high,matched
+Germany,KfW Bankengruppe (KfW banking group),2.0,1344.0,,,,,,,crs_only
+Germany,Deutsche Investitions- und Entwicklungsgesellschaft mbH (German Investment and Development Company),4.0,4490.0,,,,,,,crs_only
+Germany,Federal Ministry of Finance,5.0,490.0,,,,,,,crs_only
+Germany,"Federal Ministry for the Enviroment, Nature Conservation, Nuclear Safety and Consumer Protection",9.0,1871.0,,,,,,,crs_only
+Germany,Federal States and Local Governments,12.0,769.0,,,,,,,crs_only
+Germany,Euler Hermes Aktiengesellschaft,34.0,0.0,,,,,,,crs_only
+Germany,Federal Ministry of the Interior and Community,60.0,488.0,,,,,,,crs_only
+Germany,Federal Ministry of Justice,61.0,129.0,,,,,,,crs_only
+Germany,Federal Ministry of Food and Agriculture,63.0,793.0,,,,,,,crs_only
+Germany,Federal Ministry of Defence,64.0,90.0,,,,,,,crs_only
+Germany,"Federal Ministry for Family Affairs, Senior Citizens, Women and Youth",65.0,15.0,,,,,,,crs_only
+Germany,Federal Ministry of Health,66.0,311.0,,,,,,,crs_only
+Germany,Federal Ministry for Digital and Transport,67.0,53.0,,,,,,,crs_only
+Germany,Federal Ministry of Education and Research,68.0,7487.0,,,,,,,crs_only
+Germany,Federal Government Commissioner for Culture and the Media,69.0,206.0,,,,,,,crs_only
+Germany,German Bundestag,70.0,214.0,,,,,,,crs_only
+Germany,Federal Ministry of Labour and Social Affairs,71.0,13.0,,,,,,,crs_only
+Germany,Land Schleswig-Holstein,80.0,167.0,,,,,,,crs_only
+Germany,Free and Hanseatic City of Hamburg,81.0,409.0,,,,,,,crs_only
+Germany,Land Lower-Saxony,82.0,387.0,,,,,,,crs_only
+Germany,Free Hanseatic City of Bremen,83.0,343.0,,,,,,,crs_only
+Germany,Land North Rhine-Westphalia,84.0,707.0,,,,,,,crs_only
+Germany,Land Hesse,85.0,625.0,,,,,,,crs_only
+Germany,Land Rhineland-Palatinate,86.0,127.0,,,,,,,crs_only
+Germany,Land Baden-Württemberg,87.0,506.0,,,,,,,crs_only
+Germany,Free State of Bavaria,88.0,1489.0,,,,,,,crs_only
+Germany,Land Saarland,89.0,171.0,,,,,,,crs_only
+Germany,Land Berlin,90.0,160.0,,,,,,,crs_only
+Germany,Land Brandenburg,91.0,82.0,,,,,,,crs_only
+Germany,Land Mecklenburg-Western Pomerania,92.0,27.0,,,,,,,crs_only
+Germany,Land Saxony-Anhalt,93.0,102.0,,,,,,,crs_only
+Germany,Free State of Saxony,94.0,150.0,,,,,,,crs_only
+Germany,Free State of Thuringia,95.0,135.0,,,,,,,crs_only
+Germany,Miscellaneous,99.0,6.0,,,,,,,crs_only
+Germany,,,6.0,,,,,,,crs_only
+Germany,,,,Fairtrade Labelling Organizations International,DE-AG-VR7795,1.0,,,,iati_only
+Germany,,,,Solar Cooling Engineering GmbH,DE-COA-321401258,2.0,,,,iati_only
+Germany,,,,Fosera Solarsystems GmbH & Co. KGaA,DE-COA-HRB726528,1.0,,,,iati_only
+Germany,,,,Forschungsinstitut zur Zukunft der Arbeit GmbH (IZA),DE-CR-7745,81.0,,,,iati_only
+Germany,,,,IFOAM - Organics International,DE-CR-BonnVR8726,57.0,,,,iati_only
+Germany,,,,World Vision Germany,DE-CR-RA000209-VR1207,165.0,,,,iati_only
+Germany,,,,International Civil Society Centre,DE-CR-RA000217-HRB109333,1.0,,,,iati_only
+Germany,,,,Democracy Reporting International gGmbH,DE-CR-RA000217-HRB121747B,4.0,,,,iati_only
+Germany,,,,Wayamo Foundation,DE-CR-RA000217-HRB157125B,2.0,,,,iati_only
+Germany,,,,Mnemonic gUG,DE-CR-RA000217-HRB196905,6.0,,,,iati_only
+Germany,,,,Deutsche Welthungerhilfe,DE-CR-RA000220-VR3810,68.0,,,,iati_only
+Germany,,,,Welthungerhilfe,DE-CR-RA000220-VR3810,169.0,,,,iati_only
+Germany,,,,Particip GmbH,DE-CR-RA000243-HRB5459,1.0,,,,iati_only
+Germany,,,,Water Integrity Network Association,DE-CR-VR32914,12.0,,,,iati_only
+Germany,,,,Center for Applied Research in Partnership with the Orient e.V.,DE-CR-VR9971,1.0,,,,iati_only
+Germany,,,,Legacy Landscapes Fund,XI-LEI-529900SKOVW9DANRVO17,15.0,,,,iati_only
+Germany,,,,Germany GIZ Non BMZ,XM-DAC-5-52,66.0,,,,iati_only
+Ireland,Department of Foreign Affairs,1.0,13965.0,DFAT / Irish Aid,XM-DAC-21-1,18766.0,code,100.0,high,matched
+Ireland,Department of Foreign Affairs,1.0,13965.0,Not Disclosed,XM-DAC-21-1,1.0,code,100.0,high,matched
+Ireland,Department of Foreign Affairs,1.0,13965.0,Not disclosed,XM-DAC-21-1,2.0,code,100.0,high,matched
+Ireland,Department of Finance,2.0,6.0,,,,,,,crs_only
+Ireland,"Department of Agriculture, Food and the Marine",3.0,51.0,,,,,,,crs_only
+Ireland,Miscellaneous,99.0,63.0,,,,,,,crs_only
+Ireland,,,,GOAL UK,GB-CHC-1107403,8.0,,,,iati_only
+Ireland,,,,Concern Worldwide,IE-CHY-20009090,74.0,,,,iati_only
+Ireland,,,,Trocaire,IE-CHY-20009601,20.0,,,,iati_only
+Ireland,,,,Ethiopiaid Ireland,IE-CHY-20041069,9.0,,,,iati_only
+Ireland,,,,Self Help Africa,IE-CHY-6663,4.0,,,,iati_only
+Ireland,,,,Christian Aid Ireland,IE-CHY-6998,64.0,,,,iati_only
+Ireland,,,,Not disclosed,Not disclosed,1.0,,,,iati_only
+Israel,Israel MASHAV,1.0,211.0,,,,,,,crs_only
+Israel,Israeli public universities,2.0,219.0,,,,,,,crs_only
+Israel,Ministry of Education,3.0,34.0,,,,,,,crs_only
+Israel,Ministry of Aliyah and Integration,4.0,5.0,,,,,,,crs_only
+Israel,local government - Municipal authorities,5.0,2.0,,,,,,,crs_only
+Israel,Water Authority,6.0,6.0,,,,,,,crs_only
+Israel,Ministry of Agriculture,7.0,13.0,,,,,,,crs_only
+Israel,Ministry of Construction and Housing,8.0,11.0,,,,,,,crs_only
+Israel,Prime Minister's Office,9.0,127.0,,,,,,,crs_only
+Israel,Ministry of Economics,10.0,1.0,,,,,,,crs_only
+Israel,The Office for Regional Cooperation,11.0,2.0,,,,,,,crs_only
+Israel,Ministry of the Environment,12.0,4.0,,,,,,,crs_only
+Israel,Ministry of Welfare and Social Services,13.0,2.0,,,,,,,crs_only
+Israel,Ministry of Health,14.0,4.0,,,,,,,crs_only
+Israel,Ministry of Foreign Affairs,15.0,536.0,,,,,,,crs_only
+Israel,Ministry of Science,17.0,2.0,,,,,,,crs_only
+Israel,Health Funds,22.0,3.0,,,,,,,crs_only
+Israel,,,,Musalaha Ministry of Reconciliation,IL-RA-580166452,1.0,,,,iati_only
+Israel,,,,Tech2Peace is the reporting organisation.,IL-RA-580675486,3.0,,,,iati_only
+Italy,Agenzia italiana per la cooperazione allo sviluppo,4.0,2440.0,AICS - Italian Agency for Cooperation and Development,XM-DAC-6-4,3090.0,code,100.0,high,matched
+Italy,Central administration,7.0,1149.0,,,,,,,crs_only
+Italy,Local administration - Unspecified,8.0,1422.0,,,,,,,crs_only
+Italy,Artigiancassa,9.0,293.0,,,,,,,crs_only
+Italy,Earmarked fiscal flows to NGOs & religious organisations,10.0,5959.0,,,,,,,crs_only
+Italy,Public universities and research institutes and Italian red cross,11.0,5531.0,,,,,,,crs_only
+Italy,Ministry of Foreign Affairs and International Cooperation,12.0,969.0,,,,,,,crs_only
+Italy,Ministry of Economy and Finance,13.0,103.0,,,,,,,crs_only
+Italy,Italian Society for Enterprises Abroad,14.0,763.0,,,,,,,crs_only
+Italy,Ministry of Environment and Energy Security,15.0,190.0,,,,,,,crs_only
+Italy,Cassa Depositi e Prestiti,16.0,27.0,,,,,,,crs_only
+Italy,Third Party funds administered by CDP,17.0,392.0,,,,,,,crs_only
+Italy,Sezione Speciale per l'Assicurazione del Credito all'Esportazione,74.0,10.0,,,,,,,crs_only
+Italy,Local administration - Regions and autonomous provinces,81.0,398.0,,,,,,,crs_only
+Italy,Local administration - Municipalities and metropolitan cities,82.0,53.0,,,,,,,crs_only
+Italy,Miscellaneous,99.0,2.0,,,,,,,crs_only
+Italy,Earmarked fiscal flows to NGOs,101.0,108.0,,,,,,,crs_only
+Italy,Earmarked fiscal flows to religious organisations,102.0,1479.0,,,,,,,crs_only
+Italy,"Ministry of Economy and Finance funds, administered by CDP",171.0,141.0,,,,,,,crs_only
+Italy,"Ministry of Environment and Energy Security, funds administered by CDP",172.0,6.0,,,,,,,crs_only
+Italy,,,6.0,,,,,,,crs_only
+Italy,,,,CUAMM - Doctors with Africa,IT-CF-00677540288,8.0,,,,iati_only
+Italy,,,,SOS ITALIA,IT-CF-80017510225,1.0,,,,iati_only
+Italy,,,,Cesvi,IT-CF-95008730160,1.0,,,,iati_only
+Italy,,,,INTERSOS onlus,IT-CF-97091470589,4.0,,,,iati_only
+Italy,,,,We World - GVC ONLUS,IT-RI-97241280151,6.0,,,,iati_only
+Italy,,,,We World - GVC Onlus,IT-RI-97241280151,1.0,,,,iati_only
+Japan,Japanese International Co-operation Agency,8.0,75203.0,Japan International Cooperation Agency,XM-DAC-701-8,378.0,code,100.0,high,matched
+Japan,Japanese International Co-operation Agency,8.0,75203.0,Japan International Cooperation Agency (JICA),XM-DAC-701-8,88.0,code,100.0,high,matched
+Japan,"Ministry of Agriculture, Forestry and Fisheries",1.0,497.0,,,,,,,crs_only
+Japan,Ministry of Foreign Affairs,2.0,11547.0,,,,,,,crs_only
+Japan,Japan Overseas Development Co-operation,10.0,2.0,,,,,,,crs_only
+Japan,Japan Bank for International Co-operation,11.0,7.0,,,,,,,crs_only
+Japan,Other Ministries,12.0,2292.0,,,,,,,crs_only
+Japan,Public Corporations,13.0,68.0,,,,,,,crs_only
+Japan,Prefectures,14.0,433.0,,,,,,,crs_only
+Japan,Ordinance-designed Cities,15.0,87.0,,,,,,,crs_only
+Japan,Nippon Export and Investment Insurance,71.0,0.0,,,,,,,crs_only
+Japan,,,5.0,,,,,,,crs_only
+Korea,Ministry of Strategy and Finance,1.0,295.0,,,,,,,crs_only
+Korea,Export-Import Bank of Korea,2.0,2231.0,,,,,,,crs_only
+Korea,Ministry of Foreign Affairs and Trade,3.0,1336.0,,,,,,,crs_only
+Korea,Korea International Cooperation Agency,4.0,10815.0,,,,,,,crs_only
+Korea,Miscellaneous,99.0,10028.0,,,,,,,crs_only
+Korea,,,4.0,,,,,,,crs_only
+Korea,,,,Office for Government Policy Coordination,KR-GOV-010,2670.0,,,,iati_only
+Netherlands,NCM Credit Management Worldwide,33.0,593.0,Atradius Dutch State Business,NL-KVK-33226495,131.0,alias,100.0,high,matched
+Netherlands,Dutch Good Growth Fund – Financing Local SMEs,16.0,69.0,Stichting Fondsbeheer DGGF Lokaal MKB,NL-KVK-61172863,154.0,alias,100.0,high,matched
+Netherlands,Dutch Good Growth Fund – Financing Local SMEs,16.0,69.0,Stichting fondsbeheer DGGF lokaal MKB,NL-KVK-61172863,5.0,alias,100.0,high,matched
+Netherlands,Ministry of Foreign Affairs of the Netherlands,1.0,4217.0,Ministry of Foreign Affairs of the Netherlands,XM-DAC-7,11290.0,alias,100.0,high,matched
+Netherlands,Access to Energy Fund,11.0,21.0,,,,,,,crs_only
+Netherlands,Building Prospects,12.0,32.0,,,,,,,crs_only
+Netherlands,Dutch Fund for Climate and Development,13.0,10.0,,,,,,,crs_only
+Netherlands,MASSIF,14.0,37.0,,,,,,,crs_only
+Netherlands,Dutch Good Growth Fund – Investing Dutch entrepreneurs,15.0,78.0,,,,,,,crs_only
+Netherlands,Miscellaneous,99.0,5.0,,,,,,,crs_only
+Netherlands,,,,Gender Equality Network,MM-MHA-0295,5.0,,,,iati_only
+Netherlands,,,,VEI,NL-KVK-08134161,51.0,,,,iati_only
+Netherlands,,,,Kadaster International,NL-KVK-08215619-201210000,2.0,,,,iati_only
+Netherlands,,,,Wageningen University & Research - Stichting Wageningen Research,NL-KVK-09098104,15.0,,,,iati_only
+Netherlands,,,,Advance Consulting,NL-KVK-09108013,4.0,,,,iati_only
+Netherlands,,,,PRACTICA Foundation,NL-KVK-09119363,10.0,,,,iati_only
+Netherlands,,,,Resilience BV,NL-KVK-09181221,2.0,,,,iati_only
+Netherlands,,,,Heifer Netherlands,NL-KVK-20093733,15.0,,,,iati_only
+Netherlands,,,,Ecorys,NL-KVK-24316726,1.0,,,,iati_only
+Netherlands,,,,Right to Play Netherlands Foundation,NL-KVK-24365461,1.0,,,,iati_only
+Netherlands,,,,NEDERLANDSE FINANCIERINGS-MAATSCHAP,NL-KVK-27078545,4.0,,,,iati_only
+Netherlands,,,,Nederlandse Financierings-Maatschappij voor Ontwikkelingslanden N.V. (FMO),NL-KVK-27078545,1269.0,,,,iati_only
+Netherlands,,,,UNICEF Netherlands National Committee,NL-KVK-27102631,19.0,,,,iati_only
+Netherlands,,,,Oxfam Novib,NL-KVK-27108436,7954.0,,,,iati_only
+Netherlands,,,,Netherlands Water Partnership,NL-KVK-27186453,1.0,,,,iati_only
+Netherlands,,,,NIMD,NL-KVK-27189542,138.0,,,,iati_only
+Netherlands,,,,Nederlands Instituut voor Meerpartijendemocratie,NL-KVK-27189542,34.0,,,,iati_only
+Netherlands,,,,VNG International,NL-KVK-27195046,45.0,,,,iati_only
+Netherlands,,,,Aqua for All,NL-KVK-27248417,3.0,,,,iati_only
+Netherlands,,,,Support Trust for Africa Development,NL-KVK-27251823,1.0,,,,iati_only
+Netherlands,,,,ActionAid International,NL-KVK-27264198,1.0,,,,iati_only
+Netherlands,,,,Red Cross Red Crescent Climate Centre,NL-KVK-27267681,18.0,,,,iati_only
+Netherlands,,,,DECP,NL-KVK-27284008,87.0,,,,iati_only
+Netherlands,,,,Hague Institute for the Innovation of Law,NL-KVK-27290536,19.0,,,,iati_only
+Netherlands,,,,HiiL innovating Justice,NL-KVK-27290536,2.0,,,,iati_only
+Netherlands,,,,WO=MEN,NL-KVK-27293385,12.0,,,,iati_only
+Netherlands,,,,"WO=MEN, Dutch Gender Platform",NL-KVK-27293385,6.0,,,,iati_only
+Netherlands,,,,The Hague Academy for Local Governance,NL-KVK-27293917,7.0,,,,iati_only
+Netherlands,,,,Stichting SHO - Giro555,NL-KVK-27302841,6.0,,,,iati_only
+Netherlands,,,,ARQ National Psychotrauma Centre,NL-KVK-27310568,1.0,,,,iati_only
+Netherlands,,,,Akvo Foundation,NL-KVK-27327087,24.0,,,,iati_only
+Netherlands,,,,Sociaal-Economische Raad,NL-KVK-27363950,9.0,,,,iati_only
+Netherlands,,,,WOTRO Science for Global Development,NL-KVK-27367015,5.0,,,,iati_only
+Netherlands,,,,Universiteit Leiden,NL-KVK-27368929,4.0,,,,iati_only
+Netherlands,,,,Netherlands Enterprise Agency,NL-KVK-27378529,6265.0,,,,iati_only
+Netherlands,,,,Rabo Partnerships B.V.,NL-KVK-30114598,7.0,,,,iati_only
+Netherlands,,,,Palladium Europe,NL-KVK-30114696,1.0,,,,iati_only
+Netherlands,,,,Larive International,NL-KVK-30157019,12.0,,,,iati_only
+Netherlands,,,,MVO Nederland,NL-KVK-30195730,17.0,,,,iati_only
+Netherlands,,,,Netherlands Food Partnership,NL-KVK-30204842,3.0,,,,iati_only
+Netherlands,,,,PAX,NL-KVK-30214009,28.0,,,,iati_only
+Netherlands,,,,PAX},NL-KVK-30214009,5.0,,,,iati_only
+Netherlands,,,,Impunity Watch,NL-KVK-30238214,3.0,,,,iati_only
+Netherlands,,,,Kerk in Actie,NL-KVK-30258482,4.0,,,,iati_only
+Netherlands,,,,Koninklijk Nederlands Meteorologisch Instituut,NL-KVK-30276595,1.0,,,,iati_only
+Netherlands,,,,Sympany+,NL-KVK-30285304,1.0,,,,iati_only
+Netherlands,,,,Twynstra Gudde Holding B.V.,NL-KVK-31047672,1.0,,,,iati_only
+Netherlands,,,,Stichting RNW Media,NL-KVK-32022621,6.0,,,,iati_only
+Netherlands,,,,IPA,NL-KVK-32037590,15.0,,,,iati_only
+Netherlands,,,,RUAF Foundation,NL-KVK-32102434,4.0,,,,iati_only
+Netherlands,,,,CHOICE for Youth and Sexuality,NL-KVK-32108345,17.0,,,,iati_only
+Netherlands,,,,SCOPEinsight B.V.,NL-KVK-32160247,3.0,,,,iati_only
+Netherlands,,,,Royal Tropical Institute,NL-KVK-33185213,22.0,,,,iati_only
+Netherlands,,,,AWEPA,NL-KVK-34106722,10.0,,,,iati_only
+Netherlands,,,,Fair Wear Foundation,NL-KVK-34111374,30.0,,,,iati_only
+Netherlands,,,,Stichting Rijksakademie van beeldende kunst,NL-KVK-34123218,1.0,,,,iati_only
+Netherlands,,,,Fairfood International,NL-KVK-34141098,6.0,,,,iati_only
+Netherlands,,,,AFEW International,NL-KVK-34148682,6.0,,,,iati_only
+Netherlands,,,,UTZ - joined forces with Rainforest Alliance,NL-KVK-34159275,9.0,,,,iati_only
+Netherlands,,,,Radio La Benevolencija,NL-KVK-34176587,3.0,,,,iati_only
+Netherlands,,,,Access to Medicine Foundation,NL-KVK-34185938,7.0,,,,iati_only
+Netherlands,,,,dance4life,NL-KVK-34197379,8.0,,,,iati_only
+Netherlands,,,,RAIN foundation,NL-KVK-34200988,15.0,,,,iati_only
+Netherlands,,,,Acacia Water,NL-KVK-34200988-PMS-154,1.0,,,,iati_only
+Netherlands,,,,Partos,NL-KVK-34214586,14.0,,,,iati_only
+Netherlands,,,,Max Foundation,NL-KVK-34219433,6.0,,,,iati_only
+Netherlands,,,,Stichting Health Insurance Fund,NL-KVK-34234456,4.0,,,,iati_only
+Netherlands,,,,World Waternet,NL-KVK-34271281,15.0,,,,iati_only
+Netherlands,,,,Free a Girl,NL-KVK-34308169,21.0,,,,iati_only
+Netherlands,,,,University of Amsterdam,NL-KVK-34370207,1.0,,,,iati_only
+Netherlands,,,,Unie van Waterschappen,NL-KVK-40407706,19.0,,,,iati_only
+Netherlands,,,,Netherlands Red Cross,NL-KVK-40409352,6.0,,,,iati_only
+Netherlands,,,,The Netherlands Red Cross,NL-KVK-40409352,1571.0,,,,iati_only
+Netherlands,,,,Royal Netherlands Football Association,NL-KVK-40478591,1.0,,,,iati_only
+Netherlands,,,,COC Nederland,NL-KVK-40530156,19.0,,,,iati_only
+Netherlands,,,,Milieudefensie,NL-KVK-40530467,27.0,,,,iati_only
+Netherlands,,,,Amnesty International The Netherlands,NL-KVK-40530953,1.0,,,,iati_only
+Netherlands,,,,"Amnesty International, The Netherlands",NL-KVK-40530953,9.0,,,,iati_only
+Netherlands,,,,Friends of the Earth International,NL-KVK-40535338,4.0,,,,iati_only
+Netherlands,,,,Dokters van de Wereld NL,NL-KVK-40539494,7.0,,,,iati_only
+Netherlands,,,,Simavi,NL-KVK-40594571,1.0,,,,iati_only
+Netherlands,,,,Stichting Simavi,NL-KVK-40594571,39.0,,,,iati_only
+Netherlands,,,,ZOA,NL-KVK-41009723,129.0,,,,iati_only
+Netherlands,,,,Stichting Red een Kind,NL-KVK-41022454,9.0,,,,iati_only
+Netherlands,,,,Stichting Leprazending Nederland - The Leprosy Mission Netherlands,NL-KVK-41039028,4.0,,,,iati_only
+Netherlands,,,,Agriterra Foundation,NL-KVK-41048542,400.0,,,,iati_only
+Netherlands,,,,Stichting Agriterra,NL-KVK-41048542,435.0,,,,iati_only
+Netherlands,,,,ECDPM,NL-KVK-41077447,11.0,,,,iati_only
+Netherlands,,,,European Journalism Centre,NL-KVK-41078390,10.0,,,,iati_only
+Netherlands,,,,Liliane Fonds,NL-KVK-41081480,7.0,,,,iati_only
+Netherlands,,,,Stichting Woord en Daad,NL-KVK-41118168,17.0,,,,iati_only
+Netherlands,,,,Maastricht School of Management,NL-KVK-41145371,1.0,,,,iati_only
+Netherlands,,,,Deltares,NL-KVK-41146461,28.0,,,,iati_only
+Netherlands,,,,IHE Delft Institute for Water Education,NL-KVK-41146484,4.0,,,,iati_only
+Netherlands,,,,Terre des Hommes Netherlands,NL-KVK-41149287,464.0,,,,iati_only
+Netherlands,,,,Stichting Vluchteling,NL-KVK-41149486,165.0,,,,iati_only
+Netherlands,,,,Mensen met een Missie,NL-KVK-41149831,18.0,,,,iati_only
+Netherlands,,,,Nuffic,NL-KVK-41150085,7326.0,,,,iati_only
+Netherlands,,,,Amref Flying Doctors,NL-KVK-41150298,61.0,,,,iati_only
+Netherlands,,,,Amref Health Africa NL,NL-KVK-41150298,25.0,,,,iati_only
+Netherlands,,,,Justice & Peace Netherlands,NL-KVK-41150792,3.0,,,,iati_only
+Netherlands,,,,Solidaridad Europe,NL-KVK-41150939,1.0,,,,iati_only
+Netherlands,,,,IRC International Water and Sanitation Centre,NL-KVK-41151952,5.0,,,,iati_only
+Netherlands,,,,SNV Netherlands Development Organisation,NL-KVK-41152786,79.0,,,,iati_only
+Netherlands,,,,Clingendael Institute,NL-KVK-41152832,7.0,,,,iati_only
+Netherlands,,,,World Federalist Movement - Institute for Global Policy,NL-KVK-41153698,1.0,,,,iati_only
+Netherlands,,,,Tropenbos International,NL-KVK-41155305,46.0,,,,iati_only
+Netherlands,,,,VSO Netherlands,NL-KVK-41155934,7.0,,,,iati_only
+Netherlands,,,,Care Nederland,NL-KVK-41158230,133.0,,,,iati_only
+Netherlands,,,,Prince Claus Fund,NL-KVK-41159889,32.0,,,,iati_only
+Netherlands,,,,Cordaid,NL-KVK-41160054,682.0,,,,iati_only
+Netherlands,,,,PUM Netherlands,NL-KVK-41160229,96.0,,,,iati_only
+Netherlands,,,,Center for International Legal Cooperation,NL-KVK-41166983,1.0,,,,iati_only
+Netherlands,,,,Stichting Fern,NL-KVK-41169658,25.0,,,,iati_only
+Netherlands,,,,WASTE,NL-KVK-41172933,1.0,,,,iati_only
+Netherlands,,,,WASTE advisers on urban environment and development,NL-KVK-41172933,3.0,,,,iati_only
+Netherlands,,,,Stichting Tearfund Nederland,NL-KVK-41177385,1.0,,,,iati_only
+Netherlands,,,,TEAR fund Nederland,NL-KVK-41177385,4.0,,,,iati_only
+Netherlands,,,,Tearfund Nederland,NL-KVK-41177385,63.0,,,,iati_only
+Netherlands,,,,WNF Wereld Natuur Fonds,NL-KVK-41177588,7.0,,,,iati_only
+Netherlands,,,,WWF Netherlands,NL-KVK-41177588,9.0,,,,iati_only
+Netherlands,,,,Mondiaal FNV,NL-KVK-41177601,59.0,,,,iati_only
+Netherlands,,,,World Vision Netherlands,NL-KVK-41179943,74.0,,,,iati_only
+Netherlands,,,,SeeYou Foundation,NL-KVK-41180500,4.0,,,,iati_only
+Netherlands,,,,IUCN Netherlands Committee,NL-KVK-41180885,48.0,,,,iati_only
+Netherlands,,,,Netherlands Commission for Environmental Assessment,NL-KVK-41185216,42.0,,,,iati_only
+Netherlands,,,,Women Engage for a Common Future,NL-KVK-41186799,15.0,,,,iati_only
+Netherlands,,,,Rutgers,NL-KVK-41193594,58.0,,,,iati_only
+Netherlands,,,,International Bureau of Fiscal Documentation (IBFD),NL-KVK-41197411,128.0,,,,iati_only
+Netherlands,,,,SOS Children's Villages The Netherlands,NL-KVK-41197577,31.0,,,,iati_only
+Netherlands,,,,Hivos,NL-KVK-41198677,34.0,,,,iati_only
+Netherlands,,,,Plan International Netherlands,NL-KVK-41198890,291.0,,,,iati_only
+Netherlands,,,,Rabo Foundation,NL-KVK-41199142,1.0,,,,iati_only
+Netherlands,,,,NLR,NL-KVK-41199723,1.0,,,,iati_only
+Netherlands,,,,Netherlands Leprosy Relief,NL-KVK-41199723,1.0,,,,iati_only
+Netherlands,,,,The Hunger Project,NL-KVK-41201198,6.0,,,,iati_only
+Netherlands,,,,Save the Children Netherlands,NL-KVK-41201463,151.0,,,,iati_only
+Netherlands,,,,Wemos,NL-KVK-41201644,3.0,,,,iati_only
+Netherlands,,,,Wemos Foundation,NL-KVK-41201644,2.0,,,,iati_only
+Netherlands,,,,Transnational Institute,NL-KVK-41201806,5.0,,,,iati_only
+Netherlands,,,,Mama Cash,NL-KVK-41202535,51.0,,,,iati_only
+Netherlands,,,,Health Action International,NL-KVK-41207580,9.0,,,,iati_only
+Netherlands,,,,Aidsfonds - Soa Aids Nederland,NL-KVK-41207989,24.0,,,,iati_only
+Netherlands,,,,Robert Carr Fund,NL-KVK-41207989,3.0,,,,iati_only
+Netherlands,,,,AIDENVIRONMENT,NL-KVK-41208024,3.0,,,,iati_only
+Netherlands,,,,Defence for Children International Netherlands - ECPAT Netherlands,NL-KVK-41208813,43.0,,,,iati_only
+Netherlands,,,,Mainline Foundation,NL-KVK-41209946,11.0,,,,iati_only
+Netherlands,,,,Both ENDS,NL-KVK-41210098,15.0,,,,iati_only
+Netherlands,,,,Clean Clothes Campaign,NL-KVK-41210820,4.0,,,,iati_only
+Netherlands,,,,HealthNet TPO,NL-KVK-41211943,6.0,,,,iati_only
+Netherlands,,,,SPARK,NL-KVK-41213450,9.0,,,,iati_only
+Netherlands,,,,Global Network of People Living with HIV (GNP+),NL-KVK-41214768,15.0,,,,iati_only
+Netherlands,,,,War Child Holland,NL-KVK-41215393,411.0,,,,iati_only
+Netherlands,,,,War Child Netherlands,NL-KVK-41215393,5.0,,,,iati_only
+Netherlands,,,,GPPAC,NL-KVK-41217404,13.0,,,,iati_only
+Netherlands,,,,Stichting ActionAid,NL-KVK-41217595,5.0,,,,iati_only
+Netherlands,,,,Stichting Onderzoek Multinationale Ondernemingen,NL-KVK-41223308,10.0,,,,iati_only
+Netherlands,,,,Stichting Habitat for Humanity Nederland,NL-KVK-41226182,2.0,,,,iati_only
+Netherlands,,,,Dorcas Aid International,NL-KVK-41236410,43.0,,,,iati_only
+Netherlands,,,,Stichting Dorcas Aid International,NL-KVK-41236410,1.0,,,,iati_only
+Netherlands,,,,University Twente,NL-KVK-50130536,1.0,,,,iati_only
+Netherlands,,,,BoP Innovation Center,NL-KVK-50744984,2.0,,,,iati_only
+Netherlands,,,,TEAR fund Nederland,NL-KVK-51018586,5.0,,,,iati_only
+Netherlands,,,,Solidaridad,NL-KVK-51756811,289.0,,,,iati_only
+Netherlands,,,,Upinion Netherlands,NL-KVK-51837609,3.0,,,,iati_only
+Netherlands,,,,Free Press Unlimited,NL-KVK-52957535,22.0,,,,iati_only
+Netherlands,,,,"IDH, the Sustainable Trade Initiative",NL-KVK-53521129,88.0,,,,iati_only
+Netherlands,,,,Access to Seeds Foundation,NL-KVK-53744993,1.0,,,,iati_only
+Netherlands,,,,World Benchmarking Alliance,NL-KVK-53744993,10.0,,,,iati_only
+Netherlands,,,,World Benchmarking Alliance Foundation,NL-KVK-53744993,1.0,,,,iati_only
+Netherlands,,,,"Amsterdam Centre for World Food Studies, VU University",NL-KVK-53815211,7.0,,,,iati_only
+Netherlands,,,,CNV Internationaal,NL-KVK-54436222,28.0,,,,iati_only
+Netherlands,,,,CNV Internationaal},NL-KVK-54436222,6.0,,,,iati_only
+Netherlands,,,,FairChain Foundation,NL-KVK-54749484,1.0,,,,iati_only
+Netherlands,,,,Women Peacemakers Program,NL-KVK-56083459,1.0,,,,iati_only
+Netherlands,,,,"NpM, Platform for Inclusive Finance",NL-KVK-56185154,3.0,,,,iati_only
+Netherlands,,,,Foundation ICCO,NL-KVK-56484038,272.0,,,,iati_only
+Netherlands,,,,MDF Global,NL-KVK-56821743,5.0,,,,iati_only
+Netherlands,,,,"Stichting Cardano Development is a Dutch foundation with a charitable status as an “institution for general benefit” (Algemeen Nut Beogende Instelling, ANBI). By charter, an ANBI may not have any ultimate beneficiary owners. Profits in the group add to retained earnings only.
+ 
+Stichting Cardano Development owns 100% of Cardano Development B.V., which acts as the group’s holding and central financing vehicle. All operational entities of the group are held directly or indirectly by Cardano Development B.V.
+
+Each subsidiary of Cardano Development operates with dedicated mandates that are separately funded by capital partners, and thus require a high level of autonomy from the rest of the group. Each has its own dedicated management team and supervisory function.
+
+Foundation supervisory board and management board members do not receive any remuneration for the performance of their activities. They can be granted a compensation for the costs they reasonably incur in the performance of their duties (including a non-excessive attendance fee).
+
+The ANBI Objective
+
+Our objectives while operating on a not-for-profit basis is to promote and effect the democratization of financial markets, with a focus on frontier economies, in a socially responsible and financially sustainable way. For this purpose, it holds in its own name, to acquire and hold shares in the capital of Cardano Development B.V. and to exercise the voting rights and other rights pertaining to those shares and to raise funding for the acquisition of shares in the capital of Cardano development B.V.",NL-KVK-57504091,1.0,,,,iati_only
+Netherlands,,,,AUXFIN International B.V.,NL-KVK-58076573,2.0,,,,iati_only
+Netherlands,,,,Healthy Entrepreneurs Foundation,NL-KVK-58183167,6.0,,,,iati_only
+Netherlands,,,,Access to Nutrition Foundation,NL-KVK-58279199,17.0,,,,iati_only
+Netherlands,,,,Frontclear,NL-KVK-60351489,1.0,,,,iati_only
+Netherlands,,,,Water Finance Facility,NL-KVK-60633468,2.0,,,,iati_only
+Netherlands,,,,Global Off-Grid Lighting Association,NL-KVK-62066064,2.0,,,,iati_only
+Netherlands,,,,Coöperatief Climate Fund Managers U.A.,NL-KVK-64460789,23.0,,,,iati_only
+Netherlands,,,,Stichting Wings for Aid Foundation,NL-KVK-64680029,1.0,,,,iati_only
+Netherlands,,,,Data4Development,NL-KVK-64763064,1.0,,,,iati_only
+Netherlands,,,,Equileap,NL-KVK-65306198,1.0,,,,iati_only
+Netherlands,,,,Win-Win Strategies,NL-KVK-66926262,8.0,,,,iati_only
+Netherlands,,,,Stichting United Work,NL-KVK-67143555,4.0,,,,iati_only
+Netherlands,,,,CAPABUILD,NL-KVK-68758766,6.0,,,,iati_only
+Netherlands,,,,Global Rights Compliance,NL-KVK-70048436,11.0,,,,iati_only
+Netherlands,,,,Global Rights Compliance Foundation,NL-KVK-70048436,26.0,,,,iati_only
+Netherlands,,,,Access to Seeds Foundation,NL-KVK-70292361,15.0,,,,iati_only
+Netherlands,,,,Index Initiative Foundation,NL-KVK-70292388,1.0,,,,iati_only
+Netherlands,,,,Mercy Corps Netherlands,NL-KVK-70333564,8.0,,,,iati_only
+Netherlands,,,,Stichting Beheer Subsidiegelden DRA,NL-KVK-72849770,4.0,,,,iati_only
+Netherlands,,,,AGRI3 Fund,NL-KVK-72908114,17.0,,,,iati_only
+Netherlands,,,,International NGO Safety Organisation,NL-KVK-73728489,6.0,,,,iati_only
+Netherlands,,,,Programming Their Future,NL-KVK-74064800,1.0,,,,iati_only
+Netherlands,,,,Legal Action Worldwide,NL-KVK-74799525,1.0,,,,iati_only
+Netherlands,,,,IDH Investment Management B.V.,NL-KVK-74983393,1.0,,,,iati_only
+Netherlands,,,,"The Institute for Community Based Sociotherapy (ICBS) is a non-profit organization, established in 2019 in the Netherlands, and officially registered to work as a global expertise network, uniting professionals from different parts of the world with a passion for community-based sociotherapy. Community-based sociotherapy has been implemented in different (post-conflict) regions in Sub-Sahara Africa since 2005. Practitioners who were involved in the different countries recognized the need to team up and find ways to come up with harmonized quality standards for the CBS methodology and exchange knowledge, which led to the establishment of ICBS.",NL-KVK-75373750,1.0,,,,iati_only
+Netherlands,,,,The Global Center on Adaptation,NL-KVK-76050475,7.0,,,,iati_only
+Netherlands,,,,Transition International,NL-KVK-77583442,1.0,,,,iati_only
+Netherlands,,,,TRAIDE Foundation,NL-KVK-80547745,3.0,,,,iati_only
+Netherlands,,,,Netherlands Advisory Board on Impact Investing,NL-KVK-81042582,5.0,,,,iati_only
+Netherlands,,,,STC International,NL-KVK-815165924,1.0,,,,iati_only
+Netherlands,,,,Invest International B.V.,NL-KVK-83517626,429.0,,,,iati_only
+Netherlands,,,,Stichting Mayday Rescue Foundation,NL-KVK-855689493,2.0,,,,iati_only
+Netherlands,,,,Our Loop Stitchting,NL-KVK-861193660,3.0,,,,iati_only
+Netherlands,,,,Clim-Eat,NL-KVK-86795341,1.0,,,,iati_only
+Netherlands,,,,War Child Alliance Foundation,NL-KVK-91420784,17.0,,,,iati_only
+Netherlands,,,,"Gorée Institute, Centre for Democracy, Development and Culture in Africa",SN-NINEA-21516110A0,4.0,,,,iati_only
+Netherlands,,,,Netherlands Space Office,XI-IATI-NSO,26.0,,,,iati_only
+Netherlands,,,,Red Umberlla Fund,XI-IATI-RUF,13.0,,,,iati_only
+Netherlands,,,,WASH Alliance International,XI-IATI-WAI,9.0,,,,iati_only
+Netherlands,,,,Yayasan Bani Abdurrahman Wahid,XM-DAC-7-PPR-4000005312,3.0,,,,iati_only
+New Zealand,Ministry of Foreign Affairs and Trade,1.0,1883.0,New Zealand Ministry of Foreign Affairs and Trade,NZ-1,2774.0,fuzzy,100.0,high,matched
+New Zealand,Miscellaneous,99.0,3.0,,,,,,,crs_only
+Norway,Norwegian Agency for Development Co-operation,1.0,5192.0,Norad - Norwegian Agency for Development Cooperation,NO-BRC-971277882,7445.0,fuzzy,92.0,review,review
+Norway,Norwegian Agency for Development Co-operation,1.0,5192.0,,,,,,,crs_only
+Norway,Ministry of Foreign Affairs,4.0,4164.0,,,,,,,crs_only
+Norway,NORFUND,8.0,685.0,,,,,,,crs_only
+Norway,Norwegian Agency for Exchange Cooperation,9.0,930.0,,,,,,,crs_only
+Norway,Office of the Auditor General,10.0,16.0,,,,,,,crs_only
+Norway,Ministry of Climate and Environment,12.0,58.0,,,,,,,crs_only
+Norway,Ministry of Finance,13.0,16.0,,,,,,,crs_only
+Norway,Ministry of Education and Research,14.0,18.0,,,,,,,crs_only
+Norway,Ministry of Children and Families,15.0,37.0,,,,,,,crs_only
+Norway,Ministry of Justice and Public Security,16.0,108.0,,,,,,,crs_only
+Norway,Ministry of Labour and Social Inclusion,17.0,6.0,,,,,,,crs_only
+Norway,Ministry of Health and Care Services,18.0,8.0,,,,,,,crs_only
+Norway,Miscellaneous,99.0,4.0,,,,,,,crs_only
+Norway,,,4.0,,,,,,,crs_only
+Norway,,,,Norwegian People&amp;#039;s Aid,NO-BRC-871033552,1.0,,,,iati_only
+Norway,,,,Norwegian People's Aid,NO-BRC-871033552,9.0,,,,iati_only
+Norway,,,,Coalition for Epidemic Preparedness innovations,NO-BRC-917687811,3.0,,,,iati_only
+Norway,,,,Norwegian Refugee Council,NO-BRC-977538319,97.0,,,,iati_only
+Norway,,,,INTOSAI Development Initiative,NO-BRC-980997278,8.0,,,,iati_only
+Poland,Ministry of Foreign Affairs,1.0,1681.0,,,,,,,crs_only
+Poland,Ministry of Education and Science,2.0,1265.0,,,,,,,crs_only
+Poland,Ministry of Interior and Administration,3.0,75.0,,,,,,,crs_only
+Poland,"Ministry of Culture, National Heritage and Sport",4.0,137.0,,,,,,,crs_only
+Poland,Ministry of Finance,5.0,28.0,,,,,,,crs_only
+Poland,Ministry of Climate and Environment,6.0,75.0,,,,,,,crs_only
+Poland,Miscellaneous,99.0,402.0,,,,,,,crs_only
+Poland,,,,Fundacja im. Kazimierza Pułaskiego (Casimir Pulaski Foundation),PL-KRS-0000233247,1.0,,,,iati_only
+Saudi Arabia,King Salman Humanitarian Aid and Relief Center,1.0,2141.0,King Salman Humanitarian Aid and Relief Centre,XM-OCHA-HPC6770,1955.0,fuzzy,97.6,high,matched
+Saudi Arabia,Ministry of Foreign Affairs,2.0,54.0,,,,,,,crs_only
+Saudi Arabia,King Abdullah International Foundation for Humanitarian Activities,3.0,16.0,,,,,,,crs_only
+Saudi Arabia,Other Governmental Entities,4.0,29.0,,,,,,,crs_only
+Saudi Arabia,Saudi Development Fund,6.0,1890.0,,,,,,,crs_only
+Saudi Arabia,Ministry of Education,7.0,584.0,,,,,,,crs_only
+Saudi Arabia,Saudi Red Crescent Authority,8.0,32.0,,,,,,,crs_only
+Saudi Arabia,Ministry of Finance,9.0,39.0,,,,,,,crs_only
+Saudi Arabia,Saudi Development and Reconstruction Program for Yemen,10.0,131.0,,,,,,,crs_only
+Slovak Republic,Ministry of Foreign and European Affairs (MZVaEZ),1.0,102.0,Ministry of Foreign and European Affairs of the Slovak Republic,XM-DAC-69-1,3711.0,code,100.0,high,matched
+Slovak Republic,Slovak Agency for International Deve (SAMRS),2.0,935.0,,,,,,,crs_only
+Slovak Republic,Ministry of Finance,3.0,83.0,,,,,,,crs_only
+Slovak Republic,"Ministry of Education, Science, Rese (MSVVS)",4.0,144.0,,,,,,,crs_only
+Slovak Republic,Ministry of Interior,5.0,99.0,,,,,,,crs_only
+Slovak Republic,Other ministries,18.0,59.0,,,,,,,crs_only
+Slovak Republic,Miscellaneous,99.0,64.0,,,,,,,crs_only
+Slovak Republic,,,,Pontis Foundation,SK-ZRSR-31784828,15.0,,,,iati_only
+Slovenia,Ministry of Foreign and European Affairs,2.0,467.0,"Ministy of Foreign Affairs, Republic of Slovenia",XM-DAC-61-2,23.0,code,100.0,high,matched
+Slovenia,Ministry of Finance,1.0,55.0,,,,,,,crs_only
+Slovenia,Ministry of the Interior,3.0,15.0,,,,,,,crs_only
+Slovenia,Ministry of Defence,4.0,64.0,,,,,,,crs_only
+Slovenia,"Ministry of the Environment, Climate and Energy",5.0,25.0,,,,,,,crs_only
+Slovenia,"Ministry of Higher Education, Science and Innovation",6.0,16.0,,,,,,,crs_only
+Slovenia,"Ministry of the Economy, Tourism and Sport",7.0,22.0,,,,,,,crs_only
+Slovenia,Miscellaneous,99.0,255.0,,,,,,,crs_only
+Spain,Spanish Agency for International Development Co-operation,21.0,7553.0,AECID Agencia Española de Cooperación Internacional para el Desarrollo,XM-DAC-50-21,841.0,code,100.0,high,matched
+Spain,"Ministry of Agriculture, Fisheries, and Food",4.0,94.0,,,,,,,crs_only
+Spain,Ministry of Foreign Affairs and Co-operation,5.0,760.0,,,,,,,crs_only
+Spain,Ministry of Economy and Business,6.0,786.0,,,,,,,crs_only
+Spain,"Ministry of Education, Culture and Sports",7.0,39.0,,,,,,,crs_only
+Spain,Ministry of Public Works,8.0,155.0,,,,,,,crs_only
+Spain,Ministry of Industry and Energy,9.0,621.0,,,,,,,crs_only
+Spain,Ministry of the Environment and Rural and Marine Environs,10.0,147.0,,,,,,,crs_only
+Spain,Ministry of Health,11.0,145.0,,,,,,,crs_only
+Spain,"Ministry of Labour, Migration and Social Security",12.0,919.0,,,,,,,crs_only
+Spain,Ministry of Finance,14.0,41.0,,,,,,,crs_only
+Spain,Municipalities,16.0,15906.0,,,,,,,crs_only
+Spain,Ministry of Science and Technology,18.0,21.0,,,,,,,crs_only
+Spain,Ministry of Defense,19.0,109.0,,,,,,,crs_only
+Spain,Public Universities,20.0,6501.0,,,,,,,crs_only
+Spain,Others ministries,22.0,141.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Andalucía,30.0,1244.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Aragón,31.0,347.0,,,,,,,crs_only
+Spain,Comunidad Autónoma del Principado de Asturias,32.0,500.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de las Illes Balears,33.0,664.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Canarias,34.0,212.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Cantabria,35.0,282.0,,,,,,,crs_only
+Spain,Comunidad de Castilla y León,36.0,680.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Castilla-La Mancha,37.0,337.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Cataluña,38.0,1686.0,,,,,,,crs_only
+Spain,Comunidad Valenciana,39.0,1139.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Extremadura,40.0,594.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de Galicia,41.0,701.0,,,,,,,crs_only
+Spain,Comunidad de Madrid,42.0,392.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de la Región de Murcia,43.0,177.0,,,,,,,crs_only
+Spain,Comunidad Foral de Navarra,44.0,846.0,,,,,,,crs_only
+Spain,Comunidad Autónoma del País Vasco o de Euskadi,45.0,1585.0,,,,,,,crs_only
+Spain,Comunidad Autónoma de La Rioja,46.0,243.0,,,,,,,crs_only
+Spain,Compañía Española de Financiación del Desarrollo,59.0,67.0,,,,,,,crs_only
+Spain,Development Promotion Fund,60.0,94.0,,,,,,,crs_only
+Spain,Miscellaneous,99.0,1.0,,,,,,,crs_only
+Spain,,,5.0,,,,,,,crs_only
+Spain,,,,Oxfam Intermón,ES-CIF-G-8236803,82.0,,,,iati_only
+Spain,,,,ACTION AGAINST HUNGER SPAIN,ES-CIF-G81164105,22.0,,,,iati_only
+Spain,,,,Medicos del Mundo,ES-NIF-G79408852,1.0,,,,iati_only
+Spain,,,,Oxfam Intermón,ES-RMC-G-8236803,1.0,,,,iati_only
+Sweden,Swedish International Development Authority,6.0,16521.0,Sweden,SE-0,134972.0,alias,100.0,high,matched
+Sweden,Ministry of Foreign Affairs,2.0,1238.0,,,,,,,crs_only
+Sweden,Swedish Migration Agency,13.0,9.0,,,,,,,crs_only
+Sweden,Folke Bernadotte Academy,20.0,53.0,,,,,,,crs_only
+Sweden,The Nordic Africa Institute,21.0,12.0,,,,,,,crs_only
+Sweden,SwedFund,22.0,254.0,,,,,,,crs_only
+Sweden,Swedish Civil Contingencies Agency,23.0,68.0,,,,,,,crs_only
+Sweden,Swedish Institute,24.0,2057.0,,,,,,,crs_only
+Sweden,Swedish Prison and Probation Service,25.0,18.0,,,,,,,crs_only
+Sweden,Swedish National Audit Office,27.0,27.0,,,,,,,crs_only
+Sweden,Swedish Radiation Safety Authority,28.0,97.0,,,,,,,crs_only
+Sweden,The Swedish Research Council,29.0,662.0,,,,,,,crs_only
+Sweden,Swedish Council for Higher Education,30.0,268.0,,,,,,,crs_only
+Sweden,Swedish Prosecution Authority,31.0,7.0,,,,,,,crs_only
+Sweden,Swedish National Courts Administration,32.0,13.0,,,,,,,crs_only
+Sweden,Swedish Police Authority,36.0,34.0,,,,,,,crs_only
+Sweden,Swedish Consumer Agency,37.0,1.0,,,,,,,crs_only
+Sweden,National Board of Trade,39.0,37.0,,,,,,,crs_only
+Sweden,Psychological Defence Agency,40.0,2.0,,,,,,,crs_only
+Sweden,Miscellaneous,99.0,32.0,,,,,,,crs_only
+Sweden,,,4.0,,,,,,,crs_only
+Sweden,,,,Lyktan Sweden,802494-7882,1.0,,,,iati_only
+Sweden,,,,Swedish Civil Defence and Resilience Agency,SE-ON-202100-5984,1.0,,,,iati_only
+Sweden,,,,Trossamfundet Svenska kyrkan,SE-ON-252002-6135,1.0,,,,iati_only
+Sweden,,,,"PMU, Pingst ffs",SE-ON-252002-6564,20.0,,,,iati_only
+Sweden,,,,Internationella Kvinnoförbundet för Fred och Frihet,SE-ON-802001-6047,1.0,,,,iati_only
+Sweden,,,,Swedish Society for Nature Conservation (SSNC),SE-ON-802002-4280,11.0,,,,iati_only
+Sweden,,,,Swedish Red Cross,SE-ON-802002-8711,1.0,,,,iati_only
+Sweden,,,,RFSU,SE-ON-8020028133,48.0,,,,iati_only
+Sweden,,,,Svalorna Latinamerika,SE-ON-802003-3083,9.0,,,,iati_only
+Sweden,,,,Latinamerikagrupperna,SE-ON-802004-5681,1.0,,,,iati_only
+Sweden,,,,"Föräldralösa Barn, en del av Adoptionscentrum",SE-ON-802004-7737,8.0,,,,iati_only
+Sweden,,,,WWF Sweden,SE-ON-802005-9823,1.0,,,,iati_only
+Sweden,,,,Afrikagrupperna Sweden,SE-ON-802007-2446,1.0,,,,iati_only
+Sweden,,,,Solidarity Committee for Afghanistan,SE-ON-802010-4850,1.0,,,,iati_only
+Sweden,,,,The Hunger Project Sweden,SE-ON-802010-8315,1.0,,,,iati_only
+Sweden,,,,Civil Rights Defenders,SE-ON-802011-1442,1.0,,,,iati_only
+Sweden,,,,Fryshuset,SE-ON-802011-1582,6.0,,,,iati_only
+Sweden,,,,Insamlingsstiftelsen Vi Planterar Träd - Vi-skogen,SE-ON-802012-8081,1.0,,,,iati_only
+Sweden,,,,Olof Palmes Internationella Center,SE-ON-802013-1333,138.0,,,,iati_only
+Sweden,,,,"Bris, Barnens rätt i samhället",SE-ON-802013-3420,1.0,,,,iati_only
+Sweden,,,,Stiftelsen The Stockholm Environment Institute (SEI),SE-ON-802014-0763,2.0,,,,iati_only
+Sweden,,,,Union to Union,SE-ON-802014-4294,1.0,,,,iati_only
+Sweden,,,,Coalition Clean Baltic,SE-ON-802015-1281,1.0,,,,iati_only
+Sweden,,,,Swedish Foundation for Human Rights,SE-ON-802016-0654,1.0,,,,iati_only
+Sweden,,,,Artikel2,SE-ON-802016-9846,1.0,,,,iati_only
+Sweden,,,,Diakonia (Sweden),SE-ON-802017-3517,3.0,,,,iati_only
+Sweden,,,,Framtidsjorden,SE-ON-802400-5046,9.0,,,,iati_only
+Sweden,,,,ForumCiv,SE-ON-802400-7620,1.0,,,,iati_only
+Sweden,,,,The Kvinna till Kvinna Foundation - Head Office,SE-ON-802401-6134,45.0,,,,iati_only
+Sweden,,,,Fairtrade Sweden,SE-ON-802402-5143,1.0,,,,iati_only
+Sweden,,,,Clowns Without Borders Sweden,SE-ON-802402-6521,5.0,,,,iati_only
+Sweden,,,,MyRight - Empowers People with Disabilities,SE-ON-802402-9376,1.0,,,,iati_only
+Sweden,,,,SOS Barnbyar,SE-ON-802405-7815,1.0,,,,iati_only
+Sweden,,,,Fredens Hus,SE-ON-802416-0262,3.0,,,,iati_only
+Sweden,,,,Stockholm International Water Institute,SE-ON-802425-8702,1.0,,,,iati_only
+Sweden,,,,The Foundation Support for Development,SE-ON-802426-1664,1.0,,,,iati_only
+Sweden,,,,ActionAid International Sweden,SE-ON-802431-3044,1.0,,,,iati_only
+Sweden,,,,Save the Orangutan,SE-ON-802435-6613,1.0,,,,iati_only
+Sweden,,,,Regnskogsföreningen,SE-ON-802452-8500,6.0,,,,iati_only
+Sweden,,,,ASOV Stockholm,SE-ON-802457-8950,1.0,,,,iati_only
+Sweden,,,,Kids of Uganda,SE-ON-802465-2987,1.0,,,,iati_only
+Sweden,,,,Centralasiengrupperna,SE-ON-802467-0195,4.0,,,,iati_only
+Sweden,,,,Inclusive Business Partners,SE-ON-802473-4892,1.0,,,,iati_only
+Sweden,,,,Insamlingsstiftelsen Oxfam Sverige,SE-ON-802477-9269,1.0,,,,iati_only
+Sweden,,,,Acting for Change,SE-ON-802490-6953,1.0,,,,iati_only
+Sweden,,,,IOGT-NTO-rorelsen Ideell Forening,SE-ON-802497-7434,12.0,,,,iati_only
+Sweden,,,,Unite 2 Learn,SE-ON-802501-4732,1.0,,,,iati_only
+Sweden,,,,SfL International,SE-ON-802546-9514,1.0,,,,iati_only
+Sweden,,,,Bukobahjälpen,SE-ON-80428-9103,1.0,,,,iati_only
+Sweden,,,,Hand in Hand Sweden,SE-ON-814000-8643,1.0,,,,iati_only
+Sweden,,,,Life & Peace Institute (Stiftelsen Liv- och Fred-institutet),SE-ON-817602-2302,1.0,,,,iati_only
+Sweden,,,,The Swedish Fellowship of Reconciliation,SE-ON-826000-8696,1.0,,,,iati_only
+Sweden,,,,IM Swedish Development Partner,SE-ON-845000-0768,1.0,,,,iati_only
+Sweden,,,,Föreningen Svalorna Indien Bangladesh,SE-ON-845000-4240,1.0,,,,iati_only
+Sweden,,,,RFSL Malmö,SE-ON-846001-3413,1.0,,,,iati_only
+Sweden,,,,Barnfonden,SE-ON-846003-9020,1.0,,,,iati_only
+Sweden,,,,Jordens Vänner / Friends of the Earth Sweden,SE-ON-855100-9882,1.0,,,,iati_only
+Sweden,,,,Praktisk Solidaritet,SE-ON-857205-8694,1.0,,,,iati_only
+Sweden,,,,Global Water Partnership,XI-IATI-XM-DAC-7-PPR-4000002938,3.0,,,,iati_only
+Switzerland,Swiss Agency for Development and Co-operation,4.0,24947.0,Swiss Agency for Development and Cooperation (SDC),CH-4,17246.0,fuzzy,98.6,high,matched
+Switzerland,Federal Administration (various departments),1.0,540.0,,,,,,,crs_only
+Switzerland,State Secretariat for Economic Affairs,5.0,1813.0,,,,,,,crs_only
+Switzerland,Federal Department of Foreign Affairs,6.0,2671.0,,,,,,,crs_only
+Switzerland,State Secretariat for Migration,8.0,399.0,,,,,,,crs_only
+Switzerland,"Federal Department for Defence, Civil Protection and Sports",9.0,91.0,,,,,,,crs_only
+Switzerland,Federal Office for the Environment,10.0,144.0,,,,,,,crs_only
+Switzerland,Cantons and municipalities,11.0,11744.0,,,,,,,crs_only
+Switzerland,Swiss Investment Fund for Emerging Markets,22.0,462.0,,,,,,,crs_only
+Switzerland,Miscellaneous,99.0,8.0,,,,,,,crs_only
+Switzerland,,,4.0,,,,,,,crs_only
+Switzerland,,,,"The Global Fund to Fight AIDS, Tuberculosis and Malaria",47045,2726.0,,,,iati_only
+Switzerland,,,,"Gavi, The Vaccine Alliance",47122,1517.0,,,,iati_only
+Switzerland,,,,"We are an independent not-for-profit organisation dedicated to countering corruption and other financial crimes and to improving standards of governance. 
+
+Headquartered in Basel, Switzerland, since 2003, we work worldwide with the public and private sectors and civil society. We maintain field operations in Africa, Eastern Europe, Latin America and Southeast Asia. 
+
+We are registered as a Swiss foundation and are an Associated Institute of the University of Basel.",Basel Institute on Governance,1.0,,,,iati_only
+Switzerland,,,,Medair,CH-FDJP-106064950,1.0,,,,iati_only
+Switzerland,,,,World Young Women's Christian Association,CH-FDJP-106756410,5.0,,,,iati_only
+Switzerland,,,,DCAF - Geneva Centre for Security Sector Governance,CH-FDJP-109458452,14.0,,,,iati_only
+Switzerland,,,,Foundation for Innovative New Diagnostics,CH-FDJP-110.162.567,3.0,,,,iati_only
+Switzerland,,,,Humanitarian Quality Assurance Initiative,CH-FDJP-258577051,1.0,,,,iati_only
+Switzerland,,,,Fight for Humanity,CH-FDJP-6602621019-7,1.0,,,,iati_only
+Switzerland,,,,INTERNATIONAL DISABILITY ALLIANCE,CH-FDJP-66029860165,4.0,,,,iati_only
+Switzerland,,,,Centre for Humanitarian Dialogue,CH-FDJP-CHE-105181636,2.0,,,,iati_only
+Switzerland,,,,Basel Institute on Governance,CH-FDJP-CHE-109-991-002,1.0,,,,iati_only
+Switzerland,,,,The Global Alliance for Improved Nutrition,CH-FDJP-CHE-110347351,789.0,,,,iati_only
+Switzerland,,,,NatureFinance,CH-FDJP-CHE-390.672.238,1.0,,,,iati_only
+Switzerland,,,,International Council of Voluntary Agencies,CH-FDJP-CHE100871337,1.0,,,,iati_only
+Switzerland,,,,International Federation of Accountants,CH-FDJP-CHE102197003,18.0,,,,iati_only
+Switzerland,,,,Solidar Suisse,CH-FDJP-CHE105829963,1.0,,,,iati_only
+Switzerland,,,,HELVETAS Swiss Intercooperation,CH-FDJP-CHE105834763,3.0,,,,iati_only
+Switzerland,,,,Helvetas Swiss Intercooperation,CH-FDJP-CHE105834763,1.0,,,,iati_only
+Switzerland,,,,Terre des hommes - Helping children worldwide - Foundation,CH-FDJP-CHE106823242,3.0,,,,iati_only
+Switzerland,,,,Swisscontact,CH-FDJP-CHE107828868,2.0,,,,iati_only
+Switzerland,,,,Geneva International Centre for Humanitarian Demining,CH-FDJP-CHE109506789,19.0,,,,iati_only
+Switzerland,,,,Lemann Foundation,CH-FDJP-CHE109668357,1.0,,,,iati_only
+Switzerland,,,,Fondation suisse de déminage (FSD),CH-FDJP-CHE109810537,2.0,,,,iati_only
+Switzerland,,,,Interpeace,CH-FDJP-CHE109994012,138.0,,,,iati_only
+Switzerland,,,,Drugs for Neglected Diseases initiative,CH-FDJP-CHE110141200,17.0,,,,iati_only
+Switzerland,,,,Earthworm Foundation,CH-FDJP-CHE251665168,1.0,,,,iati_only
+Switzerland,,,,Rift Partners GmbH,CH-FDJP-CHE259180555,1.0,,,,iati_only
+Switzerland,,,,The Global Initiative Against Transnational Organized Crime,CH-FDJP-CHE296622304,3.0,,,,iati_only
+Switzerland,,,,"TRIAL International is a non-governmental organization fighting impunity for international crimes and supporting victims in their quest for justice.
+
+TRIAL International takes an innovative approach to the law, paving the way to justice for survivors of unspeakable sufferings. The organization provides legal assistance, litigates cases, develops local capacity and pushes the human rights agenda forward.",CH-FDJP-CHE326267730,1.0,,,,iati_only
+Switzerland,,,,Global Antibiotic Research and Development Partnership,CH-FDJP-CHE331930936,17.0,,,,iati_only
+Switzerland,,,,Fondation Hirondelle,CH-FDJP-f7f0b51e-7432-4c0c-a6c0-7df1101d7983,4.0,,,,iati_only
+Switzerland,,,,Kerk in Actie,NL-KVK-813612809,2.0,,,,iati_only
+Switzerland,,,,International Union for Conservation of Nature,RW-MINAFFET-0766/09.06/32/16,1.0,,,,iati_only
+Switzerland,,,,Women's international league for peace and freedom,XI-IATI-CH-FDJP-CHE10092705,1.0,,,,iati_only
+Switzerland,,,,Association CHS Alliance,XI-IATI-CHSA,13.0,,,,iati_only
+Switzerland,,,,World Economic Forum Geneva,XI-PB-CH-6600422994-6,2.0,,,,iati_only
+Switzerland,,,,IMPACT Initiatives,XM-OCHA-HPC9829,12.0,,,,iati_only
+Thailand,Thailand,1.0,638.0,,,,,,,crs_only
+Thailand,Ministry of Finance,2.0,7.0,,,,,,,crs_only
+Thailand,Ministry of Foreign Affairs,3.0,168.0,,,,,,,crs_only
+Thailand,Ministry of Agriculture and Cooperatives,4.0,22.0,,,,,,,crs_only
+Thailand,Ministry of Commerce,5.0,3.0,,,,,,,crs_only
+Thailand,Ministry of Digital Economy and Society,7.0,8.0,,,,,,,crs_only
+Thailand,Ministry of Education,8.0,3.0,,,,,,,crs_only
+Thailand,Ministry of Energy,9.0,6.0,,,,,,,crs_only
+Thailand,Ministry of Industry,10.0,2.0,,,,,,,crs_only
+Thailand,Ministry of Justice,12.0,7.0,,,,,,,crs_only
+Thailand,Ministry of natural Resources and Environment,14.0,9.0,,,,,,,crs_only
+Thailand,Ministry of Public Health,15.0,11.0,,,,,,,crs_only
+Thailand,Ministry of Social Development and Human Security,16.0,3.0,,,,,,,crs_only
+Thailand,Ministry of Tourism and Sports,17.0,2.0,,,,,,,crs_only
+Thailand,Ministry of Transport,18.0,1.0,,,,,,,crs_only
+Thailand,The Office of the Royal Development Project Board,19.0,4.0,,,,,,,crs_only
+Thailand,The Prime Minister's Office,20.0,3.0,,,,,,,crs_only
+Thailand,"Ministry of Higher Education, Science, Research and Innovation",21.0,70.0,,,,,,,crs_only
+Thailand,Bank of Thailand,22.0,4.0,,,,,,,crs_only
+Thailand,,,,ILGA Asia,TH-MOI-KhorThor2882,2.0,,,,iati_only
+Thailand,,,,Asian Coalition for Housing Rights,TH-TIN-TH-TIN-0993000190092,1.0,,,,iati_only
+Türkiye,Türkiye,1.0,10946.0,,,,,,,crs_only
+Türkiye,Miscellaneous,99.0,10002.0,,,,,,,crs_only
+Türkiye,,,,Local Development and small projects support,TR-MOI-27-018-163,13.0,,,,iati_only
+Türkiye,,,,Emissa,TR-MOI-27-019-074,7.0,,,,iati_only
+United Arab Emirates,Abu Dhabi Department of Finance,2.0,20.0,,,,,,,crs_only
+United Arab Emirates,Abu Dhabi Fund for Development,3.0,466.0,,,,,,,crs_only
+United Arab Emirates,International Humanitarian City,7.0,840.0,,,,,,,crs_only
+United Arab Emirates,Mohamed Bin Zayed Species Conservation Fund,8.0,938.0,,,,,,,crs_only
+United Arab Emirates,Khalifa Bin Zayed Al Nahyan Foundation,17.0,307.0,,,,,,,crs_only
+United Arab Emirates,Mohammed Bin Rashid Al Maktoum Humanitarian and Charity Establishment,18.0,518.0,,,,,,,crs_only
+United Arab Emirates,Zayed Bin Sultan Al Nahyan Charitable and Humanitarian Foundation,19.0,104.0,,,,,,,crs_only
+United Arab Emirates,UAE Red Crescent Authority,22.0,144.0,,,,,,,crs_only
+United Arab Emirates,Other Government Entities,25.0,1655.0,,,,,,,crs_only
+United Arab Emirates,Miscellaneous,99.0,697.0,,,,,,,crs_only
+United Arab Emirates,,,,ARK Group DMCC,AE-DMCC-23550,1.0,,,,iati_only
+United Arab Emirates,,,,ALTAI,AE-HFZA-1526,3.0,,,,iati_only
+United Arab Emirates,,,,UAE Ministry of Foreign Affairs,XM-DAC-576,223.0,,,,iati_only
+United Kingdom,British International Investment,2.0,4438.0,British International Investment plc,GB-COH-03877777,1258.0,alias,100.0,high,matched
+United Kingdom,"Foreign, Commonwealth and Development Office",17.0,7331.0,"UK - Foreign, Commonwealth Development Office (FCDO)",GB-GOV-1,21698.0,alias,100.0,high,matched
+United Kingdom,"Department for Business, Energy and Industrial Strategy",16.0,2623.0,"DEPARTMENT FOR BUSINESS, ENERGY & INDUSTRIAL STRATEGY",GB-GOV-13,3712.0,alias,100.0,high,matched
+United Kingdom,Department for Environment Food and Rural Affairs,7.0,1042.0,"Department for Environment, Food, and Rural Affairs",GB-GOV-7,106.0,alias,100.0,high,matched
+United Kingdom,Department of Health  and Social Care,10.0,846.0,Department of Health and Social Care (DHSC) Global Health Research,Department of Health and Social Care (DHSC) Global Health Research,1.0,fuzzy,100.0,high,matched
+United Kingdom,Department for International Development,1.0,4085.0,Development Media International,GB-COH-06069322,1.0,fuzzy,89.3,review,review
+United Kingdom,Foreign & Commonwealth Office,3.0,1127.0,"UK - Foreign, Commonwealth and Development Office",GB-GOV-1,3239.0,fuzzy,100.0,high,matched
+United Kingdom,Department of Health  and Social Care,10.0,846.0,UK - Department of Health and Social Care (DHSC),GB-GOV-10,461.0,fuzzy,100.0,high,matched
+United Kingdom,HM Revenue and Customs,15.0,115.0,HM Revenue and Customs,GB-GOV-11,3.0,fuzzy,100.0,high,matched
+United Kingdom,"Department for Business, Energy and Industrial Strategy",16.0,2623.0,"DEPARTMENT FOR BUSINESS, ENERGY AND INDUSTRIAL STRATEGY",GB-GOV-13,5.0,fuzzy,100.0,high,matched
+United Kingdom,"Department for Business, Energy and Industrial Strategy",16.0,2623.0,"UK - Department for Business, Energy and Industrial Strategy",GB-GOV-13,20.0,fuzzy,100.0,high,matched
+United Kingdom,Department for Education,24.0,15.0,Department for Education,GB-GOV-14,7.0,fuzzy,100.0,high,matched
+United Kingdom,Department for Education,24.0,15.0,UK – Department for Education,GB-GOV-14,1.0,fuzzy,100.0,high,matched
+United Kingdom,Scottish Government,21.0,353.0,UK - Scottish Government,GB-GOV-21,37.0,fuzzy,100.0,high,matched
+United Kingdom,Home Office,6.0,113.0,UK - Home Office,GB-GOV-6,16.0,fuzzy,100.0,high,matched
+United Kingdom,Ministry of Defence,8.0,39.0,Ministry of Defence,GB-GOV-8,32.0,fuzzy,100.0,high,matched
+United Kingdom,Department for Work and Pensions,9.0,16.0,UK - Department for Work and Pensions,GB-GOV-9,6.0,fuzzy,100.0,high,matched
+United Kingdom,Department for International Development,1.0,4085.0,,,,,,,crs_only
+United Kingdom,Department of Energy and Climate Change,4.0,122.0,,,,,,,crs_only
+United Kingdom,Export Credit Guarantee Department,5.0,2.0,,,,,,,crs_only
+United Kingdom,"Department for Business, Innovation and Skills",11.0,8124.0,,,,,,,crs_only
+United Kingdom,"Department for Culture, Media and Sports",12.0,278.0,,,,,,,crs_only
+United Kingdom,Prosperity Fund,13.0,927.0,,,,,,,crs_only
+United Kingdom,Conflict stability and security fund,14.0,2928.0,,,,,,,crs_only
+United Kingdom,Welsh Assembly Government,22.0,6.0,,,,,,,crs_only
+United Kingdom,FSD Africa (FSDA),23.0,15.0,,,,,,,crs_only
+United Kingdom,Mobilising Finance for Forests,25.0,11.0,,,,,,,crs_only
+United Kingdom,UK-India Tech Start-up Fund,26.0,22.0,,,,,,,crs_only
+United Kingdom,"Department for Levelling Up, Housing and Communities",27.0,2.0,,,,,,,crs_only
+United Kingdom,Innovative Ventures and Technologies for Development,28.0,5.0,,,,,,,crs_only
+United Kingdom,Mobilising Institutional Capital Through Listed Product Structures,29.0,12.0,,,,,,,crs_only
+United Kingdom,UK Climate Investments,30.0,1.0,,,,,,,crs_only
+United Kingdom,Miscellaneous,99.0,218.0,,,,,,,crs_only
+United Kingdom,,,6.0,,,,,,,crs_only
+United Kingdom,,,,Handicap International Federation,FR-PDR-W691075333,1.0,,,,iati_only
+United Kingdom,,,,Blue Ventures Conservation,GB-CC-1098893,1.0,,,,iati_only
+United Kingdom,,,,ICF Consulting Services Ltd.,GB-CH-4161656,6.0,,,,iati_only
+United Kingdom,,,,The Open University,GB-CHC-000391,23.0,,,,iati_only
+United Kingdom,,,,Samaritan's Purse UK,GB-CHC-1001349,3.0,,,,iati_only
+United Kingdom,,,,The HALO Trust,GB-CHC-1001813,45.0,,,,iati_only
+United Kingdom,,,,Chance for Childhood,GB-CHC-1013587,9.0,,,,iati_only
+United Kingdom,,,,INTRAC,GB-CHC-1016676,2.0,,,,iati_only
+United Kingdom,,,,Homeless International,GB-CHC-1017255,4.0,,,,iati_only
+United Kingdom,,,,Elton John AIDS Foundation,GB-CHC-1017336,2.0,,,,iati_only
+United Kingdom,,,,Children in Crisis,GB-CHC-1020488,2.0,,,,iati_only
+United Kingdom,,,,Hospice Africa Ltd,GB-CHC-1024903,2.0,,,,iati_only
+United Kingdom,,,,The Institute for War & Peace Reporting,GB-CHC-1027201,12.0,,,,iati_only
+United Kingdom,,,,Camfed International,GB-CHC-1029161,13.0,,,,iati_only
+United Kingdom,,,,WWT,GB-CHC-1030884,1.0,,,,iati_only
+United Kingdom,,,,Promote Mifumi Project,GB-CHC-1038785,2.0,,,,iati_only
+United Kingdom,,,,Frontlineaids,GB-CHC-1038860,23.0,,,,iati_only
+United Kingdom,,,,Gender Action for Peace and Security,GB-CHC-1043843,5.0,,,,iati_only
+United Kingdom,,,,Saferworld,GB-CHC-1043843,111.0,,,,iati_only
+United Kingdom,,,,Disability and Development Partners,GB-CHC-1046001,3.0,,,,iati_only
+United Kingdom,,,,Consortium for Street Children,GB-CHC-1046579,2.0,,,,iati_only
+United Kingdom,,,,Action Against Hunger,GB-CHC-1047501,94.0,,,,iati_only
+United Kingdom,,,,Action Against Hunger UK,GB-CHC-1047501,62.0,,,,iati_only
+United Kingdom,,,,Alliance of Religions and Conservation,GB-CHC-1047608,1.0,,,,iati_only
+United Kingdom,,,,Raleigh International,GB-CHC-1047653,2.0,,,,iati_only
+United Kingdom,,,,Health Poverty Action,GB-CHC-1048007,2.0,,,,iati_only
+United Kingdom,,,,Link Education International,GB-CHC-1048007,2.0,,,,iati_only
+United Kingdom,,,,Anti-Slavery International,GB-CHC-1049160,5.0,,,,iati_only
+United Kingdom,,,,The Leprosy Mission England and Wales,GB-CHC-1050327,6.0,,,,iati_only
+United Kingdom,,,,AMNESTY INTERNATIONAL UK SECTION CHARITABLE TRUST,GB-CHC-1051681,1.0,,,,iati_only
+United Kingdom,,,,Viva,GB-CHC-1053389,1.0,,,,iati_only
+United Kingdom,,,,Kwaafrica,GB-CHC-1054369,1.0,,,,iati_only
+United Kingdom,,,,Conciliation Resources,GB-CHC-1055436,4.0,,,,iati_only
+United Kingdom,,,,Christian Blind Mission (UK) Ltd.,GB-CHC-1058162,10.0,,,,iati_only
+United Kingdom,,,,Railway Children,GB-CHC-1058991,6.0,,,,iati_only
+United Kingdom,,,,Orbis Charitable Trust,GB-CHC-1061352,3.0,,,,iati_only
+United Kingdom,,,,Disasters Emergency Committee,GB-CHC-1062638,14.0,,,,iati_only
+United Kingdom,,,,African Initiatives,GB-CHC-1064413,2.0,,,,iati_only
+United Kingdom,,,,Survivors Fund (SURF),GB-CHC-1065705,3.0,,,,iati_only
+United Kingdom,,,,IRC-UK,GB-CHC-1065972,142.0,,,,iati_only
+United Kingdom,,,,International Rescue Committee UK,GB-CHC-1065972,3.0,,,,iati_only
+United Kingdom,,,,Doctors of the World UK,GB-CHC-1067406,3.0,,,,iati_only
+United Kingdom,,,,Bond,GB-CHC-1068839,14.0,,,,iati_only
+United Kingdom,,,,International Service,GB-CHC-1069182,13.0,,,,iati_only
+United Kingdom,,,,Cord,GB-CHC-1070684,1.0,,,,iati_only
+United Kingdom,,,,War Child UK,GB-CHC-1071659,141.0,,,,iati_only
+United Kingdom,,,,Cecily's Fund,GB-CHC-1071660,1.0,,,,iati_only
+United Kingdom,,,,TB Alert,GB-CHC-1071886,3.0,,,,iati_only
+United Kingdom,,,,Church of England - The Archbishops' Council,GB-CHC-1074857,6.0,,,,iati_only
+United Kingdom,,,,ADRA-UK,GB-CHC-1074937,5.0,,,,iati_only
+United Kingdom,,,,BBC Media Action,GB-CHC-1076235,51.0,,,,iati_only
+United Kingdom,,,,Sense International,GB-CHC-1076497,18.0,,,,iati_only
+United Kingdom,,,,TRAFFIC International,GB-CHC-1076722,2.0,,,,iati_only
+United Kingdom,,,,Save The Children International,GB-CHC-1076822,1134.0,,,,iati_only
+United Kingdom,,,,Compassion UK,GB-CHC-1077216,1.0,,,,iati_only
+United Kingdom,,,,Pump Aid,GB-CHC-1077889,2.0,,,,iati_only
+United Kingdom,,,,Bees for Development Trust,GB-CHC-1078803,2.0,,,,iati_only
+United Kingdom,,,,Motivation,GB-CHC-1079358,5.0,,,,iati_only
+United Kingdom,,,,BasicNeeds,GB-CHC-1079599,5.0,,,,iati_only
+United Kingdom,,,,RedR UK,GB-CHC-1079752,1.0,,,,iati_only
+United Kingdom,,,,WWF-UK,GB-CHC-1081247,29.0,,,,iati_only
+United Kingdom,,,,Vision Aid Overseas,GB-CHC-1081695,1.0,,,,iati_only
+United Kingdom,,,,Transform Africa,GB-CHC-1081769,1.0,,,,iati_only
+United Kingdom,,,,Thomson Reuters Foundation,GB-CHC-1082139,2.0,,,,iati_only
+United Kingdom,,,,Humanity & Inclusion - Handicap International UK,GB-CHC-1082565,62.0,,,,iati_only
+United Kingdom,,,,MAG,GB-CHC-1083008,42.0,,,,iati_only
+United Kingdom,,,,World Child Cancer UK,GB-CHC-1084729,7.0,,,,iati_only
+United Kingdom,,,,Women and Children First (UK),GB-CHC-1085096,2.0,,,,iati_only
+United Kingdom,,,,One to One Children's Fund,GB-CHC-1086159,1.0,,,,iati_only
+United Kingdom,,,,Global Canopy,GB-CHC-1089110,3.0,,,,iati_only
+United Kingdom,,,,Hope and Homes for Children,GB-CHC-1089490,3.0,,,,iati_only
+United Kingdom,,,,ICA:UK,GB-CHC-1090745,2.0,,,,iati_only
+United Kingdom,,,,Meningitis Research Foundation,GB-CHC-1091105,1.0,,,,iati_only
+United Kingdom,,,,Concern Worldwide UK,GB-CHC-1092236,74.0,,,,iati_only
+United Kingdom,,,,International Medical Corps UK,GB-CHC-1093861,10.0,,,,iati_only
+United Kingdom,,,,Project Harar,GB-CHC-1094272,1.0,,,,iati_only
+United Kingdom,,,,Excellent Development,GB-CHC-1094478,1.0,,,,iati_only
+United Kingdom,,,,ShelterBox,GB-CHC-1096479,17.0,,,,iati_only
+United Kingdom,,,,Afghanistan and Central Asian Association,GB-CHC-1096908,1.0,,,,iati_only
+United Kingdom,,,,Relief International UK,GB-CHC-1098106,9.0,,,,iati_only
+United Kingdom,,,,Target Tuberculosis,GB-CHC-1098752,2.0,,,,iati_only
+United Kingdom,,,,Malaria Consortium,GB-CHC-1099776,478.0,,,,iati_only
+United Kingdom,,,,LAMB Health Care Foundation,GB-CHC-1101217,1.0,,,,iati_only
+United Kingdom,,,,The Climate Change Organisation,GB-CHC-1102909,1.0,,,,iati_only
+United Kingdom,,,,MicroLoan Foundation,GB-CHC-1104287,1.0,,,,iati_only
+United Kingdom,,,,Theatre for a Change UK,GB-CHC-1104458,1.0,,,,iati_only
+United Kingdom,,,,Learning for Life,GB-CHC-1105277,1.0,,,,iati_only
+United Kingdom,,,,Sabre Education Limited,GB-CHC-1105489,2.0,,,,iati_only
+United Kingdom,,,,Christian Aid,GB-CHC-1105851,275.0,,,,iati_only
+United Kingdom,,,,Kidasha,GB-CHC-1106156,1.0,,,,iati_only
+United Kingdom,,,,International Network for the Availability of Scientific Publications,GB-CHC-1106349,1.0,,,,iati_only
+United Kingdom,,,,Bees Abroad UK,GB-CHC-1108464,1.0,,,,iati_only
+United Kingdom,,,,African Revival,GB-CHC-1108718,1.0,,,,iati_only
+United Kingdom,,,,Y Care International,GB-CHC-1109789,6.0,,,,iati_only
+United Kingdom,,,,WELLFOUND,GB-CHC-1110434,3.0,,,,iati_only
+United Kingdom,,,,Right To Play UK,GB-CHC-1112404,2.0,,,,iati_only
+United Kingdom,,,,Teach A Man To Fish,GB-CHC-1112699,1.0,,,,iati_only
+United Kingdom,,,,PHASE Worldwide,GB-CHC-1112734,5.0,,,,iati_only
+United Kingdom,,,,Transparency International UK,GB-CHC-1112842,5.0,,,,iati_only
+United Kingdom,,,,THET,GB-CHC-1113101,22.0,,,,iati_only
+United Kingdom,,,,Hand in Hand International,GB-CHC-1113868,1.0,,,,iati_only
+United Kingdom,,,,iPartner India,GB-CHC-1114944,1.0,,,,iati_only
+United Kingdom,,,,Women for Women International (UK),GB-CHC-1115109,8.0,,,,iati_only
+United Kingdom,,,,BRAC UK,GB-CHC-1115482,17.0,,,,iati_only
+United Kingdom,,,,Village Water Ltd,GB-CHC-1117377,1.0,,,,iati_only
+United Kingdom,,,,Haiti Hospital Appeal,GB-CHC-1117528,1.0,,,,iati_only
+United Kingdom,,,,Energy 4 Impact,GB-CHC-1119168,2.0,,,,iati_only
+United Kingdom,,,,Network for Africa,GB-CHC-1120932,1.0,,,,iati_only
+United Kingdom,,,,Interburns,GB-CHC-1122299,2.0,,,,iati_only
+United Kingdom,,,,CDP Worldwide,GB-CHC-1122330,13.0,,,,iati_only
+United Kingdom,,,,Developments In Literacy Trust UK,GB-CHC-1122924,1.0,,,,iati_only
+United Kingdom,,,,Foundation for social improvement,GB-CHC-1123384,1.0,,,,iati_only
+United Kingdom,,,,Youth Business International,GB-CHC-1123946,1.0,,,,iati_only
+United Kingdom,,,,Welbodi Partnership,GB-CHC-1125217,2.0,,,,iati_only
+United Kingdom,,,,Lively Minds,GB-CHC-1125512,1.0,,,,iati_only
+United Kingdom,,,,Human Relief Foundation,GB-CHC-1126281,2.0,,,,iati_only
+United Kingdom,,,,Promoting Equality in African Schools,GB-CHC-1126550,2.0,,,,iati_only
+United Kingdom,,,,MapAction,GB-CHC-1126727,10.0,,,,iati_only
+United Kingdom,,,,StreetInvest,GB-CHC-1127206,1.0,,,,iati_only
+United Kingdom,,,,British Asian Trust,GB-CHC-1127366,1.0,,,,iati_only
+United Kingdom,,,,The British Asian Trust,GB-CHC-1127366,3.0,,,,iati_only
+United Kingdom,,,,Restless Development,GB-CHC-1127488,16.0,,,,iati_only
+United Kingdom,,,,Age International UK (HelpAge International UK),GB-CHC-1128267-8,60.0,,,,iati_only
+United Kingdom,,,,HelpAge International UK,GB-CHC-1128267-8,5.0,,,,iati_only
+United Kingdom,,,,Street Child,GB-CHC-1128536,11.0,,,,iati_only
+United Kingdom,,,,Cyan International,GB-CHC-1129603,6.0,,,,iati_only
+United Kingdom,,,,TREE AID,GB-CHC-1135156,4.0,,,,iati_only
+United Kingdom,,,,British & Irish Agencies Afghanistan Group,GB-CHC-1135700,1.0,,,,iati_only
+United Kingdom,,,,The Proforest Initiative,GB-CHC-1137523,2.0,,,,iati_only
+United Kingdom,,,,Rainforest Foundation UK,GB-CHC-1138287,4.0,,,,iati_only
+United Kingdom,,,,GROW Movement,GB-CHC-1139083,2.0,,,,iati_only
+United Kingdom,,,,Vision for a Nation Foundation,GB-CHC-1140123,1.0,,,,iati_only
+United Kingdom,,,,The Fred Hollows Foundation (UK),GB-CHC-1140288,1.0,,,,iati_only
+United Kingdom,,,,AfriKids,GB-CHC-1141028,4.0,,,,iati_only
+United Kingdom,,,,Balloon Ventures Foundation,GB-CHC-1141552,1.0,,,,iati_only
+United Kingdom,,,,ColaLife,GB-CHC-1142516,1.0,,,,iati_only
+United Kingdom,,,,Syria Relief,GB-CHC-1143797,1.0,,,,iati_only
+United Kingdom,,,,hagar_uk,GB-CHC-1143852,1.0,,,,iati_only
+United Kingdom,,,,Nesta,GB-CHC-1144091,1.0,,,,iati_only
+United Kingdom,,,,The Queen Elizabeth Diamond Jubilee Trust,GB-CHC-1145640,14.0,,,,iati_only
+United Kingdom,,,,Zambia Orphans Aid UK,GB-CHC-1145721,1.0,,,,iati_only
+United Kingdom,,,,Royal Society of Tropical Medicine & Hygiene,GB-CHC-1146162,1.0,,,,iati_only
+United Kingdom,,,,Rojiroti UK,GB-CHC-1147083,1.0,,,,iati_only
+United Kingdom,,,,One Young World,GB-CHC-1147298,9.0,,,,iati_only
+United Kingdom,,,,Stakeholder Democracy Network,GB-CHC-1148143,1.0,,,,iati_only
+United Kingdom,,,,Internews Europe,GB-CHC-1148404,12.0,,,,iati_only
+United Kingdom,,,,Carers Worldwide,GB-CHC-1150214,1.0,,,,iati_only
+United Kingdom,,,,inHive,GB-CHC-1150964,1.0,,,,iati_only
+United Kingdom,,,,Near East Foundation UK,GB-CHC-1150993,1.0,,,,iati_only
+United Kingdom,,,,DeafKidz International,GB-CHC-1151219,1.0,,,,iati_only
+United Kingdom,,,,Signal,GB-CHC-1151615,1.0,,,,iati_only
+United Kingdom,,,,Child-to-Child,GB-CHC-1152010,1.0,,,,iati_only
+United Kingdom,,,,Exeter Ethiopia Link,GB-CHC-1154085,1.0,,,,iati_only
+United Kingdom,,,,Girls Not Brides: The Global Partnership to End Child Marriage,GB-CHC-1154230,1.0,,,,iati_only
+United Kingdom,,,,Welsh Centre for International Affairs,GB-CHC-1156822,1.0,,,,iati_only
+United Kingdom,,,,Abaseen Foundation UK,GB-CHC-1157009,1.0,,,,iati_only
+United Kingdom,,,,Irise International,GB-CHC-1157722,1.0,,,,iati_only
+United Kingdom,,,,Water Works,GB-CHC-1158206,1.0,,,,iati_only
+United Kingdom,,,,The Freedom Fund (UK),GB-CHC-1158838,4.0,,,,iati_only
+United Kingdom,,,,Start Network,GB-CHC-1159483,6.0,,,,iati_only
+United Kingdom,,,,Sub-Sahara Advisory Panel,GB-CHC-1159990,1.0,,,,iati_only
+United Kingdom,,,,READ Foundation,GB-CHC-1160256,1.0,,,,iati_only
+United Kingdom,,,,WasteAid UK,GB-CHC-1160263,8.0,,,,iati_only
+United Kingdom,,,,Hope For Children,GB-CHC-1161729,1.0,,,,iati_only
+United Kingdom,,,,Peaceful Change initiative,GB-CHC-1162997,2.0,,,,iati_only
+United Kingdom,,,,UK-Med,GB-CHC-1166956,4.0,,,,iati_only
+United Kingdom,,,,Global Innovation Fund,GB-CHC-1171353,80.0,,,,iati_only
+United Kingdom,,,,Play Action International,GB-CHC-1172875,2.0,,,,iati_only
+United Kingdom,,,,South West International Development Network,GB-CHC-1173320,1.0,,,,iati_only
+United Kingdom,,,,Accountable Now,GB-CHC-1173827,1.0,,,,iati_only
+United Kingdom,,,,The Conflict and Environment Observatory,GB-CHC-1174115,1.0,,,,iati_only
+United Kingdom,,,,Royal Commonwealth Ex-Sevices League,GB-CHC-1174874,1.0,,,,iati_only
+United Kingdom,,,,Global Steering Group for Impact Investment,GB-CHC-1175658,2.0,,,,iati_only
+United Kingdom,,,,Global Anaesthesia Development Partnerships,GB-CHC-1175791,2.0,,,,iati_only
+United Kingdom,,,,Muslim Aid UK,GB-CHC-1176462,2.0,,,,iati_only
+United Kingdom,,,,Elrha,GB-CHC-1177110,4.0,,,,iati_only
+United Kingdom,,,,CDAC Network,GB-CHC-1178168,4.0,,,,iati_only
+United Kingdom,,,,Myanmar Trust UK,GB-CHC-1180966,2.0,,,,iati_only
+United Kingdom,,,,Neotree,GB-CHC-1186748,2.0,,,,iati_only
+United Kingdom,,,,United World Schools,GB-CHC-1187721,2.0,,,,iati_only
+United Kingdom,,,,International Campaign for Women's Right to Safe Abortion,GB-CHC-1187935,2.0,,,,iati_only
+United Kingdom,,,,Sustainable Hospitality Alliance,GB-CHC-1188731,1.0,,,,iati_only
+United Kingdom,,,,Health Poverty Action,GB-CHC-1837621,10.0,,,,iati_only
+United Kingdom,,,,Oxfam GB,GB-CHC-202918,3941.0,,,,iati_only
+United Kingdom,,,,The International Institute for Strategic Studies,GB-CHC-206504,1.0,,,,iati_only
+United Kingdom,,,,World Horse Welfare,GB-CHC-206658,1.0,,,,iati_only
+United Kingdom,,,,Royal Society for the Protection of Birds,GB-CHC-207076,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207544,951.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207545,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207546,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207547,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207548,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207549,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207550,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207551,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207552,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207553,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207554,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207555,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207556,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207557,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207558,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207559,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207560,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207561,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207562,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207563,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207564,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207565,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207566,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207567,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207568,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207569,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207570,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207571,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207572,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207573,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207574,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207575,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207576,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207577,1.0,,,,iati_only
+United Kingdom,,,,Sightsavers,GB-CHC-207578,1.0,,,,iati_only
+United Kingdom,,,,Royal Institute of International Affairs,GB-CHC-208223,2.0,,,,iati_only
+United Kingdom,,,,BRITISH COUNCIL,GB-CHC-209131,60.0,,,,iati_only
+United Kingdom,,,,British Council,GB-CHC-209131,40.0,,,,iati_only
+United Kingdom,,,,Royal National Lifeboat Institution (RNLI),GB-CHC-209603,2.0,,,,iati_only
+United Kingdom,,,,Lepra,GB-CHC-213251,35.0,,,,iati_only
+United Kingdom,,,,Royal College of Obstetricians & Gynaecologists,GB-CHC-213280,1.0,,,,iati_only
+United Kingdom,,,,Leonard Cheshire,GB-CHC-218186,11.0,,,,iati_only
+United Kingdom,,,,Leonard Cheshire Disability,GB-CHC-218186,2.0,,,,iati_only
+United Kingdom,,,,British Red Cross,GB-CHC-220949,356.0,,,,iati_only
+United Kingdom,,,,Liverpool School of Tropical Medicine,GB-CHC-222655,15.0,,,,iati_only
+United Kingdom,,,,Royal College of General Practitioners,GB-CHC-223106,1.0,,,,iati_only
+United Kingdom,,,,ODI,GB-CHC-228248,33.0,,,,iati_only
+United Kingdom,,,,ODI Global,GB-CHC-228248,21.0,,,,iati_only
+United Kingdom,,,,International Planned Parenthood Federation,GB-CHC-229476,50.0,,,,iati_only
+United Kingdom,,,,Find Your Feet,GB-CHC-250456,4.0,,,,iati_only
+United Kingdom,,,,The International Children's Trust,GB-CHC-254781,1.0,,,,iati_only
+United Kingdom,,,,The International Children\'s Trust,GB-CHC-254781,2.0,,,,iati_only
+United Kingdom,,,,Amref Health Africa - UK,GB-CHC-261488,31.0,,,,iati_only
+United Kingdom,,,,Tearfund,GB-CHC-265464,1.0,,,,iati_only
+United Kingdom,,,,tearfund,GB-CHC-265464,19.0,,,,iati_only
+United Kingdom,,,,Education Development Trust,GB-CHC-270901,8.0,,,,iati_only
+United Kingdom,,,,United Purpose,GB-CHC-272465,3.0,,,,iati_only
+United Kingdom,,,,ActionAid UK,GB-CHC-274467,135.0,,,,iati_only
+United Kingdom,,,,"Friends of the Earth England, Wales and Northern Ireland",GB-CHC-281681,1.0,,,,iati_only
+United Kingdom,,,,Minority Rights Group,GB-CHC-282305,4.0,,,,iati_only
+United Kingdom,,,,ACORD,GB-CHC-283302,3.0,,,,iati_only
+United Kingdom,,,,CAFOD,GB-CHC-285776,4251.0,,,,iati_only
+United Kingdom,,,,Centre for Economic Policy Research,GB-CHC-287287,3.0,,,,iati_only
+United Kingdom,,,,WaterAid,GB-CHC-288701,4.0,,,,iati_only
+United Kingdom,,,,Emmanuel International UK,GB-CHC-289036,1.0,,,,iati_only
+United Kingdom,,,,World Jewish Relief,GB-CHC-290767,12.0,,,,iati_only
+United Kingdom,,,,APT Action on Poverty,GB-CHC-290836,5.0,,,,iati_only
+United Kingdom,,,,Feed the Minds,GB-CHC-291333,3.0,,,,iati_only
+United Kingdom,,,,Twin,GB-CHC-291824,3.0,,,,iati_only
+United Kingdom,,,,CARE International UK,GB-CHC-292506,398.0,,,,iati_only
+United Kingdom,,,,Christian Engineers in Development,GB-CHC-293734,1.0,,,,iati_only
+United Kingdom,,,,Progressio,GB-CHC-294329,5.0,,,,iati_only
+United Kingdom,,,,Business in the Community,GB-CHC-297716,1.0,,,,iati_only
+United Kingdom,,,,Build Africa,GB-CHC-298316,1.0,,,,iati_only
+United Kingdom,,,,Centre for Lebanese Studies,GB-CHC-298375,1.0,,,,iati_only
+United Kingdom,,,,Send a Cow,GB-CHC-299717,8.0,,,,iati_only
+United Kingdom,,,,Africa Educational Trust,GB-CHC-313139,3.0,,,,iati_only
+United Kingdom,,,,National Foundation for Educational Research,GB-CHC-313392,6.0,,,,iati_only
+United Kingdom,,,,Voluntary Service Overseas,GB-CHC-313757,16.0,,,,iati_only
+United Kingdom,,,,Voluntary Service Overseas (VSO),GB-CHC-313757,3.0,,,,iati_only
+United Kingdom,,,,Association of Commonwealth Universities,GB-CHC-314137,37.0,,,,iati_only
+United Kingdom,,,,Charity Projects Ltd (Comic Relief),GB-CHC-326568,384.0,,,,iati_only
+United Kingdom,,,,Able Child Africa,GB-CHC-326859,1.0,,,,iati_only
+United Kingdom,,,,AbleChildAfrica,GB-CHC-326859,1.0,,,,iati_only
+United Kingdom,,,,Article 19,GB-CHC-327421,6.0,,,,iati_only
+United Kingdom,,,,Karuna Trust,GB-CHC-327461,2.0,,,,iati_only
+United Kingdom,,,,Zimbabwe Educational Trust,GB-CHC-327519,1.0,,,,iati_only
+United Kingdom,,,,Islamic Relief Worldwide,GB-CHC-328158,30.0,,,,iati_only
+United Kingdom,,,,Womankind Worldwide,GB-CHC-328206,30.0,,,,iati_only
+United Kingdom,,,,Food for the Hungry UK,GB-CHC-328273,4.0,,,,iati_only
+United Kingdom,,,,ChildHopeUK,GB-CHC-328434,7.0,,,,iati_only
+United Kingdom,,,,Living Earth Foundation,GB-CHC-800672,11.0,,,,iati_only
+United Kingdom,,,,Ethiopiaid,GB-CHC-802353,21.0,,,,iati_only
+United Kingdom,,,,London School of Economics and Political Science,GB-COH-00070527,24.0,,,,iati_only
+United Kingdom,,,,Maxwell Stamp PLC,GB-COH-00637978,9.0,,,,iati_only
+United Kingdom,,,,"Natural Resources Institute, University of Greenwich",GB-COH-00986729,14.0,,,,iati_only
+United Kingdom,,,,Atos IT Services Ltd.,GB-COH-01245534,1.0,,,,iati_only
+United Kingdom,,,,NIRAS Group (UK) Limited,GB-COH-01250443,10.0,,,,iati_only
+United Kingdom,,,,Ecorys UK,GB-COH-01650169,17.0,,,,iati_only
+United Kingdom,,,,AECOM Limited,GB-COH-01846493,18.0,,,,iati_only
+United Kingdom,,,,Farm Africa,GB-COH-01926828,26.0,,,,iati_only
+United Kingdom,,,,International Institute for Environment and Development,GB-COH-02188452,24.0,,,,iati_only
+United Kingdom,,,,Palladium,GB-COH-02394229,2.0,,,,iati_only
+United Kingdom,,,,Stonewall Equality Limited,GB-COH-02412299,2.0,,,,iati_only
+United Kingdom,,,,Timber Trade Federation Ltd.,GB-COH-02515034,1.0,,,,iati_only
+United Kingdom,,,,uuk,GB-COH-02517018,2.0,,,,iati_only
+United Kingdom,,,,Energy Saving Trust,GB-COH-02622374,2.0,,,,iati_only
+United Kingdom,,,,DT Global International Development UK Ltd,GB-COH-02651349,56.0,,,,iati_only
+United Kingdom,,,,DT Global UK,GB-COH-02651349,6.0,,,,iati_only
+United Kingdom,,,,IMC WORLDWIDE LTD,GB-COH-02651349,126.0,,,,iati_only
+United Kingdom,,,,Westminster Foundation for Democracy,GB-COH-02693163,52.0,,,,iati_only
+United Kingdom,,,,Genome Research Limited,GB-COH-02742969,1.0,,,,iati_only
+United Kingdom,,,,Cadmus International UK Limited,GB-COH-02768268,8.0,,,,iati_only
+United Kingdom,,,,Nathan Associates London Ltd.,GB-COH-02768268,12.0,,,,iati_only
+United Kingdom,,,,Fauna & Flora International,GB-COH-0277068,4.0,,,,iati_only
+United Kingdom,,,,ClientEarth,GB-COH-02863827,7.0,,,,iati_only
+United Kingdom,,,,Global Witness,GB-COH-02871809,1.0,,,,iati_only
+United Kingdom,,,,CLGF,GB-COH-02962250,1.0,,,,iati_only
+United Kingdom,,,,DAI Global Health,GB-COH-03054929,6.0,,,,iati_only
+United Kingdom,,,,Health Partners International,GB-COH-03054929,1.0,,,,iati_only
+United Kingdom,,,,Oxford Policy Management Ltd,GB-COH-03122495,58.0,,,,iati_only
+United Kingdom,,,,Mercy Ships UK Limited,GB-COH-03147724,1.0,,,,iati_only
+United Kingdom,,,,Crown Agents Limited,GB-COH-03259922,7.0,,,,iati_only
+United Kingdom,,,,PricewaterhouseCoopers LLP,GB-COH-03580586,12.0,,,,iati_only
+United Kingdom,,,,PwC,GB-COH-03580586,4.0,,,,iati_only
+United Kingdom,,,,Girls’ Education Challenge – Fund Manager PwC,GB-COH-03580586-GEC,2.0,,,,iati_only
+United Kingdom,,,,THE LEPROSY MISSION INTERNATIONAL,GB-COH-03591514,1.0,,,,iati_only
+United Kingdom,,,,IOD PARC,GB-COH-03613839,29.0,,,,iati_only
+United Kingdom,,,,Social Development Direct Limited,GB-COH-03846881,38.0,,,,iati_only
+United Kingdom,,,,Mannion Daniels Ltd,GB-COH-04105827,2.0,,,,iati_only
+United Kingdom,,,,Mannion Danniels,GB-COH-04105827,3.0,,,,iati_only
+United Kingdom,,,,MannionDaniels,GB-COH-04105827,1.0,,,,iati_only
+United Kingdom,,,,MannionDanniels,GB-COH-04105827,79.0,,,,iati_only
+United Kingdom,,,,PENAL REFORM INTERNATIONAL,GB-COH-04154075,9.0,,,,iati_only
+United Kingdom,,,,ICF Consulting Services Ltd.,GB-COH-04161656,2.0,,,,iati_only
+United Kingdom,,,,Act4Africa,GB-COH-04276635,1.0,,,,iati_only
+United Kingdom,,,,Sound Seekers,GB-COH-04354941,1.0,,,,iati_only
+United Kingdom,,,,"Imperial College of Science, Technology and Medicine",GB-COH-04465125,14.0,,,,iati_only
+United Kingdom,,,,Alinea International Ltd. UK,GB-COH-04481639,3.0,,,,iati_only
+United Kingdom,,,,ARK,GB-COH-04589451,2.0,,,,iati_only
+United Kingdom,,,,Agulhas Applied Knowledge,GB-COH-04644326,1.0,,,,iati_only
+United Kingdom,,,,Concordis International,GB-COH-04930461,2.0,,,,iati_only
+United Kingdom,,,,The MENTOR Initiative,GB-COH-05126149,2.0,,,,iati_only
+United Kingdom,,,,Opportunity International,GB-COH-05322719,7.0,,,,iati_only
+United Kingdom,,,,Joint Nature Conservation Committee,GB-COH-05380206,9.0,,,,iati_only
+United Kingdom,,,,Global Alliance for Livestock Veterinary Medicines,GB-COH-05393391,2.0,,,,iati_only
+United Kingdom,,,,Cardno Emerging Markets,GB-COH-05543952,5.0,,,,iati_only
+United Kingdom,,,,ACER International UK,GB-COH-05572704,1.0,,,,iati_only
+United Kingdom,,,,GB-COH-05712574,GB-COH-05712574,1.0,,,,iati_only
+United Kingdom,,,,Avanti Communications Limited,GB-COH-06133927,1.0,,,,iati_only
+United Kingdom,,,,Carbon Trust,GB-COH-06274284,1.0,,,,iati_only
+United Kingdom,,,,Institute for Strategic Dialogue,GB-COH-06581421,1.0,,,,iati_only
+United Kingdom,,,,Worldwide Hospice and Palliative Care Alliance,GB-COH-06735120,1.0,,,,iati_only
+United Kingdom,,,,AgDevCo,GB-COH-07026479,94.0,,,,iati_only
+United Kingdom,,,,ODI Global Advisory Ltd,GB-COH-07157505,3.0,,,,iati_only
+United Kingdom,,,,ODI Sales Limited,GB-COH-07157505,16.0,,,,iati_only
+United Kingdom,,,,TAG International Development Limited,GB-COH-07171834,1.0,,,,iati_only
+United Kingdom,,,,Bboxx Ltd,GB-COH-07177839,1.0,,,,iati_only
+United Kingdom,,,,50 Eight Limited,GB-COH-07291220,1.0,,,,iati_only
+United Kingdom,,,,Integrity Research and Consultancy Ltd,GB-COH-07321996,8.0,,,,iati_only
+United Kingdom,,,,Volta Capital,GB-COH-07627789,13.0,,,,iati_only
+United Kingdom,,,,Digital Campus,GB-COH-07629751,1.0,,,,iati_only
+United Kingdom,,,,MedicineAfrica Ltd,GB-COH-07840888,1.0,,,,iati_only
+United Kingdom,,,,Satellite Applications Catapult,GB-COH-07964746,1.0,,,,iati_only
+United Kingdom,,,,Village Infrastructure Angels,GB-COH-08100658,1.0,,,,iati_only
+United Kingdom,,,,"Environmental Finance Limited, trading as Finance Earth",GB-COH-08195029,1.0,,,,iati_only
+United Kingdom,,,,PositiveNegatives,GB-COH-08212556,1.0,,,,iati_only
+United Kingdom,,,,Value for Women Ltd.,GB-COH-08239074,1.0,,,,iati_only
+United Kingdom,,,,AKTIS STRATEGY LTD,GB-COH-08327972,5.0,,,,iati_only
+United Kingdom,,,,Delivery Associates Limited,GB-COH-08333641,9.0,,,,iati_only
+United Kingdom,,,,Common Seas CIC,GB-COH-08524506,1.0,,,,iati_only
+United Kingdom,,,,Global Compact Network UK,GB-COH-08567552,1.0,,,,iati_only
+United Kingdom,,,,Behavioural Insights Team,GB-COH-08567792,1.0,,,,iati_only
+United Kingdom,,,,Innovate UK KTN,GB-COH-08705643,1.0,,,,iati_only
+United Kingdom,,,,INPUD International Network of People who Use Drugs,GB-COH-08828458,8.0,,,,iati_only
+United Kingdom,,,,The Power of Nutrition,GB-COH-09288843,18.0,,,,iati_only
+United Kingdom,,,,Camco Management Limited,GB-COH-09902551,1.0,,,,iati_only
+United Kingdom,,,,Pegasys-eu,GB-COH-10333897,4.0,,,,iati_only
+United Kingdom,,,,Cobra Collective CIC,GB-COH-10516061,1.0,,,,iati_only
+United Kingdom,,,,Abt Britain Ltd,GB-COH-10633588,7.0,,,,iati_only
+United Kingdom,,,,SVRG,GB-COH-10781862,1.0,,,,iati_only
+United Kingdom,,,,The Faraday Institution,GB-COH-10959095,2.0,,,,iati_only
+United Kingdom,,,,Aga Khan Foundation (United Kingdom),GB-COH-1100897,8.0,,,,iati_only
+United Kingdom,,,,MSI Reproductive Choices,GB-COH-1102208,26.0,,,,iati_only
+United Kingdom,,,,MedAccess Guarantee Limited,GB-COH-11080032,2.0,,,,iati_only
+United Kingdom,,,,Mott MacDonald Group Limited,GB-COH-1110949,34.0,,,,iati_only
+United Kingdom,,,,Brink Innovation,GB-COH-11116719,1.0,,,,iati_only
+United Kingdom,,,,Global Disability Innovation Hub,GB-COH-11126312,7.0,,,,iati_only
+United Kingdom,,,,MADE in Europe,GB-COH-1134415,1.0,,,,iati_only
+United Kingdom,,,,Cowater UK Limited,GB-COH-11373728,2.0,,,,iati_only
+United Kingdom,,,,McKinsey Development Partners,GB-COH-11594545,2.0,,,,iati_only
+United Kingdom,,,,AmplifyChange,GB-COH-12482833,457.0,,,,iati_only
+United Kingdom,,,,"<reporting-org ref=""GB-COH-12675400"" type=""21"" secondary-reporter=""0"">
+   <narrative>Centre for Information Resilience</narrative>
+   <narrative xml:lang=""en""></narrative>
+  </reporting-org>",GB-COH-12675400,5.0,,,,iati_only
+United Kingdom,,,,Plan International UK,GB-COH-1364201,375.0,,,,iati_only
+United Kingdom,,,,2X Global Limited,GB-COH-13697512,1.0,,,,iati_only
+United Kingdom,,,,Chemonics Group UK Ltd,GB-COH-14411359,13.0,,,,iati_only
+United Kingdom,,,,Global Interagency Security Forum - GISF CIC,GB-COH-14937701,1.0,,,,iati_only
+United Kingdom,,,,Landell Mills Ltd,GB-COH-1574821,6.0,,,,iati_only
+United Kingdom,,,,Mokoro,GB-COH-1630501,1.0,,,,iati_only
+United Kingdom,,,,HelpAge International,GB-COH-1762840,571.0,,,,iati_only
+United Kingdom,,,,DAI Europe,GB-COH-1858644,39.0,,,,iati_only
+United Kingdom,,,,DAI Global UK,GB-COH-1858644,10.0,,,,iati_only
+United Kingdom,,,,Itad Limited,GB-COH-1869600,9.0,,,,iati_only
+United Kingdom,,,,Save The Children UK,GB-COH-213890,1421.0,,,,iati_only
+United Kingdom,,,,International Alert,GB-COH-2153193,269.0,,,,iati_only
+United Kingdom,,,,Palladium,GB-COH-2394229,24.0,,,,iati_only
+United Kingdom,,,,Palladium International Ltd,GB-COH-2394229,16.0,,,,iati_only
+United Kingdom,,,,Palladium International Ltd (UK),GB-COH-2394229,17.0,,,,iati_only
+United Kingdom,,,,Options Consultancy Services,GB-COH-2695347,24.0,,,,iati_only
+United Kingdom,,,,Adam Smith International,GB-COH-2732176,3.0,,,,iati_only
+United Kingdom,,,,"Adam Smith International is a global advisory company that works locally to
+transform lives by making economies stronger, societies more stable, and
+governments more effective.",GB-COH-2732176,35.0,,,,iati_only
+United Kingdom,,,,ADD International,GB-COH-294860,22.0,,,,iati_only
+United Kingdom,,,,Traidcraft Exchange,GB-COH-3031674,6.0,,,,iati_only
+United Kingdom,,,,Water Witness International,GB-COH-353570,6.0,,,,iati_only
+United Kingdom,,,,Ethical Trading Initiative,GB-COH-3578127,4.0,,,,iati_only
+United Kingdom,,,,Coffey International Development,GB-COH-3799145,5.0,,,,iati_only
+United Kingdom,,,,"Coffey International Development Ltd, A Tetra Tech Company",GB-COH-3799145,17.0,,,,iati_only
+United Kingdom,,,,"Coffey International Development, a Tetra Tech Company",GB-COH-3799145,1.0,,,,iati_only
+United Kingdom,,,,Tetra Tech International Development UK Ltd,GB-COH-3799145,53.0,,,,iati_only
+United Kingdom,,,,ISEAL,GB-COH-4625800,3.0,,,,iati_only
+United Kingdom,,,,Integrity Action,GB-COH-4884328,53.0,,,,iati_only
+United Kingdom,,,,HealthProm,GB-COH-4887855,2.0,,,,iati_only
+United Kingdom,,,,Alcis Holdings Limited,GB-COH-5155300,1.0,,,,iati_only
+United Kingdom,,,,Water & Sanitation for the Urban Poor (WSUP),GB-COH-5419428,1.0,,,,iati_only
+United Kingdom,,,,PRI Association,GB-COH-7207947,1.0,,,,iati_only
+United Kingdom,,,,SIMLab Community Interest Company,GB-COH-7557881,2.0,,,,iati_only
+United Kingdom,,,,Practical Action,GB-COH-871954,990.0,,,,iati_only
+United Kingdom,,,,The Institute of Development Studies,GB-COH-877338,25.0,,,,iati_only
+United Kingdom,,,,Simprints,GB-COH-8835431,1.0,,,,iati_only
+United Kingdom,,,,AECOM Limited,GB-COH-GB-COH-01846493,46.0,,,,iati_only
+United Kingdom,,,,War on Want NI,GB-COH-NI011322,1.0,,,,iati_only
+United Kingdom,,,,Trocaire (Northern Ireland),GB-COH-NI21482,7.0,,,,iati_only
+United Kingdom,,,,Siren Associates,GB-COH-NI630024,1.0,,,,iati_only
+United Kingdom,,,,KPMG LLP,GB-COH-OC301540,2.0,,,,iati_only
+United Kingdom,,,,BDO LLP,GB-COH-OC305127,3.0,,,,iati_only
+United Kingdom,,,,M&C Saatchi World Services LLP,GB-COH-OC364842,1.0,,,,iati_only
+United Kingdom,,,,iati-organisations/iati-organisation/reporting-org/narrative,GB-COH-OC422288,3.0,,,,iati_only
+United Kingdom,,,,Gridworks Development Partners,GB-COH-OC423567,1.0,,,,iati_only
+United Kingdom,,,,The British Academy,GB-COH-RC000053,4.0,,,,iati_only
+United Kingdom,,,,KING'S COLLEGE LONDON,GB-COH-RC000297,5.0,,,,iati_only
+United Kingdom,,,,SOAS University of London,GB-COH-RC000541,2.0,,,,iati_only
+United Kingdom,,,,University College London,GB-COH-RC000631,5.0,,,,iati_only
+United Kingdom,,,,University of Essex,GB-COH-RC000652,1.0,,,,iati_only
+United Kingdom,,,,University,GB-COH-RC000653,2.0,,,,iati_only
+United Kingdom,,,,Keele University,GB-COH-RC000655,6.0,,,,iati_only
+United Kingdom,,,,University of Leeds,GB-COH-RC000658 ,3.0,,,,iati_only
+United Kingdom,,,,University of Leicester,GB-COH-RC000659,11.0,,,,iati_only
+United Kingdom,,,,University Of Liverpool,GB-COH-RC000660,8.0,,,,iati_only
+United Kingdom,,,,University of Nottingham,GB-COH-RC000664,1.0,,,,iati_only
+United Kingdom,,,,University of Southampton,GB-COH-RC000668,2.0,,,,iati_only
+United Kingdom,,,,University of Sussex,GB-COH-RC000672,12.0,,,,iati_only
+United Kingdom,,,,University of York,GB-COH-RC000679,15.0,,,,iati_only
+United Kingdom,,,,Queen Mary University of London,GB-COH-RC000710,1.0,,,,iati_only
+United Kingdom,,,,London Business School,GB-COH-RC000721,1.0,,,,iati_only
+United Kingdom,,,,Zoological Society of London,GB-COH-RC000749,45.0,,,,iati_only
+United Kingdom,,,,The University of Manchester,GB-COH-RC000797,3.0,,,,iati_only
+United Kingdom,,,,none,GB-COH-RC000797,1.0,,,,iati_only
+United Kingdom,,,,LTS International Limited,GB-COH-SC100833,25.0,,,,iati_only
+United Kingdom,,,,Upper Quartile,GB-COH-SC301345,8.0,,,,iati_only
+United Kingdom,,,,Global Network of Sex Work Projects,GB-COH-SC349355,2.0,,,,iati_only
+United Kingdom,,,,University of Birmingham,GB-EDU-133784,11.0,,,,iati_only
+United Kingdom,,,,London School of Hygiene and Tropical Medicine,GB-EDU-133903,27.0,,,,iati_only
+United Kingdom,,,,Centre for Environment Fisheries and Aquaculture Science,GB-GOR-EA53,11.0,,,,iati_only
+United Kingdom,,,,"Centre for Environment, Fisheries and Aquaculture Science (Cefas)",GB-GOR-EA53,2.0,,,,iati_only
+United Kingdom,,,,Norther Ireland Cooperation Overseas Ltd,GB-GOR-GB-GOR-OT1175,1.0,,,,iati_only
+United Kingdom,,,,Royal Botanic Gardens Kew,GB-GOR-PB508,1.0,,,,iati_only
+United Kingdom,,,,Marine Management Organisation,GB-GOR-PB57,9.0,,,,iati_only
+United Kingdom,,,,"UK Department for Digital, Culture, Media & Sport",GB-GOV-12,4.0,,,,iati_only
+United Kingdom,,,,UK - Department for International Trade,GB-GOV-15,1.0,,,,iati_only
+United Kingdom,,,,HM Treasury,GB-GOV-2,7.0,,,,iati_only
+United Kingdom,,,,Office for National Statistics,GB-GOV-24,2.0,,,,iati_only
+United Kingdom,,,,UK - Department for Energy Security and Net Zero,GB-GOV-25,33.0,,,,iati_only
+United Kingdom,,,,"DEPARTMENT FOR SCIENCE, INNOVATION AND TECHNOLOGY",GB-GOV-26,1070.0,,,,iati_only
+United Kingdom,,,,Ministry for Housing Communities and Local Government,GB-GOV-27,1.0,,,,iati_only
+United Kingdom,,,,UK - UK Integrated Security Fund (UKISF),GB-GOV-53,26.0,,,,iati_only
+United Kingdom,,,,Bournemouth University Higher Education Corporation,GB-HESA-10000824,1.0,,,,iati_only
+United Kingdom,,,,"Large, high research intensive, broad discipline university.",GB-HESA-10004113,4.0,,,,iati_only
+United Kingdom,,,,Loughborough University,GB-HESA-10004113,1.0,,,,iati_only
+United Kingdom,,,,City of London Corporation,GB-LAE-LND,2.0,,,,iati_only
+United Kingdom,,,,Global Fund for Community Foundations,GB-NIC-073343,1.0,,,,iati_only
+United Kingdom,,,,Children in Crossfire,GB-NIC-101412,1.0,,,,iati_only
+United Kingdom,,,,University of York,GB-REV-GB647205541,1.0,,,,iati_only
+United Kingdom,,,,Royal Botanic Garden Edinburgh,GB-SC-007983,1.0,,,,iati_only
+United Kingdom,,,,University of Dundee,GB-SC-015096,4.0,,,,iati_only
+United Kingdom,,,,CIFAL Scotland,GB-SC-037597,1.0,,,,iati_only
+United Kingdom,,,,Bioclimate Research and Development,GB-SC-044007,3.0,,,,iati_only
+United Kingdom,,,,Scottish Catholic International Aid Fund,GB-SC-SC012302,4.0,,,,iati_only
+United Kingdom,,,,Scottish Catholic International Aid Fund (SCIAF),GB-SC-SC012302,2.0,,,,iati_only
+United Kingdom,,,,...,GB-SC-SC015263,2.0,,,,iati_only
+United Kingdom,,,,MERCY CORPS EUROPE,GB-SC-SC030289,63.0,,,,iati_only
+United Kingdom,,,,Mercy Corps Europe,GB-SC-SC030289,24.0,,,,iati_only
+United Kingdom,,,,EMMS International,GB-SC-SC032327,50.0,,,,iati_only
+United Kingdom,,,,Scotland's International Development Alliance,GB-SC-SC035314,4.0,,,,iati_only
+United Kingdom,,,,Link Community Development Scotland,GB-SC-SC037959,1.0,,,,iati_only
+United Kingdom,,,,Mary's Meals,GB-SC-SCO45223,3.0,,,,iati_only
+United Kingdom,,,,UNIVERSITY OF NORTHUMBRIA,GB-UKPRN-10001282,1.0,,,,iati_only
+United Kingdom,,,,University of Central Lancashire,GB-UKPRN-10007141,1.0,,,,iati_only
+United Kingdom,,,,University of the West of England,GB-UKPRN-10007164,3.0,,,,iati_only
+United Kingdom,,,,The University of Oxford,GB-UKPRN-10007774,12.0,,,,iati_only
+United Kingdom,,,,Not Relevant,GB-UKPRN-10007783,1.0,,,,iati_only
+United Kingdom,,,,University of Bristol,GB-UKPRN-10007786,1.0,,,,iati_only
+United Kingdom,,,,University of East Anglia,GB-UKPRN-10007789,1.0,,,,iati_only
+United Kingdom,,,,University of Edinburgh,GB-UKPRN-10007790,12.0,,,,iati_only
+United Kingdom,,,,University of The West of Scotland,GB-UKPRN-10007800,1.0,,,,iati_only
+United Kingdom,,,,"The University of Plymouth is one of the largest Universities in the UK, and currently has an enrolment of over 18,500 students. It is the top UK university for Marine and Ocean Engineering (Shanghai Ranking Global Ranking of Academic Subjects 2019) and it is ranked Top 5 UK Young University in the 2022 Times Higher Education Young University Rankings. The University employs over 2,500 staff and has an annual turnover of ￡239 million. It is the recipient of the European Commission HR Excellence in Research Award and ATHENA SWAN bronze award. It is also a three-time winner of the Queen’s Anniversary Prize for Higher and Further Education, most recently in 2019 for pioneering research on marine microplastics pollution and its impact on the environment and changing behaviour.",GB-UKPRN-10007801,1.0,,,,iati_only
+United Kingdom,,,,Irrawaddy Policy Exchange,JE-FSC-NPO_1108,1.0,,,,iati_only
+United Kingdom,,,,Tetra Tech International Development B.V.,NL-KVK-06702132,14.0,,,,iati_only
+United Kingdom,,,,University of Sheffield,XI-GRID-grid.11835.3e,2.0,,,,iati_only
+United Kingdom,,,,Handicap International Federation,XI-IATI-W691075333,1.0,,,,iati_only
+United Nations Conference on Trade and Development,United Nations Conference on Trade and Development - Regular budget,2.0,73.0,UN Trade and Development (UNCTAD),XM-DAC-962,13.0,fuzzy,91.9,review,review
+United Nations Conference on Trade and Development,United Nations Conference on Trade and Development - Regular budget,2.0,73.0,,,,,,,crs_only
+United States,Agency for International Development,1.0,186873.0,U.S. Agency for International Development,US-GOV-1,56163.0,alias,100.0,high,matched
+United States,Peace Corps,10.0,8455.0,Peace Corps,US-GOV-10,2242.0,alias,100.0,high,matched
+United States,State Department,11.0,131026.0,Department of State,US-GOV-11,75998.0,alias,100.0,high,matched
+United States,Trade and Development Agency,12.0,1522.0,Trade and Development Agency,US-GOV-12,3226.0,alias,100.0,high,matched
+United States,African Development Foundation,13.0,3401.0,African Development Foundation,US-GOV-13,4050.0,alias,100.0,high,matched
+United States,Department of Health and Human Services,14.0,13955.0,Department of Health and Human Services,US-GOV-14,3056.0,alias,100.0,high,matched
+United States,Department of Justice,15.0,153.0,Department of Justice,US-GOV-15,713.0,alias,100.0,high,matched
+United States,Department of Commerce,16.0,118.0,Department of Commerce,US-GOV-16,290.0,alias,100.0,high,matched
+United States,Department of Labor,17.0,619.0,Department of Labor,US-GOV-17,338.0,alias,100.0,high,matched
+United States,Millennium Challenge Corporation,18.0,3218.0,Millennium Challenge Corporation,US-GOV-18,4384.0,alias,100.0,high,matched
+United States,Department of Homeland Security,19.0,37.0,Department of Homeland Security,US-GOV-19,509.0,alias,100.0,high,matched
+United States,Department of Agriculture,2.0,2625.0,Department of Agriculture,US-GOV-2,2883.0,alias,100.0,high,matched
+United States,Department of Energy,20.0,624.0,Department of Energy,US-GOV-20,962.0,alias,100.0,high,matched
+United States,Inter-American Development Foundation,21.0,3981.0,Inter-American Foundation,US-GOV-21,5533.0,alias,100.0,high,matched
+United States,International Development Finance Corporation,34.0,3505.0,U.S. International Development Finance Corporation,US-GOV-22,72.0,alias,100.0,high,matched
+United States,Department of Transportation,26.0,319.0,Department of Transportation,US-GOV-26,498.0,alias,100.0,high,matched
+United States,Environmental Protection Agency,32.0,84.0,Environmental Protection Agency,US-GOV-32,545.0,alias,100.0,high,matched
+United States,Department of the Treasury,6.0,2732.0,Department of the Treasury,US-GOV-6,3431.0,alias,100.0,high,matched
+United States,Department of Defense,7.0,219.0,Department of Defense,US-GOV-7,15688.0,alias,100.0,high,matched
+United States,Department of the Interior,9.0,4213.0,Department of the Interior,US-GOV-9,7428.0,alias,100.0,high,matched
+United States,Federal Trade Commission,23.0,32.0,Federal Trade Commission,US-GOV-23,130.0,fuzzy,100.0,high,matched
+United States,Overseas Private Investment Corporation,22.0,436.0,,,,,,,crs_only
+United States,Miscellaneous,99.0,660.0,,,,,,,crs_only
+United States,,,4.0,,,,,,,crs_only
+United States,,,,Innovations for Poverty Action,061660068,97.0,,,,iati_only
+United States,,,,World Economic Forum,CH-FDJP-107.856.445,4.0,,,,iati_only
+United States,,,,Gates Foundation,DAC-1601,10401.0,,,,iati_only
+United States,,,,TRUSTAFRICA,SN-NINEA-500116143V0,3.0,,,,iati_only
+United States,,,,AidData,US-501c3-522318905,16254.0,,,,iati_only
+United States,,,,Urgent Action Fund for Women&#039;s Human Rights,US-EIN-03-0419743,9.0,,,,iati_only
+United States,,,,Population Media Center,US-EIN-030358029,2.0,,,,iati_only
+United States,,,,Boston University,US-EIN-04-2103547,39.0,,,,iati_only
+United States,,,,Abdul Latif Jameel Poverty Action Lab,US-EIN-042103594,4.0,,,,iati_only
+United States,,,,"Education Development Center, Inc.",US-EIN-042241718,1.0,,,,iati_only
+United States,,,,Brigham and Women's Hospital,US-EIN-042312909,1.0,,,,iati_only
+United States,,,,Abt Associates Inc,US-EIN-042347643,6.0,,,,iati_only
+United States,,,,Just Associates,US-EIN-06-1597-668,12.0,,,,iati_only
+United States,,,,Just Associates (JASS),US-EIN-06-1597-668,22.0,,,,iati_only
+United States,,,,African Population and Health Research Center,US-EIN-06-1608361,2.0,,,,iati_only
+United States,,,,Innovations For Poverty Action,US-EIN-061660068,1035.0,,,,iati_only
+United States,,,,Huairou Commission,US-EIN-061805406,6.0,,,,iati_only
+United States,,,,International Center for Transitional Justice,US-EIN-11-3580024,23.0,,,,iati_only
+United States,,,,African Center for Economic Transformation,US-EIN-11-3803281,56.0,,,,iati_only
+United States,,,,Independent Diplomat,US-EIN-113816205,1.0,,,,iati_only
+United States,,,,EngenderHealth,US-EIN-13-1623838,2.0,,,,iati_only
+United States,,,,Near East Foundation,US-EIN-13-1624114,4.0,,,,iati_only
+United States,,,,"The Population Council, Inc.",US-EIN-13-1687001,14.0,,,,iati_only
+United States,,,,Wildlife Conservation Society,US-EIN-13-1740011,3.0,,,,iati_only
+United States,,,,TechnoServe,US-EIN-13-2626135,7.0,,,,iati_only
+United States,,,,Pact,US-EIN-13-2702768,195.0,,,,iati_only
+United States,,,,Guttmacher Institute,US-EIN-13-2890727,3.0,,,,iati_only
+United States,,,,InterAction,US-EIN-13-3287064,40.0,,,,iati_only
+United States,,,,ACTION AGAINST HUNGER USA,US-EIN-13-3327220,2.0,,,,iati_only
+United States,,,,"Rainforest Alliance, Inc.",US-EIN-13-3377893,7.0,,,,iati_only
+United States,,,,Education Commission,US-EIN-13-3615533,1.0,,,,iati_only
+United States,,,,"Rockefeller Philanthropy Advisors, Inc.",US-EIN-13-3615533 ,1.0,,,,iati_only
+United States,,,,WSP USA Solutions Inc.,US-EIN-13-3622707,1.0,,,,iati_only
+United States,,,,International AIDS Vaccine Initiative,US-EIN-13-3870223,1.0,,,,iati_only
+United States,,,,Social Accountability International,US-EIN-13-3960591,1.0,,,,iati_only
+United States,,,,Media Development Investment Fund,US-EIN-13-4052259,1.0,,,,iati_only
+United States,,,,Global Alliance for TB Drug Development,US-EIN-13-4128413,2.0,,,,iati_only
+United States,,,,International Financial Reporting Standards Foundation,US-EIN-13-4164140,1.0,,,,iati_only
+United States,,,,New York University,US-EIN-13-5562308,1.0,,,,iati_only
+United States,,,,CATHOLIC RELIEF SERVICES,US-EIN-13-5563422,19.0,,,,iati_only
+United States,,,,Catholic Relief Services,US-EIN-13-5563422,1.0,,,,iati_only
+United States,,,,International Rescue Committee Inc.,US-EIN-13-5660870,149.0,,,,iati_only
+United States,,,,The International Rescue Committee,US-EIN-13-5660870,15.0,,,,iati_only
+United States,,,,World Education Inc.,US-EIN-131-804-349,1.0,,,,iati_only
+United States,,,,Education Commission,US-EIN-133615533,1.0,,,,iati_only
+United States,,,,Acumen,US-EIN-134166228,10.0,,,,iati_only
+United States,,,,Global Development Incubator,US-EIN-14-1945286,4.0,,,,iati_only
+United States,,,,Mozilla Foundation,US-EIN-20-0097189,1.0,,,,iati_only
+United States,,,,TrustAfrica,US-EIN-20-3074517,14.0,,,,iati_only
+United States,,,,Asylum Access,US-EIN-20-364204,1.0,,,,iati_only
+United States,,,,Rights and Resources Initiative,US-EIN-20-3690821,1.0,,,,iati_only
+United States,,,,World Economic Forum,US-EIN-20-3908371,2.0,,,,iati_only
+United States,,,,Results for Development,US-EIN-20-8530747,13.0,,,,iati_only
+United States,,,,Village Enterprise,US-EIN-22-2852248,2.0,,,,iati_only
+United States,,,,International Research and Exchange Board,US-EIN-22-3087809,14.0,,,,iati_only
+United States,,,,VisionFund International,US-EIN-22-3900800,1.0,,,,iati_only
+United States,,,,International Development Enterprises,US-EIN-23-2220051,4.0,,,,iati_only
+United States,,,,World Relief Corp. of National Association of Evangelicals,US-EIN-23-6393344,1.0,,,,iati_only
+United States,,,,Oxfam America,US-EIN-23-7069110,379.0,,,,iati_only
+United States,,,,Orbis International,US-EIN-237297651,3.0,,,,iati_only
+United States,,,,FHI 360,US-EIN-237413005,7.0,,,,iati_only
+United States,,,,Global Integrity,US-EIN-26-0126537,18.0,,,,iati_only
+United States,,,,Equimundo: Center for Masculinities and Social Justice,US-EIN-26-1931968,3.0,,,,iati_only
+United States,,,,"Promundo is a global leader in promoting gender justice and preventing violence by engaging men and boys in partnership with women and girls. We believe that working with men and boys to transform harmful gender norms and unequal power dynamics is a critical part of the solution to achieve gender equality. For the empowerment of women and girls to continue advancing, men and boys must see themselves as allies in the process. Men and boys also benefit when harmful norms are challenged. Our research, programs, and advocacy efforts show that promoting healthy masculinity (or positive notions of “what it means to be a man”) and femininity (or “what is means to be a woman”) leads to improvements in men’s own lives, and in the lives of women and girls.",US-EIN-26-1931968,2.0,,,,iati_only
+United States,,,,Special Hope Network,US-EIN-26-3933134,1.0,,,,iati_only
+United States,,,,Climate Policy Initiative,US-EIN-26-4129153,4.0,,,,iati_only
+United States,,,,Climate Policy Initiative Inc,US-EIN-26-4129153,9.0,,,,iati_only
+United States,,,,ImpactAssets Inc.,US-EIN-262048480,1.0,,,,iati_only
+United States,,,,3ie,US-EIN-262681792,7.0,,,,iati_only
+United States,,,,Digital Impact Alliance at Capital For Good,US-EIN-27-0915757,4.0,,,,iati_only
+United States,,,,Clinton Health Access Initiative,US-EIN-27-1414646,22.0,,,,iati_only
+United States,,,,GiveDirectly,US-EIN-27-1661997,4.0,,,,iati_only
+United States,,,,IDEO.org,US-EIN-27-3755556,2.0,,,,iati_only
+United States,,,,IDinsight,US-EIN-27-49-33181,3.0,,,,iati_only
+United States,,,,Disability Rights Fund,US-EIN-27-5026293,1.0,,,,iati_only
+United States,,,,Disability Rights Advocacy Fund,US-EIN-27-5026463,1.0,,,,iati_only
+United States,,,,Global Impact Investing Network,US-EIN-273166994,2.0,,,,iati_only
+United States,,,,The Freedom Fund (US),US-EIN-30-0805768,1.0,,,,iati_only
+United States,,,,AIDSPAN,US-EIN-32-0060251,7.0,,,,iati_only
+United States,,,,CLASP,US-EIN-33-1112770,4.0,,,,iati_only
+United States,,,,Collaborative Labeling and Appliance Standards Program,US-EIN-33-1112770,7.0,,,,iati_only
+United States,,,,GSMA Foundation,US-EIN-37-1552838,158.0,,,,iati_only
+United States,,,,Mercy-USA for Aid and Development,US-EIN-382846307,2.0,,,,iati_only
+United States,,,,Shift Project Ltd.,US-EIN-45-2779314,9.0,,,,iati_only
+United States,,,,"Namati, Inc",US-EIN-45-2796201,1.0,,,,iati_only
+United States,,,,"Harvard Global Research and Support Services, Inc.",US-EIN-45-4535664,4.0,,,,iati_only
+United States,,,,Accountability Lab,US-EIN-45-4613016,3.0,,,,iati_only
+United States,,,,Instiglio,US-EIN-45-5015494,2.0,,,,iati_only
+United States,,,,Women's Refugee Commission,US-EIN-463668128,6.0,,,,iati_only
+United States,,,,SDSN Association,US-EIN-47-3511012,3.0,,,,iati_only
+United States,,,,Global Fund to End Modern Slavery,US-EIN-47-3594688,10.0,,,,iati_only
+United States,,,,Friends of Publish What You Fund,US-EIN-47-4128047,3.0,,,,iati_only
+United States,,,,International Youth Alliance for Family Planning,US-EIN-47-5049026,1.0,,,,iati_only
+United States,,,,Global Forum on MSM & HIV (MSMGF),US-EIN-471065461,6.0,,,,iati_only
+United States,,,,Johns Hopkins University,US-EIN-52-0595110,1.0,,,,iati_only
+United States,,,,Women's Environment & Development Organization,US-EIN-52-1238773,1.0,,,,iati_only
+United States,,,,ClimateArk project,US-EIN-52-1497470,1.0,,,,iati_only
+United States,,,,IFES,US-EIN-52-1527835,6.0,,,,iati_only
+United States,,,,International Foundation for Electoral Systems,US-EIN-52-1527835,4.0,,,,iati_only
+United States,,,,BSR,US-EIN-52-1764268,5.0,,,,iati_only
+United States,,,,Eurasia Foundation,US-EIN-52-1780162,1.0,,,,iati_only
+United States,,,,International Center for Not-for-Profit Law,US-EIN-52-1818273,23.0,,,,iati_only
+United States,,,,Tanager,US-EIN-52-1826242,1.0,,,,iati_only
+United States,,,,GoodWeave International,US-EIN-52-2042014,1.0,,,,iati_only
+United States,,,,Forest Trends,US-EIN-52-21315531,1.0,,,,iati_only
+United States,,,,Chemonics International Inc,US-EIN-52-2145827,3.0,,,,iati_only
+United States,,,,World Resources Institute,US-EIN-521257057,12.0,,,,iati_only
+United States,,,,Association for Women's Rights in Development (AWID),US-EIN-521291786,16.0,,,,iati_only
+United States,,,,National Democratic Institute for International Affairs,US-EIN-521338892,6.0,,,,iati_only
+United States,,,,Iraq Foundation,US-EIN-521750875,15.0,,,,iati_only
+United States,,,,"Discovery Learning Alliance, Inc.",US-EIN-522043740,2.0,,,,iati_only
+United States,,,,Aeras,US-EIN-522044704,1.0,,,,iati_only
+United States,,,,IMA World Health,US-EIN-522112460,2.0,,,,iati_only
+United States,,,,The George Washington University,US-EIN-53-0196584,2.0,,,,iati_only
+United States,,,,Georgetown University,US-EIN-53-0196603,1.0,,,,iati_only
+United States,,,,Pathfinder International,US-EIN-53-0235320,3.0,,,,iati_only
+United States,,,,the nature conservancy,US-EIN-53-0242652,1.0,,,,iati_only
+United States,,,,ChildFund International,US-EIN-54-0536100,1.0,,,,iati_only
+United States,,,,IntraHealth International,US-EIN-550825466,1.0,,,,iati_only
+United States,,,,Ipas,US-EIN-56-1071085,13.0,,,,iati_only
+United States,,,,Conflict Dynamics International,US-EIN-56-2460366,2.0,,,,iati_only
+United States,,,,The Carter Center,US-EIN-58-1454716,1.0,,,,iati_only
+United States,,,,DKT International,US-EIN-58-1593137,1.0,,,,iati_only
+United States,,,,United Nations Foundation,US-EIN-58-2368165,8.0,,,,iati_only
+United States,,,,Field Ready,US-EIN-61-1725201,1.0,,,,iati_only
+United States,,,,International Fertilizer Development Center,US-EIN-63-0676451,16.0,,,,iati_only
+United States,,,,Rocky Mountain Institute,US-EIN-74-2244146,2.0,,,,iati_only
+United States,,,,Center for Civilians in Conflict,US-EIN-75-3130860,9.0,,,,iati_only
+United States,,,,Global Fund for Women,US-EIN-770155782,1.0,,,,iati_only
+United States,,,,Dalberg Catalyst,US-EIN-81-2108637,1.0,,,,iati_only
+United States,,,,Youth Development Labs Inc,US-EIN-81-2339233,1.0,,,,iati_only
+United States,,,,Luminate Foundation,US-EIN-82-3941326,271.0,,,,iati_only
+United States,,,,Neopenda,US-EIN-83-1236759,2.0,,,,iati_only
+United States,,,,"ORRAAs mission is to build the resilience of 250 million climate vulnerable coastal people by 2030, by deploying at least USD$500 million of investment into coastal and ocean resilience through the development of at least 50 novel finance and insurance products.",US-EIN-83-3580499,19.0,,,,iati_only
+United States,,,,"Alliance for Global Water Adaptation, Inc",US-EIN-83-3732786,1.0,,,,iati_only
+United States,,,,Educate!,US-EIN-84-1648607,1.0,,,,iati_only
+United States,,,,"Aceli Africa, Inc.",US-EIN-84-3344516,1.0,,,,iati_only
+United States,,,,"C40 Cities Climate Leadership Group, Inc",US-EIN-900634376,1.0,,,,iati_only
+United States,,,,Mercy Corps Global,US-EIN-91-1148123,1.0,,,,iati_only
+United States,,,,PATH,US-EIN-91-1157127,5.0,,,,iati_only
+United States,,,,Rainforest Action Network,US-EIN-94-3045180,2.0,,,,iati_only
+United States,,,,The Asia Foundation,US-EIN-941191246,196.0,,,,iati_only
+United States,,,,The William and Flora Hewlett Foundation,US-EIN-941655673,3040.0,,,,iati_only
+United States,,,,Association for Progressive Communication,US-EIN-943287156,27.0,,,,iati_only
+United States,,,,World Vision International,US-EIN-95-3202116,71.0,,,,iati_only
+United States,,,,Alliance for a Green Revolution in Africa,US-EIN-98-0513530,1.0,,,,iati_only
+United States,,,,Proximity 2 Humanity,US-EIN-99-2897200,2.0,,,,iati_only
+United States,,,,Heartland Alliance International,US-EIN-US-EIN-300739799,1.0,,,,iati_only
+United States,,,,Peace Brigades International,US-EIN-US-EIN-91-1179750,1.0,,,,iati_only
+United States,,,,Department of the Air Force,US-GOV-7,77.0,,,,iati_only
+United States,,,,Department of the Army,US-GOV-7,41.0,,,,iati_only
+United States,,,,Department of the Navy,US-GOV-7,4.0,,,,iati_only
+United States,,,,Columbia University Mailman School of Public Health,XI-BRIDGE-1812689272,1.0,,,,iati_only
+United States,,,,Global Environment Facility,XI-BRIDGE-6385676864,3429.0,,,,iati_only
+United States,,,,International Food Policy Research Institute,XI-GRID-grid.419346.d,1.0,,,,iati_only
+United States,,,,Population Services International,XI-IATI-21032,16.0,,,,iati_only
+United States,,,,Public International Law and Policy Group,XI-IATI-N00005212609,1.0,,,,iati_only
+United States,,,,United Nations Office for the Coordination of Humanitarian Affairs (Specially-Designated Contributions),XI-IATI-OCHASDC,3.0,,,,iati_only
+United States,,,,Syria Justice and Accountability Centre,XI-IATI-US-EIN-81-3014704,1.0,,,,iati_only
+United States,,,,World Bank Trust Funds,XI-IATI-WBTF,6533.0,,,,iati_only
+United States,,,,International Food Policy Research Institute,XI-IATI-XI-GRID-grid.419346.d,1.0,,,,iati_only
+United States,,,,UNOCHA - Central Emergency Response Fund (CERF),XM-OCHA-CERF,8208.0,,,,iati_only
+United States,,,,UNOCHA-CERF,XM-OCHA-CERF,1783.0,,,,iati_only
+World Health Organisation,WHO Assessed contributions,2.0,11707.0,,,,,,,crs_only
+World Health Organisation,WHO Core Voluntary contributions,3.0,4550.0,,,,,,,crs_only
+World Health Organisation,,,,World Health Organization,XM-DAC-928,31157.0,,,,iati_only
